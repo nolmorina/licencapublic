@@ -8,9 +8,24 @@ decision before showing whether the licence is valid today.
 
 ## 1. Start the demo
 
-Start Docker Desktop with Linux containers and install Node.js 22.12 or later (including npm).
-Use an internet connection for the first build. In the folder containing this README,
-run one command in one terminal.
+### What you need
+
+| Requirement | Detail |
+|---|---|
+| Docker | Docker Desktop (macOS, Windows with Linux containers) or Docker Engine with the Compose plugin (Linux), running |
+| Node.js | 22.12 or later, with npm. It only starts the commands. The app itself runs in Docker |
+| Internet | For the first run, which downloads about 6 GB of container images |
+| Free ports | 23000, 28080, 28081, 28545, 25100 and 25432 on this machine |
+| Time | About 5 to 20 minutes for the first run, depending on the connection. Later starts take seconds |
+| Authenticator app | Only for section 3: Google Authenticator, Microsoft Authenticator or any other app for 6-digit codes, on a phone |
+
+**Tested on macOS (Apple Silicon) and Linux**, each from a fresh clone of this repository.
+It has not been run on Windows. There, use Docker Desktop and run the same commands in
+PowerShell or Git Bash.
+
+### Run it
+
+In the folder containing this README, run one command in one terminal.
 
 ```sh
 npm run demo
@@ -85,10 +100,23 @@ The command prints a random initial password for each account and also saves the
 machine and are different on every installation. Each account chooses a new password
 and enrols an authenticator at its first sign-in.
 
+A licence action needs two people, so the walkthrough uses two registrars, each in
+its own browser window. The first sign-in of an account has three screens.
+
 1. Open [the chamber office](http://localhost:23000/issuer) in a normal browser window.
-   Sign in as `omk.registrar1`, choose a new password and enrol the authenticator.
-2. Open the same address in a private window. Repeat for `omk.registrar2`.
-3. Keep a separate signed-out browser window ready for the hospital.
+   Enter the username `omk.registrar1` and its initial password, and choose **Sign in**.
+2. **Choose your own password.** At least 12 characters, different from the username and
+   from the initial password. Choose **Save the password**.
+3. **Set up two-factor sign-in.** In the authenticator app, add an account and scan the
+   QR code on the screen, or type the key shown beside it. Enter the 6-digit code the
+   app shows and choose **Confirm and sign in**.
+4. Open the same address in a private window and repeat steps 1 to 3 for `omk.registrar2`.
+   The app then holds two entries, one per account. Each account has its own codes.
+5. Keep a separate signed-out browser window ready for the hospital.
+
+Later sign-ins ask for the password and then a code. An approval asks for a code again.
+A code changes every 30 seconds and works once. If the office says the code was already
+used, wait for the next one.
 
 ### 3.2 Register a new doctor
 
@@ -104,20 +132,23 @@ Use a new fictional example, leaving the seeded records intact.
 | Valid from | 2 November 2026 |
 | Valid until | 1 November 2031 |
 
-If that number is already in use, choose the next unused number.
+The licence number field already holds the next free number. Replace it with the number
+above. If that number is already in use, choose the next unused number.
 Use the same number for the rest of the walkthrough.
 
 1. Choose **Send for approval**. The proposal is pending and the public record does not yet exist.
 2. As the second registrar, open [Approvals](http://localhost:23000/issuer/approvals).
-   Choose **Approve…**, enter the current authenticator code and select **Approve and issue**.
-3. Wait for **Confirmed on-chain**. The licence has its first version.
+   Choose **Approve…**, enter the current code of `omk.registrar2` and select **Approve and issue**.
+3. Wait a few seconds for **The licence was issued**. The licence has its first version.
 4. In the public window, check the number. Download the licence file and keep it unchanged.
 
 ### 3.3 Check the same file after revocation
 
 1. The first registrar opens the new licence and selects **Propose revocation**.
    Choose **Disciplinary decision** and confirm.
-2. The second registrar reviews the proposal and selects **Approve and record**.
+2. The second registrar opens [Approvals](http://localhost:23000/issuer/approvals) and
+   selects the licence number in the waiting list. On the licence page, choose **Approve…**,
+   enter the current code and select **Approve and record**.
    If the previous approval used the current code, wait for the next one.
 3. After **Approved and recorded**, return to the public register.
 4. Choose **Check a licence file instead** and open the unchanged file from the previous step.
