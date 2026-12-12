@@ -151,7 +151,24 @@ update, and revocation depends on a working update. Compellio fixed this in v0.0
 On 12 December 2026 the full unit and integration suites passed on v0.0.9.
 The app accepts TAR ids in both spellings (v0.0.5 without `0x`, later versions with it).
 
-### 4.1 What the result establishes
+### 4.1 Run on a testnet
+
+The demo runs on a local chain. On 12 December 2026 the same stack also ran on
+Etherlink Shadownet (chain 127823) with one new wallet per chamber. The seed recorded
+all 14 licences and nine events there. The browser check of a revoked licence passed,
+and an independent hash of every record matched its contract.
+
+| Chamber | Wallet on Shadownet |
+|---|---|
+| Nurses (OIK) | [0xd96679f3908Dc15a685750ec53F14c6c17B8a8F4](https://shadownet.explorer.etherlink.com/address/0xd96679f3908Dc15a685750ec53F14c6c17B8a8F4) |
+| Doctors (OMK) | [0x68C21cD8BeA0de961ef9e25Dfd303cE1eA9A003E](https://shadownet.explorer.etherlink.com/address/0x68C21cD8BeA0de961ef9e25Dfd303cE1eA9A003E) |
+
+Three of the nurses' writes reached the chain after the Registry had stopped waiting
+and answered “Contract deployment failed”. The app reported each one and wrote nothing
+wrong. Running the seed again completed the set. To repeat the run, `.env.example`
+lists every setting a testnet changes.
+
+### 4.2 What the result establishes
 
 A match establishes integrity relative to the configured chamber and chain.
 The local app provides the wallet list and relays chain reads. A deployment with
