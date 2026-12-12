@@ -6,10 +6,10 @@ What happens when the hospital checks the original file again?
 Licenca verifies the file against its original fingerprint and checks the latest
 decision before showing whether the licence is valid today.
 
-## Start the demo
+## 1. Start the demo
 
 Start Docker Desktop with Linux containers and install Node.js 22.12 or later (including npm).
-Use an internet connection for the first build. On Apple Silicon, enable amd64 emulation for the Registry. In the folder containing this README,
+Use an internet connection for the first build. In the folder containing this README,
 run one command in one terminal.
 
 ```sh
@@ -17,7 +17,11 @@ npm run demo
 ```
 
 Wait for the licence table and open **[localhost:23000](http://localhost:23000)**.
-No sign-in or staff setup is needed for any public check below.
+No sign-in or staff setup is needed for any public check in section 2.
+
+**Staff accounts are not created by this command.** The chamber office (registrars,
+officers and administrators) is needed only for section 3. To create those accounts,
+run the command in section 3.1, `npm run stack:staff-init`, once the demo is up.
 
 The first run downloads container images and builds the app. Docker installs the app
 dependencies. The command creates local settings, waits for healthy services and
@@ -27,7 +31,7 @@ The first licence from each chamber also creates its schema and profile.
 This is a local proof of concept for BlockJump Challenge 1. Neither chamber operates
 the demo. All names and records are fictional.
 
-## Check a licence
+## 2. Check a licence
 
 Enter a number or open its link. These are the expected results for December 2026.
 
@@ -41,7 +45,7 @@ Enter a number or open its link. These are the expected results for December 202
 
 The dates are fixed. A valid licence can expire in a later demonstration.
 
-### Inspect a revocation
+### 2.1 Inspect a revocation
 
 1. Open **OIK-100007**. The current decision is **Licence revoked**.
 2. Scroll to **History of this licence**. Version 1 records issue. Version 2 records revocation.
@@ -50,7 +54,7 @@ The dates are fixed. A valid licence can expire in a later demonstration.
 
 The first version remains authentic. The latest version determines the status.
 
-### Try an altered file
+### 2.2 Try an altered file
 
 1. Open **OIK-100001** and choose **Download licence file**.
 2. Keep the original. In a copy of the JSON file, change the holder’s name and save.
@@ -60,26 +64,33 @@ The first version remains authentic. The latest version determines the status.
 For a quick comparison without editing a file, open **Show the evidence** on the
 result page and find **Try changing the record**. The experiment changes a local copy only.
 
-## Issue and revoke a licence
+## 3. Issue and revoke a licence
 
 This optional walkthrough uses two registrar accounts. Public verification remains
 available while you work. Have an authenticator app ready.
 
-### Prepare the office
+### 3.1 Prepare the office
 
 ```sh
 npm run stack:staff-init
 ```
 
-This creates missing demo accounts. Keep the terminal private. Initial passwords
-are also saved in `data/initial-staff-accounts.txt`. Never publish this file.
+This creates seven demo accounts for each chamber on your machine: three administrators
+(`omk.admin`, `omk.admin2`, `omk.admin3`), one officer (`omk.officer`) and three registrars
+(`omk.registrar1` to `omk.registrar3`), and the same with the prefix `oik.` for the nurses'
+chamber. Running it again creates only the accounts that are missing.
+
+The command prints a random initial password for each account and also saves them in
+`data/initial-staff-accounts.txt`, which Git ignores. The passwords exist only on your
+machine and are different on every installation. Each account chooses a new password
+and enrols an authenticator at its first sign-in.
 
 1. Open [the chamber office](http://localhost:23000/issuer) in a normal browser window.
    Sign in as `omk.registrar1`, choose a new password and enrol the authenticator.
 2. Open the same address in a private window. Repeat for `omk.registrar2`.
 3. Keep a separate signed-out browser window ready for the hospital.
 
-### Register a new doctor
+### 3.2 Register a new doctor
 
 As the first registrar, open [Propose a licence](http://localhost:23000/issuer/new).
 Use a new fictional example, leaving the seeded records intact.
@@ -102,7 +113,7 @@ Use the same number for the rest of the walkthrough.
 3. Wait for **Confirmed on-chain**. The licence has its first version.
 4. In the public window, check the number. Download the licence file and keep it unchanged.
 
-### Check the same file after revocation
+### 3.3 Check the same file after revocation
 
 1. The first registrar opens the new licence and selects **Propose revocation**.
    Choose **Disciplinary decision** and confirm.
@@ -114,7 +125,7 @@ Use the same number for the rest of the walkthrough.
 **Expected result** — **Licence revoked** and a notice that the file is an older version.
 An inability to reach the chain should produce an inconclusive check.
 
-## How the Registry is used
+## 4. How the Registry is used
 
 The Kosovo Chamber of Nurses (OIK) and the Kosovo Chamber of Doctors (OMK)
 each have a separate Compellio Registry and wallet. Both use one local chain.
@@ -134,10 +145,13 @@ The application sends canonical JSON so the browser can reproduce the fingerprin
 It reads the latest version count from the contract and checks the issuer’s deployment
 address, ownership and profile. Registry version 1 maps to contract entry 0.
 
-The image is pinned to **v0.0.5**. During the original comparison, v0.0.7 returned
-HTTP 500 for updates. Revocation depends on a working update.
+The image is pinned to **v0.0.9**, the current release (linux/amd64 and linux/arm64).
+The project was built on v0.0.5 because v0.0.6 and v0.0.7 returned HTTP 500 for every
+update, and revocation depends on a working update. Compellio fixed this in v0.0.8.
+On 12 December 2026 the full unit and integration suites passed on v0.0.9.
+The app accepts TAR ids in both spellings (v0.0.5 without `0x`, later versions with it).
 
-### What the result establishes
+### 4.1 What the result establishes
 
 A match establishes integrity relative to the configured chamber and chain.
 The local app provides the wallet list and relays chain reads. A deployment with
@@ -148,7 +162,7 @@ Check the name against identification. The optional iPhone presentation proves
 possession of a registered key. Good-standing certificates separately disclose
 active measures to people who hold the private link.
 
-## Stop or resume
+## 5. Stop or resume
 
 | Task | Command |
 |---|---|
@@ -160,7 +174,7 @@ active measures to people who hold the private link.
 Rerunning the seed checks the examples against their original expected states.
 It reports unexpected changes and leaves them in place.
 
-## Troubleshooting
+## 6. Troubleshooting
 
 - **Docker cannot connect.** Start Docker Desktop and wait for its engine to be ready.
 - **A port is busy.** Check the local ports below. Avoid stopping an unrelated service.
@@ -185,7 +199,7 @@ and this folder’s own `data` directory. All published ports bind to loopback.
 Keep the local development wallets on the local chain. Exclude `.env` and `data/`
 from any shared copy.
 
-## Optional checks
+## 7. Optional checks
 
 Once the demo has finished, you can run the following commands in a second terminal.
 These checks use the local stack and a separate test database for staff tests.
@@ -205,7 +219,7 @@ The Registry client and write queue live in [src/lib/registry](src/lib/registry)
 The [verifier](src/lib/licence/verify.ts) computes the verdict.
 The [server service](src/lib/server/service.ts) handles issuance and status changes.
 
-## Optional iPhone app
+## 8. Optional iPhone app
 
 The web demo works independently. To try the iOS app in Simulator, open
 `ios/Licenca/Licenca.xcodeproj` in Xcode. In the Debug scheme, add

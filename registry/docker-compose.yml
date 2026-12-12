@@ -28,8 +28,8 @@ x-logging: &logging
 # Every image below is pinned by tag AND digest (checked 2026-11-27 against the images running here):
 # a cold start pulls exactly the images that were tested, even if a tag moves upstream. The digests
 # of multi-architecture images are the index (manifest list) covering linux/amd64 and linux/arm64,
-# confirmed with `docker buildx imagetools inspect`; the Registry image is amd64 only, so its digest
-# is that single manifest.
+# confirmed with `docker buildx imagetools inspect`. The Registry image is multi-architecture since
+# v0.0.9, so it runs natively on Apple Silicon.
 #
 # On a testnet (CHAIN_ID other than 31337, REGISTRY_CHAIN_RPC_URL pointing to the testnet) the local
 # chain (ethereum), chain-guard and the explorer still start, and nothing uses them: the Registries
@@ -37,10 +37,12 @@ x-logging: &logging
 
 services:
   registry-api:
-    # Pinned on 2026-11-24. Upstream uses :latest (v0.0.7), where every PUT (update) returns
-    # HTTP 500. v0.0.5 supports create, read, update and versions. The digest is
-    # v0.0.5's single linux/amd64 manifest (the image has no arm64 build; Apple Silicon emulates it).
-    image: ghcr.io/compellio/dcap-web:v0.0.5@sha256:ac10416c3e1326a3f9eb8655bb392c38dd9c5a68dd83da212f9ca204dc1428a2
+    # Pinned to v0.0.9 on 2026-12-12 (the build :latest pointed to that day). v0.0.6 and v0.0.7 failed
+    # every PUT (update) with HTTP 500, so the project ran on v0.0.5 until Compellio fixed it in v0.0.8.
+    # The full unit and integration suites passed on v0.0.9 (2026-12-12). Ids now carry `0x` before the
+    # contract address, so a store written by v0.0.5 must be wiped, not reused. The digest is the
+    # index covering linux/amd64 and linux/arm64.
+    image: ghcr.io/compellio/dcap-web:v0.0.9@sha256:669f9feea1c933cd965dba083539199bd2d40cd6667c8153e91dce1445d3b2fc
     depends_on: [ ethereum ]
     restart: unless-stopped
     logging: *logging
@@ -68,7 +70,7 @@ services:
       # with permissive CORS (it echoes any Origin, with credentials), so any web page open in the
       # operator's browser could POST/PUT to 127.0.0.1:28080 and the Registry would sign the forged
       # record with the chamber's wallet: it would then verify as the chamber's own. Checked on
-      # v0.0.5 (2026-11-25): in Production a preflight gets 405 with no Access-Control-* headers,
+      # v0.0.5 (2026-11-25) and v0.0.9 (2026-12-12): in Production a preflight gets 405 with no Access-Control-* headers,
       # Swagger is gone (404) and errors carry no stack trace (a 500 has an empty body). Server-to-
       # server calls (the app, host scripts, curl) send no Origin and work unchanged. To browse
       # Swagger temporarily, set Development here, `up -d` this service, and set it back after.
@@ -82,8 +84,8 @@ services:
     healthcheck:
       # The image (Alpine) has busybox wget. Swagger does not exist in Production, so the check asks
       # for a well-formed TAR id that cannot exist: the API answers 404 once it is serving. wget
-      # exits non-zero on a 404, so the status line (-S) is checked instead. Slow first start
-      # under amd64 emulation.
+      # exits non-zero on a 404, so the status line (-S) is checked instead. The first start
+      # can be slow.
       test: ["CMD-SHELL", "wget -S -q -O /dev/null http://127.0.0.1:8080/api/v1/TAR/urn:tar:eip155.0:0000000000000000000000000000000000000000 2>&1 | grep -q ' 404 '"]
       interval: 10s
       timeout: 5s
@@ -94,7 +96,7 @@ services:
     # The second issuer: the Kosovo Chamber of Doctors, a separate legal body with its own Registry
     # (own store) and its own wallet, on the same chain. Same pinned image as above, for the same
     # reason: do NOT change the pin without asking. API at localhost:28081.
-    image: ghcr.io/compellio/dcap-web:v0.0.5@sha256:ac10416c3e1326a3f9eb8655bb392c38dd9c5a68dd83da212f9ca204dc1428a2
+    image: ghcr.io/compellio/dcap-web:v0.0.9@sha256:669f9feea1c933cd965dba083539199bd2d40cd6667c8153e91dce1445d3b2fc
     depends_on: [ ethereum ]
     restart: unless-stopped
     logging: *logging

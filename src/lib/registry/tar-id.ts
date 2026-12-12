@@ -2,7 +2,7 @@
  * TAR id handling.
  *
  * A TAR id is `urn:tar:eip155.<chain>:<contract>`. Registry v0.0.5 returns the contract address
- * without `0x`, v0.0.7 with it, and the Registry looks ids up as exact strings. So an id is
+ * without `0x`, v0.0.6 and later with it, and the Registry looks ids up as exact strings. So an id is
  * stored and sent exactly as the Registry returned it, and parsed only to learn the chain id and
  * the contract address.
  */

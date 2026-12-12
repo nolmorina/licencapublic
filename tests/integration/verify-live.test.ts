@@ -127,7 +127,10 @@ describe.skipIf(!env.up)("live: verification against the running Registry and ch
         { ...base, validUntil: "2099-12-31" },
         { ...base, licenceNumber: "OIK-000000" },
         { ...base, "@context": state.rootId },
-        { ...base, "@context": (base["@context"] as string).replace(/:([0-9a-f]{40})$/, ":0x$1") },
+        // The other spelling of the same id (v0.0.5 writes no `0x` before the address, v0.0.8 and later do).
+        { ...base, "@context": /:0x[0-9a-f]{40}$/i.test(base["@context"] as string)
+          ? (base["@context"] as string).replace(/:0x([0-9a-f]{40})$/i, ":$1")
+          : (base["@context"] as string).replace(/:([0-9a-f]{40})$/i, ":0x$1") },
         { ...base, profession: base.profession === "nurse" ? "midwife" : "nurse" },
         { ...base, extra: "" },
         { ...base, event: { ...(base.event as object), reason: "correction", date: "2020-01-01T00:00:00Z" } },

@@ -7,7 +7,7 @@ export type RegistryFailure =
   | "registry_unreachable"
   /** HTTP 500 "Contract deployment failed": the chain is unreachable or the wallet has no funds. */
   | "deployment_failed"
-  /** HTTP 500 on an update. Registry v0.0.6 and v0.0.7 fail every PUT; v0.0.5 does not. */
+  /** HTTP 500 on an update. Registry v0.0.6 and v0.0.7 fail every PUT; v0.0.5 and v0.0.8 or later do not. */
   | "update_failed"
   /**
    * A write was sent but not answered in time. It may still complete: the Registry's queue was

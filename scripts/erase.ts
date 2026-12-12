@@ -8,7 +8,7 @@
  * and the compose file `registry/docker-compose.yml` (with `.env`). The application server has no
  * Docker access and never runs this.
  *
- * WHY THIS TOUCHES THE STORE DIRECTLY: the pinned Registry image (v0.0.5) has no working delete
+ * WHY THIS TOUCHES THE STORE DIRECTLY: the Registry image (v0.0.5 and v0.0.9 alike) has no working delete
  * (`DELETE /TAR/{id}` answers 204 and changes nothing). Its store is the volume at `/data` in the
  * chamber's Registry container: `TARReceipts.csv` has one line per version,
  * `<TAR id>;<receipt GUID>;<checksum>;<version>` (that is how the Registry counts versions, so it
