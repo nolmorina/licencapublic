@@ -1,0 +1,36 @@
+# Secrets: never commit a private key
+.env
+.env.*
+!.env.example
+
+# Tooling
+node_modules/
+.DS_Store
+
+# Next.js
+/.next/
+/out/
+*.tsbuildinfo
+next-env.d.ts
+npm-debug.log*
+
+# Local app state (TAR ids of the seeded profile and records; differs per chain)
+/data/
+
+# Test output
+/test-results/
+/screenshots/tmp/
+
+# Xcode: per-user state, and the personal signing team (ios/Licenca/Config/Signing.local.xcconfig.example)
+xcuserdata/
+*.xcuserstate
+ios/**/Signing.local.xcconfig
+
+# Local editor files and generated instructions
+.claude/
+.codex/
+AGENTS.md
+CLAUDE.md
+PROGRESS.md
+.vscode/
+.idea/

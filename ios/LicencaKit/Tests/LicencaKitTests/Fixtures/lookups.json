@@ -1,0 +1,92 @@
+[
+  {
+    "input": "OIK-100001",
+    "recording": {
+      "http": {
+        "GET /api/register?number=OIK-100001": {
+          "status": 200,
+          "body": "{\"id\":\"urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0\"}"
+        }
+      },
+      "rpc": {}
+    },
+    "expected": {
+      "id": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0"
+    }
+  },
+  {
+    "input": "omk-100003",
+    "recording": {
+      "http": {
+        "GET /api/register?number=OMK-100003": {
+          "status": 200,
+          "body": "{\"id\":\"urn:tar:eip155.31337:bcf26943c0197d2ee0e5d05c716be60cc2761508\"}"
+        }
+      },
+      "rpc": {}
+    },
+    "expected": {
+      "id": "urn:tar:eip155.31337:bcf26943c0197d2ee0e5d05c716be60cc2761508"
+    }
+  },
+  {
+    "input": "  oik-100006 ",
+    "recording": {
+      "http": {
+        "GET /api/register?number=OIK-100006": {
+          "status": 200,
+          "body": "{\"id\":\"urn:tar:eip155.31337:a513e6e4b8f2a923d98304ec87f64353c4d5c853\"}"
+        }
+      },
+      "rpc": {}
+    },
+    "expected": {
+      "id": "urn:tar:eip155.31337:a513e6e4b8f2a923d98304ec87f64353c4d5c853"
+    }
+  },
+  {
+    "input": "OIK-999999",
+    "recording": {
+      "http": {
+        "GET /api/register?number=OIK-999999": {
+          "status": 404,
+          "body": "{\"error\":\"not_found\"}"
+        }
+      },
+      "rpc": {}
+    },
+    "expected": {
+      "id": null
+    }
+  },
+  {
+    "input": "XYZ-1",
+    "recording": {
+      "http": {
+        "GET /api/register?number=XYZ-1": {
+          "status": 400,
+          "body": "{\"error\":\"invalid_input\",\"fields\":[\"number\"]}"
+        }
+      },
+      "rpc": {}
+    },
+    "expected": {
+      "error": "invalid_input"
+    }
+  },
+  {
+    "input": "OMK-100005",
+    "recording": {
+      "http": {
+        "GET /api/register?number=OMK-100005": {
+          "status": 200,
+          "body": "{\"id\":\"urn:tar:eip155.31337:c6ba8c3233ecf65b761049ef63466945c362edd2\"}"
+        }
+      },
+      "rpc": {}
+    },
+    "expected": {
+      "id": "urn:tar:eip155.31337:c6ba8c3233ecf65b761049ef63466945c362edd2"
+    }
+  }
+]

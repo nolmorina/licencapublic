@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Debug builds only (INFOPLIST_FILE of the Debug configuration). Release uses Info.plist,
+	     which is this file WITHOUT NSAppTransportSecurity and NSLocalNetworkUsageDescription: a Debug
+	     build checks against the local test register (http, possibly on the LAN); a Release build only
+	     ever calls https. Keep every other key the same in both files. -->
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsLocalNetworking</key>
+		<true/>
+	</dict>
+	<key>NSCameraUsageDescription</key>
+	<string>Licenca uses the camera to scan the QR code on a licence certificate or badge. Nothing is recorded or sent.</string>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>In this demonstration build, Licenca checks licences against a test register on your local network.</string>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>fetch</string>
+	</array>
+	<key>BGTaskSchedulerPermittedIdentifiers</key>
+	<array>
+		<string>org.example.licenca.refresh</string>
+	</array>
+	<key>UIAppFonts</key>
+	<array>
+		<string>SourceSans3[wght].ttf</string>
+		<string>Merriweather[opsz,wdth,wght].ttf</string>
+		<string>GeistMono[wght].ttf</string>
+	</array>
+	<key>CFBundleLocalizations</key>
+	<array>
+		<string>en</string>
+		<string>sq</string>
+	</array>
+</dict>
+</plist>

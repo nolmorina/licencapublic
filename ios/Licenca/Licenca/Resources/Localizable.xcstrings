@@ -1,0 +1,4851 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "action.cancel": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anulo"
+          }
+        }
+      }
+    },
+    "action.checkAnother": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check another licence"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verifiko një licencë tjetër"
+          }
+        }
+      }
+    },
+    "action.close": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mbyll"
+          }
+        }
+      }
+    },
+    "action.copied": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copied"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "U kopjua"
+          }
+        }
+      }
+    },
+    "action.copy": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kopjo"
+          }
+        }
+      }
+    },
+    "action.copyValue": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy {what}"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kopjo {what}"
+          }
+        }
+      }
+    },
+    "action.hideEvidence": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hide the evidence"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fshih dëshminë"
+          }
+        }
+      }
+    },
+    "action.retry": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try again"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Provo përsëri"
+          }
+        }
+      }
+    },
+    "action.showEvidence": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show the evidence"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shfaq dëshminë"
+          }
+        }
+      }
+    },
+    "brand.chambers": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kosovo Chamber of Nurses · Kosovo Chamber of Doctors"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oda e Infermierëve të Kosovës · Oda e Mjekëve të Kosovës"
+          }
+        }
+      }
+    },
+    "brand.demo": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Demonstration"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Demonstrim"
+          }
+        }
+      }
+    },
+    "brand.demoNotice": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Demonstration built for the BlockJump Open Innovation Challenge. Not an official service; the people shown are fictional."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Demonstrim i përgatitur për BlockJump Open Innovation Challenge. Nuk është shërbim zyrtar. Personat që shfaqen janë fiktivë."
+          }
+        }
+      }
+    },
+    "brand.name": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licenca"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licenca"
+          }
+        }
+      }
+    },
+    "brand.tagline": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Register of nursing and medical licences"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Regjistri i licencave të infermierëve dhe të mjekëve"
+          }
+        }
+      }
+    },
+    "check.checking": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Checking the licence"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licenca po verifikohet"
+          }
+        }
+      }
+    },
+    "check.checkingLead": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reading the record and comparing it with what the issuing Chamber recorded."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Po merren të dhënat e licencës dhe po krahasohen me ato që ka regjistruar oda lëshuese."
+          }
+        }
+      }
+    },
+    "check.error.lookupBody": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check the connection, then try again."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kontrolloni lidhjen me internet dhe provoni përsëri."
+          }
+        }
+      }
+    },
+    "check.error.lookupTitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The register could not be searched"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kërkimi në regjistër nuk u krye"
+          }
+        }
+      }
+    },
+    "check.error.notFoundBody": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The register holds no licence under this number. Compare it with the document once more. If the number is right, this person does not hold a licence from the {chamber}."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Në regjistër nuk ka licencë me këtë numër. Krahasojeni edhe një herë me dokumentin. Nëse numri është i saktë, ky person nuk ka licencë nga {chamber}."
+          }
+        }
+      }
+    },
+    "check.error.notFoundTitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No licence with the number {number}"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nuk ka licencë me numrin {number}"
+          }
+        }
+      }
+    },
+    "check.error.unrecognisedBody": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter OIK (nurses and midwives) or OMK (doctors) followed by six digits, for example OMK-000001."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shënoni OIK (për infermierët dhe mamitë) ose OMK (për mjekët) dhe gjashtë shifra, p.sh. OMK-000001."
+          }
+        }
+      }
+    },
+    "check.error.unrecognisedTitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not a licence number or link"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nuk është as numër licence, as vegëz verifikimi"
+          }
+        }
+      }
+    },
+    "check.lead": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scan the QR code on a certificate or badge, or type the licence number. The check runs on this phone, against the public record."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skanoni kodin QR në certifikatë ose në kartelë, ose shënoni numrin e licencës. Verifikimi bëhet në këtë telefon dhe mbështetet te regjistri publik."
+          }
+        }
+      }
+    },
+    "check.letter.activate": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Go to activation"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vazhdo me aktivizimin"
+          }
+        }
+      }
+    },
+    "check.letter.body": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "It is meant only for the licence holder's own phone: activating it ties the licence to that phone and uses the letter up. To check a licence, scan the QR code on the certificate or on the holder's phone instead."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kjo letër është vetëm për telefonin e bartësit të licencës. Aktivizimi e lidh licencën me atë telefon dhe pas kësaj letra nuk mund të përdoret më. Për të verifikuar një licencë, skanoni kodin QR në certifikatë ose në telefonin e bartësit."
+          }
+        }
+      }
+    },
+    "check.letter.dismiss": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leave the letter unused"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mos e aktivizo letrën"
+          }
+        }
+      }
+    },
+    "check.letter.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This is a holder's letter, not a certificate"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kjo është letër për bartësin e licencës, jo certifikatë"
+          }
+        }
+      }
+    },
+    "check.number.hint": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Printed on the certificate and on the badge. It starts with OIK for nurses and midwives, or OMK for doctors. A verification link works too."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gjendet në certifikatë dhe në kartelë. Fillon me OIK për infermierët dhe mamitë, ose me OMK për mjekët. Mund të shënoni edhe vegëzën e verifikimit."
+          }
+        }
+      }
+    },
+    "check.number.label": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licence number"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Numri i licencës"
+          }
+        }
+      }
+    },
+    "check.number.placeholder": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OIK-000001 or OMK-000001"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OIK-000001 ose OMK-000001"
+          }
+        }
+      }
+    },
+    "check.number.submit": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check licence"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verifiko licencën"
+          }
+        }
+      }
+    },
+    "check.or": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Or scan the QR code"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ose skanoni kodin QR"
+          }
+        }
+      }
+    },
+    "check.photo.noCode": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No QR code could be read in this photo. Try a sharper photo, or type the licence number."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Në këtë fotografi nuk u gjet asnjë kod QR. Provoni me një fotografi më të qartë ose shënoni numrin e licencës."
+          }
+        }
+      }
+    },
+    "check.photo.noCodeTitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No QR code found"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nuk u gjet asnjë kod QR"
+          }
+        }
+      }
+    },
+    "check.photo.reading": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reading the photo…"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Po lexohet fotografia…"
+          }
+        }
+      }
+    },
+    "check.scan": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scan QR code"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skano kodin QR"
+          }
+        }
+      }
+    },
+    "check.scanPhoto": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scan from photo"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skano nga fotografia"
+          }
+        }
+      }
+    },
+    "check.scanner.denied": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Camera access is turned off for Licenca. You can allow it in Settings, or type the licence number instead."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Qasja në kamerë për aplikacionin Licenca është e çaktivizuar. Mund ta aktivizoni te Cilësimet ose të shënoni numrin e licencës."
+          }
+        }
+      }
+    },
+    "check.scanner.hint": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Point the camera at the QR code on the certificate or badge."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Drejtojeni kamerën drejt kodit QR në certifikatë ose në kartelë."
+          }
+        }
+      }
+    },
+    "check.scanner.noCamera": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No camera is available on this device. Type the licence number or scan from a photo instead."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Në këtë pajisje kamera nuk është në dispozicion. Shënoni numrin e licencës ose skanoni kodin nga një fotografi."
+          }
+        }
+      }
+    },
+    "check.scanner.openSettings": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Settings"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hap Cilësimet"
+          }
+        }
+      }
+    },
+    "check.scanner.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scan the QR code"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skanoni kodin QR"
+          }
+        }
+      }
+    },
+    "check.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verify a licence"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verifiko licencën"
+          }
+        }
+      }
+    },
+    "event.amended": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Corrected"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Korrigjuar"
+          }
+        }
+      }
+    },
+    "event.issued": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Issued"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lëshuar"
+          }
+        }
+      }
+    },
+    "event.reinstated": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reinstated"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rikthyer në fuqi"
+          }
+        }
+      }
+    },
+    "event.renewed": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Renewed"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rilicencuar"
+          }
+        }
+      }
+    },
+    "event.revoked": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Revoked"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Revokuar"
+          }
+        }
+      }
+    },
+    "event.suspended": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suspended"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pezulluar"
+          }
+        }
+      }
+    },
+    "eventReason.administrative": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Administrative reason"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arsye administrative"
+          }
+        }
+      }
+    },
+    "eventReason.correction": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Correction of an entry"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Korrigjim i të dhënave"
+          }
+        }
+      }
+    },
+    "eventReason.disciplinary_decision": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disciplinary decision"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vendim disiplinor"
+          }
+        }
+      }
+    },
+    "eventReason.holder_request": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "At the holder's request"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Me kërkesë të bartësit"
+          }
+        }
+      }
+    },
+    "eventReason.issued_in_error": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Issued in error"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lëshuar gabimisht"
+          }
+        }
+      }
+    },
+    "evidence.anchored": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Where it is anchored"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ku është regjistruar në blockchain"
+          }
+        }
+      }
+    },
+    "evidence.comparison": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The comparison"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Krahasimi"
+          }
+        }
+      }
+    },
+    "evidence.lead": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This phone wrote the record in canonical JSON and computed its SHA-256 hash. It then read, over RPC, the checksum the issuing Chamber stored in the record's smart contract when it recorded this version. Identical hashes mean the record has not changed by a single character. The register only supplied the record; it was not trusted for the answer."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ky telefon i ktheu të dhënat e licencës në JSON në formë kanonike dhe llogariti gjurmën e tyre digjitale (hash SHA-256). Pastaj, përmes RPC, lexoi gjurmën që oda lëshuese e ruajti në kontratën inteligjente të këtij regjistrimi kur regjistroi këtë version. Nëse dy gjurmët janë identike, regjistrimi nuk ka ndryshuar as për një shkronjë. Regjistri vetëm i dha të dhënat. Përgjigjja nuk mbështetet te ai."
+          }
+        }
+      }
+    },
+    "evidence.none": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "There is nothing to compare: no record could be read."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nuk ka çfarë të krahasohet, sepse nuk u lexua asnjë regjistrim."
+          }
+        }
+      }
+    },
+    "evidence.noneNumber": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "There is nothing to compare: the licence the register answered with has a different number, so its content is not shown."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nuk ka çfarë të krahasohet, sepse licenca që ktheu regjistri ka numër tjetër, prandaj përmbajtja e saj nuk shfaqet."
+          }
+        }
+      }
+    },
+    "evidence.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How we know it is genuine"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si e dimë që licenca është origjinale"
+          }
+        }
+      }
+    },
+    "evidence.titleFailed": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What the check found"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Çfarë gjeti verifikimi"
+          }
+        }
+      }
+    },
+    "field.eventDate": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recorded on"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Regjistruar më"
+          }
+        }
+      }
+    },
+    "field.eventReason": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reason"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arsyeja"
+          }
+        }
+      }
+    },
+    "field.eventType": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Last change"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ndryshimi i fundit"
+          }
+        }
+      }
+    },
+    "field.holderName": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Holder"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bartësi"
+          }
+        }
+      }
+    },
+    "field.issuer": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Issuing chamber"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oda lëshuese"
+          }
+        }
+      }
+    },
+    "field.licenceNumber": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licence number"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Numri i licencës"
+          }
+        }
+      }
+    },
+    "field.profession": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Profession"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Profesioni"
+          }
+        }
+      }
+    },
+    "field.profile": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licence type (profile)"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lloji i licencës (profili)"
+          }
+        }
+      }
+    },
+    "field.specialty": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Specialty"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Specializimi"
+          }
+        }
+      }
+    },
+    "field.status": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Status"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Statusi"
+          }
+        }
+      }
+    },
+    "field.validFrom": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valid from"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "E vlefshme nga"
+          }
+        }
+      }
+    },
+    "field.validUntil": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valid until"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "E vlefshme deri më"
+          }
+        }
+      }
+    },
+    "issuer.oik": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kosovo Chamber of Nurses"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oda e Infermierëve të Kosovës"
+          }
+        }
+      }
+    },
+    "issuer.omk": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kosovo Chamber of Doctors"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oda e Mjekëve të Kosovës"
+          }
+        }
+      }
+    },
+    "letter.confirm.activate": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activate on this phone"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktivizo në këtë telefon"
+          }
+        }
+      }
+    },
+    "letter.confirm.body": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licence {licence}. Activating ties this licence to this phone and uses the letter up: after that it works on no other phone. Activate it only on the licence holder's own phone."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licenca {licence}. Aktivizimi e lidh këtë licencë me këtë telefon dhe pas kësaj letra nuk mund të përdoret më në asnjë telefon tjetër. Aktivizojeni vetëm në telefonin e bartësit të licencës."
+          }
+        }
+      }
+    },
+    "letter.confirm.cancel": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel, leave the letter unused"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anulo, mos e përdor letrën"
+          }
+        }
+      }
+    },
+    "letter.confirm.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activate this letter on this phone?"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Të aktivizohet letra në këtë telefon?"
+          }
+        }
+      }
+    },
+    "letter.done": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your licence is on this phone. Destroy the letter."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licenca juaj tani gjendet në këtë telefon. Asgjësojeni letrën."
+          }
+        }
+      }
+    },
+    "letter.error.busy": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A letter is already being activated. Wait until it has finished."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Një letër është duke u aktivizuar. Prisni derisa të përfundojë."
+          }
+        }
+      }
+    },
+    "letter.error.expired": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This letter is more than 30 days old and no longer works. Contact the Chamber for a new one."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kanë kaluar më shumë se 30 ditë nga data e letrës, prandaj ajo nuk vlen më. Kontaktoni odën për letër të re."
+          }
+        }
+      }
+    },
+    "letter.error.failed": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The letter could not be activated just now. Nothing was changed and the letter still works. Try again."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Letra nuk u aktivizua këtë herë. Nuk ndryshoi asgjë dhe letra ende vlen. Provoni përsëri."
+          }
+        }
+      }
+    },
+    "letter.error.keyNotKept": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This phone could not keep a new key, so nothing was sent. The letter still works."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ky telefon nuk arriti ta ruajë çelësin e ri, prandaj nuk u dërgua asgjë. Letra ende vlen."
+          }
+        }
+      }
+    },
+    "letter.error.licence": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The licence could not be confirmed on the public record, so nothing was changed. Try again later."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licenca nuk u konfirmua në regjistrin publik, prandaj nuk ndryshoi asgjë. Provoni përsëri më vonë."
+          }
+        }
+      }
+    },
+    "letter.error.licenceLead": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The licence could not be confirmed on the public record, so nothing was changed."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licenca nuk u konfirmua në regjistrin publik, prandaj nuk ndryshoi asgjë."
+          }
+        }
+      }
+    },
+    "letter.error.notALetter": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This is not the code of a holder letter."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ky nuk është kodi i një letre për bartësin."
+          }
+        }
+      }
+    },
+    "letter.error.notCurrent": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This letter no longer works: the Chamber issued a newer letter or cancelled the key. Contact the Chamber."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kjo letër nuk vlen më, sepse oda ka lëshuar letër më të re ose e ka anuluar çelësin. Kontaktoni odën."
+          }
+        }
+      }
+    },
+    "letter.error.notSent": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The phone could not reach the register, so nothing was sent. The letter still works. Try again when you are online."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Telefoni nuk arriti të lidhet me regjistrin, prandaj nuk u dërgua asgjë. Letra ende vlen. Provoni përsëri kur të jeni të lidhur me internet."
+          }
+        }
+      }
+    },
+    "letter.error.otherPending": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This phone is still finishing the activation of another licence. Finish or cancel that one first."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ky telefon ende po përfundon aktivizimin e një licence tjetër. Së pari përfundojeni ose anulojeni atë aktivizim."
+          }
+        }
+      }
+    },
+    "letter.error.storage": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The key was handed over to this phone, but the licence could not be saved yet. This phone will finish when it next checks. Do not use the letter on another phone."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Çelësi kaloi në këtë telefon, por licenca ende nuk u ruajt. Telefoni do ta përfundojë ruajtjen në verifikimin e ardhshëm. Mos e përdorni letrën në asnjë telefon tjetër."
+          }
+        }
+      }
+    },
+    "letter.error.superseded": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The activation did not reach the register: the Chamber's record now names another key. The new key on this phone was discarded. Contact the Chamber."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktivizimi nuk u regjistrua, sepse oda tani ka regjistruar një çelës tjetër për këtë licencë. Çelësi i ri në këtë telefon u fshi. Kontaktoni odën."
+          }
+        }
+      }
+    },
+    "letter.error.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The letter was not activated"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Letra nuk u aktivizua"
+          }
+        }
+      }
+    },
+    "letter.error.unavailable": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Letters cannot be activated in this version of the app yet."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ky version i aplikacionit ende nuk mundëson aktivizimin e letrave."
+          }
+        }
+      }
+    },
+    "letter.error.used": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This letter was already used. If it was not you, contact the Chamber at once."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kjo letër është përdorur tashmë. Nëse nuk e keni përdorur ju, kontaktoni menjëherë odën."
+          }
+        }
+      }
+    },
+    "letter.error.usedHere": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This letter was already used on this phone, and the licence is here. Nothing was changed. Destroy the letter."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kjo letër është përdorur tashmë në këtë telefon dhe licenca gjendet këtu. Nuk ndryshoi asgjë. Asgjësojeni letrën."
+          }
+        }
+      }
+    },
+    "letter.lead": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scan the code on the letter from your Chamber. The code works once: this phone takes over the key, and the letter no longer works after that."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skanoni kodin në letrën që keni marrë nga oda. Kodi mund të përdoret vetëm një herë: ky telefon e merr çelësin dhe pas kësaj letra nuk vlen më."
+          }
+        }
+      }
+    },
+    "letter.paste.label": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Or paste the code"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ose ngjitni kodin"
+          }
+        }
+      }
+    },
+    "letter.paste.submit": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shto"
+          }
+        }
+      }
+    },
+    "letter.privacy": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The code is used only to hand the key over to this phone. It is not stored."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kodi përdoret vetëm për ta kaluar çelësin në këtë telefon dhe nuk ruhet."
+          }
+        }
+      }
+    },
+    "letter.replaceBody": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The phone keeps one licence. The one kept now ({number}) is replaced by the licence of this letter."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Në telefon mund të ruhet vetëm një licencë. Licenca që ruhet tani ({number}) do të zëvendësohet me licencën e kësaj letre."
+          }
+        }
+      }
+    },
+    "letter.scan": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scan the letter"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skano letrën"
+          }
+        }
+      }
+    },
+    "letter.scanner.denied": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Camera access is turned off for Licenca. You can allow it in Settings, or paste the code or scan it from a photo instead."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Qasja në kamerë për aplikacionin Licenca është e çaktivizuar. Mund ta aktivizoni te Cilësimet, ose ta ngjitni kodin apo ta skanoni nga një fotografi."
+          }
+        }
+      }
+    },
+    "letter.scanner.noCamera": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No camera is available on this device. Paste the code or scan it from a photo instead."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Në këtë pajisje kamera nuk është në dispozicion. Ngjitni kodin ose skanojeni nga një fotografi."
+          }
+        }
+      }
+    },
+    "letter.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add with a letter"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shto me letër"
+          }
+        }
+      }
+    },
+    "letter.working": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activating the letter…"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Po aktivizohet letra…"
+          }
+        }
+      }
+    },
+    "letter.workingLead": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Checking the licence and its key on the public record, then handing the key over to this phone."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Po verifikohen licenca dhe çelësi i saj në regjistrin publik. Pastaj çelësi kalon në këtë telefon."
+          }
+        }
+      }
+    },
+    "my.addLetter": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add with a letter"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shto me letër"
+          }
+        }
+      }
+    },
+    "my.changed.body": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The Chamber recorded a change. This is the saved licence as it stands now: {verdict}."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oda ka regjistruar një ndryshim. Gjendja aktuale e licencës së ruajtur: {verdict}."
+          }
+        }
+      }
+    },
+    "my.changed.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The saved licence has changed"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licenca e ruajtur ka ndryshuar"
+          }
+        }
+      }
+    },
+    "my.checkNow": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check now"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verifiko tani"
+          }
+        }
+      }
+    },
+    "my.checking": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Checking…"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Duke verifikuar…"
+          }
+        }
+      }
+    },
+    "my.empty.body": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A licence comes onto this phone with the holder letter from your Chamber. Choose “Add with a letter” and scan the code on the letter."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licenca vjen në këtë telefon me letrën që ju dërgon oda. Zgjidhni „Shto me letër“ dhe skanoni kodin në letër."
+          }
+        }
+      }
+    },
+    "my.empty.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No licence saved yet"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ende nuk keni ruajtur asnjë licencë"
+          }
+        }
+      }
+    },
+    "my.failed.body": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This is the copy last verified on {dateTime}."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kjo është kopja e verifikuar për herë të fundit më {dateTime}."
+          }
+        }
+      }
+    },
+    "my.failed.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Could not check just now"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verifikimi nuk u krye"
+          }
+        }
+      }
+    },
+    "my.identity": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A saved licence does not prove who holds this phone. Whoever checks it should compare the name with a photo ID."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licenca e ruajtur nuk dëshmon se kush e mban këtë telefon. Kush e verifikon, duhet ta krahasojë emrin me një dokument identifikimi me fotografi."
+          }
+        }
+      }
+    },
+    "my.identityBound": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This licence is bound to this phone with the Chamber's letter. The code you show is signed by this phone and changes every 30 seconds, so whoever checks it sees that it comes from your phone."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kjo licencë është e lidhur me këtë telefon përmes letrës së odës. Kodi që tregoni nënshkruhet nga ky telefon dhe ndryshon çdo 30 sekonda, prandaj kush e verifikon sheh se kodi vjen nga telefoni juaj."
+          }
+        }
+      }
+    },
+    "my.keyReplaced.body": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ask for a new letter. Until then this is a saved licence: whoever checks it compares the name with a photo ID."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kërkoni nga oda një letër të re. Deri atëherë kjo është licencë e ruajtur: kush e verifikon, e krahason emrin me një dokument identifikimi me fotografi."
+          }
+        }
+      }
+    },
+    "my.keyReplaced.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This phone's key was replaced by the Chamber."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oda e ka zëvendësuar çelësin e këtij telefoni."
+          }
+        }
+      }
+    },
+    "my.lastChecked": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Last checked {dateTime}"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verifikuar për herë të fundit më {dateTime}"
+          }
+        }
+      }
+    },
+    "my.qr.a11y": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "QR code to check the licence of {name}"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kodi QR për verifikimin e licencës së bartësit {name}"
+          }
+        }
+      }
+    },
+    "my.qr.hint": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Whoever scans it sees the licence as it stands today, checked against the public record."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kush e skanon, e sheh gjendjen e sotme të licencës, të verifikuar në regjistrin publik."
+          }
+        }
+      }
+    },
+    "my.qr.hintBound": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Whoever scans it sees the licence as it stands today, and that the code comes from this phone."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kush e skanon, e sheh gjendjen e sotme të licencës dhe se kodi vjen nga ky telefon."
+          }
+        }
+      }
+    },
+    "my.qr.madeAt": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Made at {time} by this phone's clock. It changes every 30 seconds."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Krijuar në {time} sipas orës së këtij telefoni. Kodi ndryshon çdo 30 sekonda."
+          }
+        }
+      }
+    },
+    "my.qr.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scan to check this licence"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skanojeni për ta verifikuar këtë licencë"
+          }
+        }
+      }
+    },
+    "my.qr.titleBound": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show this code"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tregojeni këtë kod"
+          }
+        }
+      }
+    },
+    "my.remove": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hiq"
+          }
+        }
+      }
+    },
+    "my.removeBody": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Only the copy on this phone is removed. The licence itself does not change."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hiqet vetëm kopja në këtë telefon. Vetë licenca nuk ndryshon."
+          }
+        }
+      }
+    },
+    "my.removeTitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove this licence from the phone?"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Të hiqet kjo licencë nga telefoni?"
+          }
+        }
+      }
+    },
+    "my.showQR": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show QR code"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shfaq kodin QR"
+          }
+        }
+      }
+    },
+    "my.stale.body": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This licence has not been checked for more than 7 days, so it is not shown as valid. Check it now to see its status today."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kanë kaluar më shumë se 7 ditë nga verifikimi i fundit i kësaj licence, prandaj ajo nuk shfaqet si e vlefshme. Verifikojeni tani për të parë statusin e saj të sotëm."
+          }
+        }
+      }
+    },
+    "my.stale.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not checked recently"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nuk është verifikuar së fundi"
+          }
+        }
+      }
+    },
+    "my.storage.body": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The saved licence could not be read from or written to this phone's storage. If this keeps happening, check that the phone has free space."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licenca e ruajtur nuk mund të lexohej nga hapësira ruajtëse e këtij telefoni ose nuk mund të ruhej në të. Nëse kjo përsëritet, kontrolloni nëse telefoni ka hapësirë të lirë."
+          }
+        }
+      }
+    },
+    "my.storage.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This phone's storage could not be used"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hapësira ruajtëse e telefonit nuk mund të përdorej"
+          }
+        }
+      }
+    },
+    "my.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saved licence"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licenca e ruajtur"
+          }
+        }
+      }
+    },
+    "my.titleBound": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "My licence"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licenca ime"
+          }
+        }
+      }
+    },
+    "my.withdrawn.body": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The Chamber has withdrawn this record from public view. The saved copy is kept on this phone, but it is not shown as a valid licence."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oda e ka tërhequr këtë licencë nga publikimi. Kopja e ruajtur mbetet në këtë telefon, por nuk shfaqet si licencë e vlefshme."
+          }
+        }
+      }
+    },
+    "notification.changed.body": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "{number}: {verdict}. Open Licenca to see it."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "{number}: {verdict}. Hapni aplikacionin Licenca për ta parë."
+          }
+        }
+      }
+    },
+    "notification.changed.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The saved licence has changed"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licenca e ruajtur ka ndryshuar"
+          }
+        }
+      }
+    },
+    "pending.body": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The request for licence {licence} was sent but not confirmed. This phone will finish when it can reach the register. Do not use the letter on another phone. If it does not finish, scan the same letter again on this phone."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kërkesa për licencën {licence} u dërgua, por ende nuk është konfirmuar. Ky telefon do ta përfundojë aktivizimin sapo të lidhet me regjistrin. Mos e përdorni letrën në asnjë telefon tjetër. Nëse aktivizimi nuk përfundon, skanojeni sërish të njëjtën letër në këtë telefon."
+          }
+        }
+      }
+    },
+    "pending.cancel": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel the activation"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anulo aktivizimin"
+          }
+        }
+      }
+    },
+    "pending.cancelBody": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This phone forgets the key it made for the letter. If the register already recorded it, the letter is used up and you need a new letter from the Chamber."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ky telefon e fshin çelësin që krijoi për këtë letër. Nëse regjistri e ka regjistruar tashmë çelësin, letra nuk vlen më dhe ju duhet letër e re nga oda."
+          }
+        }
+      }
+    },
+    "pending.cancelTitle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel the activation on this phone?"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Të anulohet aktivizimi në këtë telefon?"
+          }
+        }
+      }
+    },
+    "pending.keep": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep the activation"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vazhdo aktivizimin"
+          }
+        }
+      }
+    },
+    "pending.keyUnreadable": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This phone could not read the key it keeps for this activation. Try again later. If this stays, cancel the activation and ask the Chamber for a new letter."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ky telefon nuk arriti ta lexojë çelësin që ruan për këtë aktivizim. Provoni përsëri më vonë. Nëse problemi vazhdon, anulojeni aktivizimin dhe kërkoni nga oda letër të re."
+          }
+        }
+      }
+    },
+    "pending.stillWaiting": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Still not confirmed. Checked {dateTime}."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ende nuk është konfirmuar. Verifikuar më {dateTime}."
+          }
+        }
+      }
+    },
+    "pending.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activation not confirmed yet"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktivizimi ende nuk është konfirmuar"
+          }
+        }
+      }
+    },
+    "profession.doctor": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doctor"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mjek/e"
+          }
+        }
+      }
+    },
+    "profession.midwife": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Midwife"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mami"
+          }
+        }
+      }
+    },
+    "profession.nurse": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nurse"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Infermier/e"
+          }
+        }
+      }
+    },
+    "profession.specialist_doctor": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Specialist doctor"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mjek/e specialist/e"
+          }
+        }
+      }
+    },
+    "profession.specialist_nurse": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Specialist nurse"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Infermier/e specialist/e"
+          }
+        }
+      }
+    },
+    "proof.canonical": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The exact text that was hashed"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Teksti i saktë nga i cili u llogarit gjurma"
+          }
+        }
+      }
+    },
+    "proof.canonicalMeta": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "{bytes} bytes · JCS (RFC 8785) · UTF-8"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "{bytes} bajtë · JCS (RFC 8785) · UTF-8"
+          }
+        }
+      }
+    },
+    "proof.chain": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chain"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blockchain-i"
+          }
+        }
+      }
+    },
+    "proof.chainValue": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "{name} (chain id {id})"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "{name} (ID-ja e rrjetit {id})"
+          }
+        }
+      }
+    },
+    "proof.computedHash": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Computed on this phone"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Llogaritur në këtë telefon"
+          }
+        }
+      }
+    },
+    "proof.computedHashHint": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SHA-256 of the record, canonicalised with JCS (RFC 8785)"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gjurma SHA-256 e regjistrimit, në JSON në formë kanonike sipas JCS (RFC 8785)"
+          }
+        }
+      }
+    },
+    "proof.contract": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Smart contract"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kontrata inteligjente"
+          }
+        }
+      }
+    },
+    "proof.deployed": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contract deployed by the issuing Chamber's wallet (its transaction no. {nonce})"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kontrata është krijuar nga portofoli digjital i odës lëshuese (transaksioni nr. {nonce} i këtij portofoli)"
+          }
+        }
+      }
+    },
+    "proof.issuerWallet": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chamber's wallet, pinned in this app"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Portofoli digjital i odës, i integruar në këtë aplikacion"
+          }
+        }
+      }
+    },
+    "proof.match": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Identical"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Identike"
+          }
+        }
+      }
+    },
+    "proof.matchCount": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Identical: all 64 characters match"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Identike: përputhen të 64 karakteret"
+          }
+        }
+      }
+    },
+    "proof.mismatch": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Different"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Të ndryshme"
+          }
+        }
+      }
+    },
+    "proof.notDeployed": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contract was not deployed by the wallet of either Chamber"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kontrata nuk është krijuar nga portofoli digjital i asnjërës prej odave"
+          }
+        }
+      }
+    },
+    "proof.notEstablished": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not established"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nuk u përcaktua"
+          }
+        }
+      }
+    },
+    "proof.notRead": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Could not be read"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nuk u arrit të lexohet"
+          }
+        }
+      }
+    },
+    "proof.onChainHash": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read from the smart contract"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lexuar nga kontrata inteligjente"
+          }
+        }
+      }
+    },
+    "proof.onChainHashHint": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "getChecksum({index}) over RPC"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "getChecksum({index}) përmes RPC"
+          }
+        }
+      }
+    },
+    "proof.owner": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anchored by"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Regjistruar në blockchain nga"
+          }
+        }
+      }
+    },
+    "proof.profileUnchecked": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not checked"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nuk u kontrollua"
+          }
+        }
+      }
+    },
+    "proof.profileUnverified": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Could not be verified"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nuk u verifikua"
+          }
+        }
+      }
+    },
+    "proof.profileVerified": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verified against its own contract"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "I verifikuar përmes kontratës së vet"
+          }
+        }
+      }
+    },
+    "proof.readThrough": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chain read through"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leximi nga blockchain-i bëhet përmes"
+          }
+        }
+      }
+    },
+    "proof.registryClaimNote": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reported by the Registry (not used for the verdict)"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vlera që jep Regjistri (nuk merret parasysh për përfundimin)"
+          }
+        }
+      }
+    },
+    "proof.serverMismatchChain": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The register names chain id {id}."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Regjistri tregon ID-në e rrjetit {id}."
+          }
+        }
+      }
+    },
+    "proof.tarId": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TAR id"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ID-ja e TAR-it"
+          }
+        }
+      }
+    },
+    "proof.version": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Version"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versioni"
+          }
+        }
+      }
+    },
+    "proof.versionOf": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Version {n} of {total}"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versioni {n} prej {total}"
+          }
+        }
+      }
+    },
+    "reason.config_unreachable": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The register could not be reached, so the check could not start. Check the connection and try again."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Regjistri nuk u përgjigj, prandaj verifikimi nuk filloi. Kontrolloni lidhjen me internet dhe provoni përsëri."
+          }
+        }
+      }
+    },
+    "reason.file_mismatch": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The file you presented differs from the version the Chamber recorded."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skedari që keni paraqitur ndryshon nga versioni që ka regjistruar oda."
+          }
+        }
+      }
+    },
+    "reason.invalid_id": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The reference is not a licence reference."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Referenca e shënuar nuk është referencë licence."
+          }
+        }
+      }
+    },
+    "reason.no_contract": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing has been recorded under this reference."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Me këtë referencë nuk është regjistruar asgjë."
+          }
+        }
+      }
+    },
+    "reason.no_such_version": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The file names a version that was never recorded."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skedari i referohet një versioni që nuk është regjistruar kurrë."
+          }
+        }
+      }
+    },
+    "reason.not_a_licence": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The record is authentic but is not a licence."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Regjistrimi është origjinal, por nuk është licencë."
+          }
+        }
+      }
+    },
+    "reason.not_configured": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Checks on this network are not available yet."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verifikimi në këtë rrjet ende nuk është në dispozicion."
+          }
+        }
+      }
+    },
+    "reason.number_mismatch": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The register answered with a licence that has a different number from the one you asked for. The licence you asked for was not checked."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Regjistri ktheu një licencë me numër tjetër nga ai që kërkuat. Licenca që kërkuat nuk është verifikuar."
+          }
+        }
+      }
+    },
+    "reason.profile_unreadable": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The licence type this record refers to could not be read, so the check is incomplete."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nuk u arrit të lexohet lloji i licencës të cilit i referohet ky regjistrim, prandaj verifikimi nuk është i plotë."
+          }
+        }
+      }
+    },
+    "reason.profile_unverified": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The licence type this record refers to could not be confirmed."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nuk u arrit të konfirmohet lloji i licencës të cilit i referohet ky regjistrim."
+          }
+        }
+      }
+    },
+    "reason.registry_behind": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The record store has not caught up with the latest change. Try again shortly."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Serveri i Regjistrit ende nuk e ka marrë ndryshimin e fundit. Provoni përsëri pas pak."
+          }
+        }
+      }
+    },
+    "reason.registry_mismatch": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The stored record differs from the version the Chamber recorded."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Të dhënat e ruajtura në serverin e Regjistrit ndryshojnë nga versioni që ka regjistruar oda."
+          }
+        }
+      }
+    },
+    "reason.registry_unreachable": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The register's record store could not be reached."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Serveri i Regjistrit nuk u përgjigj."
+          }
+        }
+      }
+    },
+    "reason.rpc_unreachable": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The public ledger could not be reached."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sistemi publik i verifikimit nuk u përgjigj."
+          }
+        }
+      }
+    },
+    "reason.server_mismatch": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The register named a different network or different Chamber wallets than this app trusts, so nothing was checked."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Regjistri tregoi një rrjet tjetër ose portofole digjitale të odave të ndryshme nga ato që njeh ky aplikacion, prandaj nuk u verifikua asgjë."
+          }
+        }
+      }
+    },
+    "reason.superseded_unreadable": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This file is an older version, and the current one could not be read."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ky skedar është version i mëparshëm, ndërsa versioni aktual nuk u arrit të lexohet."
+          }
+        }
+      }
+    },
+    "reason.unexpected": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Something unexpected happened during the check."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gjatë verifikimit ndodhi një gabim i papritur."
+          }
+        }
+      }
+    },
+    "reason.unknown_issuer": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The record was not registered by the wallet of either Chamber."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Regjistrimi nuk është bërë me portofolin digjital të asnjërës prej odave."
+          }
+        }
+      }
+    },
+    "reason.unknown_profile": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The record is not of the licence type of the Chamber that registered it."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Regjistrimi nuk i përket llojit të licencës së odës që e ka regjistruar."
+          }
+        }
+      }
+    },
+    "reason.withdrawal_unverified": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The register says this entry was withdrawn, but the Chamber's withdrawal notice could not be confirmed here, so nothing can be said about it."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sipas regjistrit, kjo licencë është tërhequr nga publikimi, por njoftimi i odës për tërheqjen nuk mund të konfirmohej këtu. Prandaj nuk mund të japim asnjë përgjigje për të."
+          }
+        }
+      }
+    },
+    "reason.withdrawn": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A withdrawal notice recorded by the same Chamber names this entry."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "E njëjta odë ka regjistruar një njoftim për tërheqjen e kësaj licence nga publikimi."
+          }
+        }
+      }
+    },
+    "reason.wrong_chain": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This reference belongs to a different network than this register uses."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kjo referencë i përket një rrjeti tjetër, jo atij që përdor ky regjistër."
+          }
+        }
+      }
+    },
+    "result.checkedAt": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Checked {dateTime}"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verifikuar më {dateTime}"
+          }
+        }
+      }
+    },
+    "result.identity.body": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This check confirms the licence. It does not confirm who is showing it to you."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ky verifikim konfirmon licencën, jo identitetin e personit që jua tregon."
+          }
+        }
+      }
+    },
+    "result.identity.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check the name against a photo ID"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Krahasoni emrin me një dokument identifikimi me fotografi"
+          }
+        }
+      }
+    },
+    "result.licenceOf": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licence of {name}"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licenca e bartësit {name}"
+          }
+        }
+      }
+    },
+    "result.pass.expired": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Expired on {date}"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skaduar më {date}"
+          }
+        }
+      }
+    },
+    "result.pass.issuedBy": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Issued by {issuer}"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lëshuar nga {issuer}"
+          }
+        }
+      }
+    },
+    "result.pass.notYetValid": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In force from {date}"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Në fuqi nga {date}"
+          }
+        }
+      }
+    },
+    "result.pass.revoked": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Revoked on {date}"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Revokuar më {date}"
+          }
+        }
+      }
+    },
+    "result.pass.suspended": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suspended on {date}"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pezulluar më {date}"
+          }
+        }
+      }
+    },
+    "result.presence.body": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This code was made {n} seconds ago by the phone the Chamber registered for this licence. The time comes from that phone's clock."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ky kod është krijuar para {n} sekondash nga telefoni që oda e ka regjistruar për këtë licencë. Koha merret nga ora e atij telefoni."
+          }
+        }
+      }
+    },
+    "result.presence.bodyNow": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This code was made just now by the phone the Chamber registered for this licence. The time comes from that phone's clock."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ky kod është krijuar tani nga telefoni që oda e ka regjistruar për këtë licencë. Koha merret nga ora e atij telefoni."
+          }
+        }
+      }
+    },
+    "result.presence.caution": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This code is old or was not made by the holder's phone. Ask to see it live in the app."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ky kod është i vjetër ose nuk është krijuar nga telefoni i bartësit. Kërkoni që t’jua tregojë drejtpërdrejt në aplikacion."
+          }
+        }
+      }
+    },
+    "result.presence.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shown by the holder's own phone"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "E paraqitur nga telefoni i bartësit"
+          }
+        }
+      }
+    },
+    "settings.about": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "About"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rreth aplikacionit"
+          }
+        }
+      }
+    },
+    "settings.dev.baseURL": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Address of the local web app"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adresa e versionit lokal të aplikacionit në ueb"
+          }
+        }
+      }
+    },
+    "settings.dev.invalid": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter an http or https address with a host, for example http://192.168.1.20:3000."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shënoni një adresë http ose https me emër hosti, p.sh. http://192.168.1.20:3000."
+          }
+        }
+      }
+    },
+    "settings.dev.note": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "For showing the demo on an iPhone: the Mac's LAN address and the web app's port. Only the address changes; the chain id and the Chambers' wallets stay built into the app."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Për ta paraqitur demonstrimin në iPhone: adresa e Mac-ut në rrjetin lokal (LAN) dhe porti i aplikacionit në ueb. Ndryshon vetëm adresa. ID-ja e rrjetit dhe portofolet digjitale të odave mbeten të integruara në aplikacion."
+          }
+        }
+      }
+    },
+    "settings.dev.reset": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Use localhost again"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kthehu te localhost"
+          }
+        }
+      }
+    },
+    "settings.dev.save": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save address"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ruaj adresën"
+          }
+        }
+      }
+    },
+    "settings.dev.saved": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saved. Quit and reopen the app to use it."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "U ruajt. Mbyllni dhe rihapni aplikacionin që të përdoret adresa e re."
+          }
+        }
+      }
+    },
+    "settings.dev.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Developer (Debug builds only)"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Për zhvilluesit (vetëm në versionet Debug)"
+          }
+        }
+      }
+    },
+    "settings.fonts": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Font licences"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licencat e fonteve"
+          }
+        }
+      }
+    },
+    "settings.fonts.note": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "These typefaces are bundled with the app under the SIL Open Font License 1.1."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Këto fonte përfshihen në aplikacion sipas licencës SIL Open Font License 1.1."
+          }
+        }
+      }
+    },
+    "settings.language": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Language"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gjuha"
+          }
+        }
+      }
+    },
+    "settings.language.en": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "English"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "English"
+          }
+        }
+      }
+    },
+    "settings.language.sq": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shqip"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shqip"
+          }
+        }
+      }
+    },
+    "settings.language.system": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phone's language"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gjuha e telefonit"
+          }
+        }
+      }
+    },
+    "settings.network": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Network"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rrjeti"
+          }
+        }
+      }
+    },
+    "settings.network.local": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Local test chain"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blockchain-i lokal për testim"
+          }
+        }
+      }
+    },
+    "settings.network.notReady": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not available yet"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ende nuk është në dispozicion"
+          }
+        }
+      }
+    },
+    "settings.network.note": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fixed for this build of the app; it cannot be changed here. The Chambers' wallets are built into the app, never taken from a server."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rrjeti është i caktuar për këtë version të aplikacionit dhe nuk mund të ndryshohet këtu. Portofolet digjitale të odave janë të integruara në aplikacion dhe nuk merren kurrë nga ndonjë server."
+          }
+        }
+      }
+    },
+    "settings.network.production": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Etherlink mainnet"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Etherlink mainnet"
+          }
+        }
+      }
+    },
+    "settings.network.ready": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ready"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gati"
+          }
+        }
+      }
+    },
+    "settings.network.register": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Register address"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adresa e regjistrit"
+          }
+        }
+      }
+    },
+    "settings.network.rpc": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chain read through"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leximi nga blockchain-i bëhet përmes"
+          }
+        }
+      }
+    },
+    "settings.network.status": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Status"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Statusi"
+          }
+        }
+      }
+    },
+    "settings.network.wallets": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chambers' wallets"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Portofolet digjitale të odave"
+          }
+        }
+      }
+    },
+    "settings.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cilësimet"
+          }
+        }
+      }
+    },
+    "settings.version": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Version"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versioni"
+          }
+        }
+      }
+    },
+    "specialty.anaesthesiology": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anaesthesiology"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anesteziologji"
+          }
+        }
+      }
+    },
+    "specialty.cardiology": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cardiology"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kardiologji"
+          }
+        }
+      }
+    },
+    "specialty.emergency_medicine": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Emergency medicine"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mjekësi emergjente"
+          }
+        }
+      }
+    },
+    "specialty.family_medicine": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Family medicine"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mjekësi familjare"
+          }
+        }
+      }
+    },
+    "specialty.general_surgery": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "General surgery"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kirurgji e përgjithshme"
+          }
+        }
+      }
+    },
+    "specialty.gynaecology_obstetrics": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gynaecology and obstetrics"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gjinekologji dhe obstetrikë"
+          }
+        }
+      }
+    },
+    "specialty.internal_medicine": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Internal medicine"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mjekësi interne"
+          }
+        }
+      }
+    },
+    "specialty.neurology": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neurology"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neurologji"
+          }
+        }
+      }
+    },
+    "specialty.orthopaedics": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orthopaedics"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ortopedi"
+          }
+        }
+      }
+    },
+    "specialty.paediatrics": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paediatrics"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pediatri"
+          }
+        }
+      }
+    },
+    "specialty.psychiatry": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Psychiatry"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Psikiatri"
+          }
+        }
+      }
+    },
+    "specialty.radiology": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Radiology"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Radiologji"
+          }
+        }
+      }
+    },
+    "status.active": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Active"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktive"
+          }
+        }
+      }
+    },
+    "status.expired": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Expired"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "E skaduar"
+          }
+        }
+      }
+    },
+    "status.not_yet_valid": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not yet in force"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ende pa hyrë në fuqi"
+          }
+        }
+      }
+    },
+    "status.revoked": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Revoked"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "E revokuar"
+          }
+        }
+      }
+    },
+    "status.suspended": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suspended"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "E pezulluar"
+          }
+        }
+      }
+    },
+    "status.withdrawn": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Withdrawn"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "E tërhequr"
+          }
+        }
+      }
+    },
+    "tab.check": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verifiko"
+          }
+        }
+      }
+    },
+    "tab.myLicence": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saved licence"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licenca e ruajtur"
+          }
+        }
+      }
+    },
+    "tab.myLicenceBound": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "My licence"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licenca ime"
+          }
+        }
+      }
+    },
+    "tab.settings": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cilësimet"
+          }
+        }
+      }
+    },
+    "unavailable.body": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Checks on the public network start once the Chambers' wallets are published in the app. Until then nothing is checked, and no answer is shown."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verifikimi në rrjetin publik fillon sapo portofolet digjitale të odave të publikohen në aplikacion. Deri atëherë nuk verifikohet asgjë dhe nuk shfaqet asnjë përgjigje."
+          }
+        }
+      }
+    },
+    "unavailable.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not available yet"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ende nuk është në dispozicion"
+          }
+        }
+      }
+    },
+    "verdict.expired": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licence expired"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licencë e skaduar"
+          }
+        }
+      }
+    },
+    "verdict.not_found": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No such licence"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licenca nuk u gjet"
+          }
+        }
+      }
+    },
+    "verdict.not_yet_valid": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licence not yet in force"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licenca ende nuk ka hyrë në fuqi"
+          }
+        }
+      }
+    },
+    "verdict.revoked": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licence revoked"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licencë e revokuar"
+          }
+        }
+      }
+    },
+    "verdict.suspended": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licence suspended"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licencë e pezulluar"
+          }
+        }
+      }
+    },
+    "verdict.tampered": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Altered document"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dokument i manipuluar"
+          }
+        }
+      }
+    },
+    "verdict.untrusted": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not issued by the Chamber"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nuk është lëshuar nga oda"
+          }
+        }
+      }
+    },
+    "verdict.unverifiable": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Could not be checked"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verifikimi nuk u krye"
+          }
+        }
+      }
+    },
+    "verdict.valid": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valid licence"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licencë e vlefshme"
+          }
+        }
+      }
+    },
+    "verdict.withdrawn": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Withdrawn by the Chamber"
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "E tërhequr nga publikimi"
+          }
+        }
+      }
+    },
+    "verdictDetail.expired": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This licence is authentic, but its validity ended on {date}."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kjo licencë është origjinale, por ka skaduar më {date}."
+          }
+        }
+      }
+    },
+    "verdictDetail.not_found": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "There is no licence with this reference in the register."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Në regjistër nuk gjendet asnjë licencë me këtë referencë."
+          }
+        }
+      }
+    },
+    "verdictDetail.not_yet_valid": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This licence is authentic, but it is not in force until {date}."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kjo licencë është origjinale, por hyn në fuqi më {date}."
+          }
+        }
+      }
+    },
+    "verdictDetail.revoked": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This licence is authentic, but the Chamber has revoked it. It is no longer valid."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kjo licencë është origjinale, por oda e ka revokuar. Licenca nuk është më e vlefshme."
+          }
+        }
+      }
+    },
+    "verdictDetail.suspended": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This licence is authentic, but the Chamber has suspended it. The holder may not practise at present."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kjo licencë është origjinale, por oda e ka pezulluar. Për momentin, bartësit nuk i lejohet ta ushtrojë profesionin."
+          }
+        }
+      }
+    },
+    "verdictDetail.tampered": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The content of this document does not match what the Chamber recorded. Do not rely on it."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Përmbajtja e këtij dokumenti nuk përputhet me të dhënat që ka regjistruar oda. Mos u bazoni në këtë dokument."
+          }
+        }
+      }
+    },
+    "verdictDetail.untrusted": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This record exists, but it was not issued by the Chamber it names."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ky regjistrim ekziston, por nuk është lëshuar nga oda që përmendet në të."
+          }
+        }
+      }
+    },
+    "verdictDetail.unverifiable": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The check could not be completed, so no answer can be given. Please try again."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verifikimi nuk përfundoi, prandaj nuk mund të japim përgjigje. Ju lutemi, provoni përsëri."
+          }
+        }
+      }
+    },
+    "verdictDetail.valid": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This licence is authentic and in force today."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kjo licencë është origjinale dhe sot është në fuqi."
+          }
+        }
+      }
+    },
+    "verdictDetail.withdrawn": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The Chamber that recorded this entry has withdrawn it from public view. Nothing about it is shown."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oda që e ka regjistruar këtë licencë e ka tërhequr nga publikimi. Prandaj nuk shfaqet asnjë e dhënë për të."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

@@ -1,0 +1,117 @@
+{
+  "recordedAt": "2026-11-29T09:49:25.000Z",
+  "licences": [
+    {
+      "number": "OIK-100003",
+      "id": "urn:tar:eip155.31337:dc64a140aa3e981100a9beca4e685f962f0cf6c9",
+      "issuer": "oik",
+      "version": 2,
+      "verdict": "valid",
+      "reason": "ok"
+    },
+    {
+      "number": "OIK-100004",
+      "id": "urn:tar:eip155.31337:5fc8d32690cc91d4c39d9d3abcbd16989f875707",
+      "issuer": "oik",
+      "version": 2,
+      "verdict": "valid",
+      "reason": "ok"
+    },
+    {
+      "number": "OIK-100005",
+      "id": "urn:tar:eip155.31337:0165878a594ca255338adfa4d48449f69242eb8f",
+      "issuer": "oik",
+      "version": 2,
+      "verdict": "suspended",
+      "reason": "ok"
+    },
+    {
+      "number": "OIK-100006",
+      "id": "urn:tar:eip155.31337:a513e6e4b8f2a923d98304ec87f64353c4d5c853",
+      "issuer": "oik",
+      "version": 3,
+      "verdict": "valid",
+      "reason": "ok"
+    },
+    {
+      "number": "OIK-100007",
+      "id": "urn:tar:eip155.31337:2279b7a0a67db372996a5fab50d91eaa73d2ebe6",
+      "issuer": "oik",
+      "version": 2,
+      "verdict": "revoked",
+      "reason": "ok"
+    },
+    {
+      "number": "OIK-100008",
+      "id": "urn:tar:eip155.31337:8a791620dd6260079bf849dc5567adc3f2fdc318",
+      "issuer": "oik",
+      "version": 1,
+      "verdict": "expired",
+      "reason": "ok"
+    },
+    {
+      "number": "OIK-100002",
+      "id": "urn:tar:eip155.31337:cf7ed3acca5a467e9e704c703e8d87f634fb0fc9",
+      "issuer": "oik",
+      "version": 1,
+      "verdict": "valid",
+      "reason": "ok"
+    },
+    {
+      "number": "OIK-100001",
+      "id": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "issuer": "oik",
+      "version": 1,
+      "verdict": "valid",
+      "reason": "ok"
+    },
+    {
+      "number": "OMK-100004",
+      "id": "urn:tar:eip155.31337:59f2f1fcfe2474fd5f0b9ba1e73ca90b143eb8d0",
+      "issuer": "omk",
+      "version": 2,
+      "verdict": "suspended",
+      "reason": "ok"
+    },
+    {
+      "number": "OMK-100005",
+      "id": "urn:tar:eip155.31337:c6ba8c3233ecf65b761049ef63466945c362edd2",
+      "issuer": "omk",
+      "version": 2,
+      "verdict": "revoked",
+      "reason": "ok"
+    },
+    {
+      "number": "OMK-100003",
+      "id": "urn:tar:eip155.31337:bcf26943c0197d2ee0e5d05c716be60cc2761508",
+      "issuer": "omk",
+      "version": 2,
+      "verdict": "valid",
+      "reason": "ok"
+    },
+    {
+      "number": "OMK-100006",
+      "id": "urn:tar:eip155.31337:1275d096b9dbf2347bd2a131fb6bdab0b4882487",
+      "issuer": "omk",
+      "version": 1,
+      "verdict": "not_yet_valid",
+      "reason": "ok"
+    },
+    {
+      "number": "OMK-100002",
+      "id": "urn:tar:eip155.31337:712516e61c8b383df4a63cfe83d7701bce54b03e",
+      "issuer": "omk",
+      "version": 1,
+      "verdict": "valid",
+      "reason": "ok"
+    },
+    {
+      "number": "OMK-100001",
+      "id": "urn:tar:eip155.31337:948b3c65b89df0b4894abe91e6d02fe579834f8f",
+      "issuer": "omk",
+      "version": 1,
+      "verdict": "valid",
+      "reason": "ok"
+    }
+  ]
+}

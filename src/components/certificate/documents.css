@@ -1,0 +1,597 @@
+/*
+ * The certificate (A4) and the badge (ID-1) as physical documents.
+ *
+ * Each document is its own size container and every measure inside is in "document millimetres":
+ * --mm is 1/210 of the sheet's width (1/85.6 of the badge's), so at print size it is exactly 1mm
+ * and on screen the whole document scales with the box it is put in. --pt is a typographic point
+ * at the same scale. Every class is prefixed `lc-` (this file is plain global CSS: the project's
+ * Turbopack rule for *.css does not produce CSS modules). Rules here are not in a cascade layer, so they win over Tailwind utilities
+ * on the shared components they wrap (Field, HashSeal).
+ *
+ * Civic: an official paper of the same institution as the site. A navy
+ * edge at the head and foot of the sheet, a navy rule with a teal hairline under the letterhead,
+ * Merriweather 700 for the title and the holder's name only, Source Sans 3 for everything else.
+ */
+
+/* ------------------------------------------------------------------ certificate (A4) */
+
+/*
+ * On screen the sheet is at least A4 in proportion and grows when its text needs more room (WCAG
+ * 1.4.12: a reader's own line, letter and word spacing must not cut off the verification band). With
+ * visible overflow, aspect-ratio is only a minimum height; the page fills the sheet as a flex item,
+ * so without extra spacing the sheet is exactly A4 as before. Printed, it is one fixed A4 box.
+ */
+.lc-sheet {
+  container-type: inline-size;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  aspect-ratio: 210 / 297;
+  overflow: visible;
+  background: #fff;
+  color: var(--ink);
+  print-color-adjust: exact;
+  -webkit-print-color-adjust: exact;
+}
+
+.lc-sheet::before,
+.lc-sheet::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  z-index: 1;
+  background: var(--ink-deep);
+}
+/* The head edge: 5mm of navy with a 1mm teal line under it. */
+.lc-sheet::before {
+  top: 0;
+  height: calc(100cqw / 210 * 5);
+  box-shadow: 0 calc(100cqw / 210 * 1) 0 var(--accent);
+}
+/* The foot edge: 2.5mm of navy. */
+.lc-sheet::after {
+  bottom: 0;
+  height: calc(100cqw / 210 * 2.5);
+}
+
+.lc-page {
+  --mm: calc(100cqw / 210);
+  --pt: calc(var(--mm) * 0.35278);
+  position: relative;
+  flex: 1 0 auto;
+  display: flex;
+  flex-direction: column;
+  padding: calc(var(--mm) * 20) calc(var(--mm) * 18) calc(var(--mm) * 14);
+  font-family: var(--font-sans);
+  font-size: calc(var(--pt) * 9);
+  line-height: 1.38;
+}
+
+@media print {
+  .lc-sheet {
+    overflow: hidden;
+  }
+}
+
+.lc-mono {
+  font-family: var(--font-mono);
+  font-variant-ligatures: none;
+  letter-spacing: 0.01em;
+}
+
+.lc-sep {
+  color: var(--ink-disabled);
+}
+
+.lc-placeholder {
+  color: var(--ink-disabled);
+}
+
+/*
+ * Vertical rhythm. The sheet has four blocks (letterhead with band, holder, particulars,
+ * verification with footer). Nothing inside a block stretches; the free height of the page is
+ * shared equally by the three gaps between the blocks, so the blocks sit evenly down the page and
+ * the verification band stays at the foot. A gap never closes below 9mm; below 5mm when a
+ * not-in-force band takes its room, so that sheet still fits one A4 page (with 9mm a suspended
+ * licence of the nurses' chamber, whose name runs to three lines, was 10mm too tall and lost its
+ * footer in print). The PDF follows the same rule (pdf/certificate.ts).
+ */
+.lc-page > * {
+  flex-shrink: 0;
+}
+.lc-page > .lc-gap {
+  flex: 1 1 0;
+  min-height: calc(var(--mm) * 9);
+}
+.lc-page:has(> .lc-void) > .lc-gap {
+  min-height: calc(var(--mm) * 5);
+}
+
+/* Letterhead */
+.lc-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  column-gap: calc(var(--mm) * 8);
+}
+.lc-issuer {
+  display: flex;
+  align-items: flex-start;
+  gap: calc(var(--mm) * 3);
+}
+.lc-mark {
+  width: calc(var(--mm) * 9);
+  height: calc(var(--mm) * 9);
+  flex: none;
+  color: var(--ink-deep);
+  margin-top: calc(var(--mm) * 0.3);
+}
+.lc-issuerSq {
+  font-size: calc(var(--pt) * 12.5);
+  line-height: 1.25;
+  font-weight: 700;
+  color: var(--ink-deep);
+  max-width: calc(var(--mm) * 110);
+}
+.lc-issuerEn {
+  margin-top: calc(var(--mm) * 0.6);
+  font-size: calc(var(--pt) * 10);
+  line-height: 1.3;
+  color: var(--ink-2);
+}
+.lc-docNo {
+  text-align: right;
+}
+.lc-docNoLabel {
+  font-size: calc(var(--pt) * 8);
+  font-weight: 600;
+  color: var(--ink-2);
+}
+.lc-docNoValue {
+  margin-top: calc(var(--mm) * 0.8);
+  font-size: calc(var(--pt) * 10.5);
+  font-weight: 600;
+  color: var(--ink-deep);
+}
+
+/* Under the letterhead: a navy rule with a teal hairline beneath it, then the guilloché. */
+.lc-band,
+.lc-bandRule {
+  display: block;
+  margin-top: calc(var(--mm) * 6);
+  width: 100%;
+  padding-top: calc(var(--mm) * 2.5);
+  border-top: calc(var(--pt) * 2) solid var(--ink-deep);
+  box-shadow: inset 0 calc(var(--pt) * 1.2) 0 #fff, inset 0 calc(var(--pt) * 2.4) 0 var(--accent);
+  height: calc(var(--mm) * 8.5);
+  box-sizing: border-box;
+}
+
+/* Title and holder */
+.lc-title {
+  font-family: var(--font-serif);
+  font-size: calc(var(--pt) * 13);
+  line-height: 1.3;
+  font-weight: 700;
+  color: var(--ink-deep);
+}
+.lc-title .lc-sep {
+  font-family: var(--font-sans);
+  font-weight: 400;
+}
+.lc-name {
+  margin-top: calc(var(--mm) * 4);
+  padding-bottom: calc(var(--mm) * 3);
+  border-bottom: calc(var(--pt) * 1) solid var(--accent);
+  font-family: var(--font-serif);
+  font-size: calc(var(--pt) * 28);
+  line-height: 1.15;
+  font-weight: 700;
+  color: var(--ink);
+  text-wrap: balance;
+}
+.lc-statement {
+  margin-top: calc(var(--mm) * 4);
+  max-width: calc(var(--mm) * 130);
+  font-size: calc(var(--pt) * 10.5);
+  line-height: 1.42;
+  color: var(--ink-2);
+}
+.lc-statement > span + span {
+  margin-top: calc(var(--mm) * 1);
+  color: var(--ink-2);
+}
+
+/*
+ * Not in force: a full-width struck band across the face, between the holder and the
+ * particulars. The diagonal hatching reads as "void" in colour and in greyscale; the words sit
+ * on white so they stay legible.
+ */
+.lc-void {
+  margin-top: calc(var(--mm) * 9);
+  padding: calc(var(--mm) * 2.6);
+  border-top: calc(var(--pt) * 1.5) solid var(--tone);
+  border-bottom: calc(var(--pt) * 1.5) solid var(--tone);
+  background: repeating-linear-gradient(
+    -45deg,
+    color-mix(in srgb, var(--tone) 32%, transparent) 0 calc(var(--mm) * 0.35),
+    transparent calc(var(--mm) * 0.35) calc(var(--mm) * 1.8)
+  );
+}
+.lc-voidInner {
+  display: flex;
+  align-items: flex-start;
+  gap: calc(var(--mm) * 4);
+  padding: calc(var(--mm) * 4) calc(var(--mm) * 5);
+  background: #fff;
+}
+.lc-voidIcon {
+  flex: none;
+  width: calc(var(--mm) * 8);
+  height: calc(var(--mm) * 8);
+  margin-top: calc(var(--mm) * 0.4);
+  color: var(--tone);
+}
+.lc-voidText {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--mm) * 1.2);
+  min-width: 0;
+}
+.lc-voidStatus {
+  font-size: calc(var(--pt) * 22);
+  line-height: 1.1;
+  font-weight: 700;
+  color: var(--tone);
+}
+.lc-voidLine {
+  font-size: calc(var(--pt) * 10.5);
+  font-weight: 700;
+  color: var(--tone-ink);
+}
+.lc-voidDetail {
+  font-size: calc(var(--pt) * 9);
+  color: var(--ink-2);
+}
+
+/*
+ * Particulars: shared <Field>s on the sheet's 12-column grid. Six fields are three over three
+ * (each spans 4); a specialist's seven are three over four (the lower row spans 3 each).
+ */
+.lc-fields {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: calc(var(--mm) * 6);
+  row-gap: calc(var(--mm) * 6);
+}
+.lc-fieldThird {
+  grid-column: span 4;
+}
+.lc-fieldQuarter {
+  grid-column: span 3;
+}
+.lc-field {
+  gap: 0;
+  border-top: calc(var(--pt) * 1.5) solid var(--ink-deep);
+  padding-top: calc(var(--mm) * 2.2);
+}
+/* The shared <Field> is 14px over 17px on screen; on the sheet it is set in points. */
+.lc-field > span:first-child {
+  font-size: calc(var(--pt) * 8.5);
+  line-height: 1.3;
+  font-weight: 600;
+  color: var(--ink-2);
+}
+.lc-field > span:last-child {
+  margin-top: calc(var(--mm) * 1.6);
+  font-size: calc(var(--pt) * 11.5);
+  line-height: 1.3;
+  font-weight: 700;
+  color: var(--ink);
+}
+.lc-fieldEn {
+  font-weight: 400;
+  color: var(--ink-2);
+}
+.lc-statusValue {
+  display: flex;
+  align-items: flex-start;
+  gap: calc(var(--mm) * 1.6);
+}
+.lc-statusIcon {
+  flex: none;
+  width: calc(var(--pt) * 11);
+  height: calc(var(--pt) * 11);
+  margin-top: calc(var(--pt) * 1.6);
+}
+
+/* Verification band */
+.lc-verify {
+  display: grid;
+  grid-template-columns: calc(var(--mm) * 34) minmax(0, 1fr) calc(var(--mm) * 30);
+  column-gap: calc(var(--mm) * 7);
+  align-items: start;
+  padding: calc(var(--mm) * 6);
+  border: calc(var(--pt) * 1.5) solid var(--accent);
+  border-radius: calc(var(--mm) * 1);
+}
+.lc-seal {
+  position: relative;
+  width: calc(var(--mm) * 34);
+  height: calc(var(--mm) * 34);
+  color: var(--ink-deep);
+}
+.lc-seal > span {
+  width: 100% !important;
+  height: 100% !important;
+  color: var(--ink-deep) !important;
+}
+.lc-seal > span svg {
+  width: 100%;
+  height: 100%;
+}
+.lc-sealMark {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: calc(var(--mm) * 7);
+  height: calc(var(--mm) * 7);
+  transform: translate(-50%, -50%);
+  color: var(--ink-deep);
+}
+.lc-verifyText {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--mm) * 2.2);
+  min-width: 0;
+}
+.lc-verifyTitle {
+  font-size: calc(var(--pt) * 11);
+  font-weight: 700;
+  color: var(--ink-deep);
+  line-height: 1.3;
+}
+.lc-verifyLead {
+  margin-top: calc(var(--mm) * 0.6);
+  font-size: calc(var(--pt) * 9);
+  color: var(--ink-2);
+}
+.lc-shortLink {
+  display: block;
+  margin-top: calc(var(--mm) * 0.6);
+  font-size: calc(var(--pt) * 10.5);
+  font-weight: 600;
+  color: var(--brand);
+  text-decoration: underline;
+  text-decoration-thickness: calc(var(--pt) * 0.5);
+  text-underline-offset: 0.15em;
+  overflow-wrap: anywhere;
+}
+.lc-smallLabel {
+  font-size: calc(var(--pt) * 8);
+  font-weight: 600;
+  color: var(--ink-2);
+}
+.lc-hex {
+  margin-top: calc(var(--mm) * 0.6);
+  display: grid;
+  grid-template-columns: repeat(8, max-content);
+  column-gap: calc(var(--mm) * 1.6);
+  font-size: calc(var(--pt) * 8);
+  line-height: 1.45;
+  color: var(--ink-2);
+}
+.lc-note {
+  font-size: calc(var(--pt) * 8);
+  line-height: 1.38;
+  color: var(--ink-3);
+}
+.lc-qr {
+  width: calc(var(--mm) * 30);
+  height: calc(var(--mm) * 30);
+  justify-self: end;
+}
+.lc-qrPending {
+  width: calc(var(--mm) * 30);
+  height: calc(var(--mm) * 30);
+  justify-self: end;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  border: calc(var(--pt) * 0.75) dashed var(--line-strong);
+  font-size: calc(var(--pt) * 8);
+  color: var(--ink-3);
+}
+
+.lc-footer {
+  margin-top: calc(var(--mm) * 7);
+  display: flex;
+  justify-content: space-between;
+  gap: calc(var(--mm) * 8);
+  font-size: calc(var(--pt) * 8);
+  line-height: 1.38;
+  color: var(--ink-3);
+}
+.lc-footer > :last-child {
+  text-align: right;
+}
+
+/* ------------------------------------------------------------------ badge (ID-1, 85.6 x 54 mm) */
+
+.lc-badge {
+  container-type: inline-size;
+  position: relative;
+  width: 100%;
+  aspect-ratio: 85.6 / 54;
+  print-color-adjust: exact;
+  -webkit-print-color-adjust: exact;
+}
+.lc-card {
+  --mm: calc(100cqw / 85.6);
+  --pt: calc(var(--mm) * 0.35278);
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) calc(var(--mm) * 18);
+  grid-template-rows: minmax(0, 1fr);
+  column-gap: calc(var(--mm) * 3.5);
+  padding: calc(var(--mm) * 4);
+  border-radius: calc(var(--mm) * 3);
+  background: #fff;
+  color: var(--ink);
+  /* The cutting line. */
+  box-shadow: inset 0 0 0 calc(var(--pt) * 0.5) var(--line-strong);
+  padding-top: calc(var(--mm) * 6);
+  font-family: var(--font-sans);
+  font-size: calc(var(--pt) * 7);
+  line-height: 1.3;
+}
+/* The navy head edge of the card, with its teal line (as on the certificate). */
+.lc-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: calc(var(--mm) * 2.2);
+  background: var(--ink-deep);
+  box-shadow: 0 calc(var(--mm) * 0.5) 0 var(--accent);
+}
+.lc-card[data-void] {
+  padding-bottom: calc(var(--mm) * 10);
+}
+/* A not-in-force card gives the strip its room; the longest case (a two-line name or a
+   specialist's two-line specialty) still fits because these gaps close up a little. */
+.lc-card[data-void] .lc-badgeName {
+  margin-top: calc(var(--mm) * 3);
+}
+.lc-card[data-void] .lc-badgeFields {
+  gap: calc(var(--mm) * 1.2);
+}
+.lc-badgeMain {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.lc-badgeIssuer {
+  display: flex;
+  align-items: flex-start;
+  gap: calc(var(--mm) * 1.6);
+  font-size: calc(var(--pt) * 6.5);
+  line-height: 1.25;
+}
+.lc-badgeIssuer .lc-mark {
+  width: calc(var(--mm) * 4.4);
+  height: calc(var(--mm) * 4.4);
+  margin-top: 0;
+}
+.lc-badgeIssuerSq {
+  font-weight: 700;
+  color: var(--ink-deep);
+}
+.lc-badgeIssuerEn {
+  color: var(--ink-2);
+}
+.lc-badgeName {
+  margin-top: calc(var(--mm) * 3.5);
+  font-family: var(--font-serif);
+  font-size: calc(var(--pt) * 10.5);
+  line-height: 1.2;
+  font-weight: 700;
+}
+.lc-badgeProfession {
+  margin-top: calc(var(--mm) * 1);
+  font-size: calc(var(--pt) * 7);
+  color: var(--ink-2);
+}
+.lc-badgeSpecialty {
+  margin-top: calc(var(--mm) * 0.3);
+  font-size: calc(var(--pt) * 7);
+  line-height: 1.25;
+  color: var(--ink-2);
+}
+.lc-badgeFields {
+  margin-top: auto;
+  padding-top: calc(var(--mm) * 1.4);
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--mm) * 1.6);
+}
+.lc-badgeLabel {
+  display: block;
+  font-size: calc(var(--pt) * 6.5);
+  font-weight: 600;
+  color: var(--ink-2);
+}
+.lc-badgeNumber {
+  display: block;
+  font-size: calc(var(--pt) * 8.5);
+  font-weight: 600;
+  color: var(--ink-deep);
+}
+.lc-badgeValue {
+  display: block;
+  font-size: calc(var(--pt) * 7.5);
+  font-weight: 700;
+}
+.lc-badgeSide {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: space-between;
+  min-height: 0;
+}
+.lc-badgeSeal {
+  position: relative;
+  width: calc(var(--mm) * 12);
+  height: calc(var(--mm) * 12);
+}
+.lc-badgeSeal > span {
+  width: 100% !important;
+  height: 100% !important;
+  color: var(--ink-deep) !important;
+}
+.lc-badgeSeal > span svg {
+  width: 100%;
+  height: 100%;
+}
+.lc-badgeQr {
+  width: calc(var(--mm) * 18);
+  height: calc(var(--mm) * 18);
+}
+.lc-badgeStrip {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: calc(var(--mm) * 8);
+  display: flex;
+  align-items: center;
+  gap: calc(var(--mm) * 1.6);
+  padding: 0 calc(var(--mm) * 4);
+  border-top: calc(var(--pt) * 1.25) solid var(--tone);
+  background: repeating-linear-gradient(
+    -45deg,
+    color-mix(in srgb, var(--tone) 30%, transparent) 0 calc(var(--mm) * 0.3),
+    transparent calc(var(--mm) * 0.3) calc(var(--mm) * 1.4)
+  );
+}
+.lc-badgeStrip > span {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(var(--mm) * 1.2);
+  background: #fff;
+  padding: calc(var(--mm) * 0.5) calc(var(--mm) * 1.6);
+  font-size: calc(var(--pt) * 7.5);
+  font-weight: 700;
+  color: var(--tone-ink);
+}
+.lc-badgeStripIcon {
+  width: calc(var(--pt) * 8);
+  height: calc(var(--pt) * 8);
+  color: var(--tone);
+}

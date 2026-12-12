@@ -1,0 +1,142 @@
+/*
+ * The printed certificate of good standing (A4), in the manner of the holder letter
+ * (src/components/certificate/holder-letter.css): its own size container, every measure in
+ * "document millimetres" (--mm is 1/210 of the sheet's width, exactly 1mm at print size), Civic
+ * colours, Merriweather for the title and the holder's name only. Paper is always white, so the
+ * colours are fixed rather than themed. Classes are prefixed `gs-`.
+ */
+.gs-sheet {
+  container-type: inline-size;
+  position: relative;
+  width: 100%;
+  aspect-ratio: 210 / 297;
+  overflow: hidden;
+  background: #fff;
+  color: #1b1b1b;
+  print-color-adjust: exact;
+  -webkit-print-color-adjust: exact;
+}
+.gs-sheet::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: calc(100cqw / 210 * 5);
+  background: #112f4e;
+  box-shadow: 0 calc(100cqw / 210 * 1) 0 #0081a1;
+}
+.gs-page {
+  --mm: calc(100cqw / 210);
+  --pt: calc(var(--mm) * 0.35278);
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--mm) * 6);
+  padding: calc(var(--mm) * 16) calc(var(--mm) * 20) calc(var(--mm) * 12);
+  font-family: var(--font-sans);
+  font-size: calc(var(--pt) * 10);
+  line-height: 1.4;
+}
+.gs-page p, .gs-page h1, .gs-page h2, .gs-page dl, .gs-page dd, .gs-page figure { margin: 0; }
+.gs-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: calc(var(--mm) * 6);
+  border-bottom: calc(var(--pt) * 2) solid #112f4e;
+  padding-bottom: calc(var(--mm) * 3);
+}
+.gs-chamber { font-weight: 700; color: #112f4e; font-size: calc(var(--pt) * 12); }
+.gs-country { color: #3d4551; font-size: calc(var(--pt) * 9.5); }
+.gs-issued { text-align: right; font-size: calc(var(--pt) * 9.5); color: #3d4551; white-space: nowrap; }
+.gs-issued strong { display: block; color: #1b1b1b; font-size: calc(var(--pt) * 11); }
+.gs-title {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: calc(var(--pt) * 19);
+  line-height: 1.25;
+  color: #112f4e;
+}
+/*
+ * The statement as a notice in the site's manner (`Notice` in src/components/shared/layout.tsx), set
+ * for paper: a frame in the valid tone (--valid, #146f3d), the statement itself as the head strip
+ * with the site's check glyph in white on green, the measures and the scope on white below. Sizes
+ * are a little tighter than the old block so the sheet keeps its one page.
+ */
+.gs-statement {
+  flex: none;
+  border: calc(var(--pt) * 1.5) solid #146f3d;
+  border-radius: calc(var(--mm) * 1);
+  overflow: hidden;
+  background: #fff;
+  font-size: calc(var(--pt) * 10.5);
+  line-height: 1.4;
+}
+.gs-statement-head {
+  display: flex;
+  align-items: flex-start;
+  gap: calc(var(--mm) * 2.2);
+  padding: calc(var(--mm) * 2) calc(var(--mm) * 3.5);
+  background: #146f3d;
+  color: #fff;
+  font-weight: 700;
+  --glyph-cut: #146f3d;
+}
+.gs-statement-icon { flex: none; width: calc(var(--mm) * 4.5); height: calc(var(--mm) * 4.5); margin-top: calc(var(--mm) * 0.2); }
+.gs-statement-body {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--mm) * 1.5);
+  padding: calc(var(--mm) * 2) calc(var(--mm) * 3.5) calc(var(--mm) * 2.5);
+}
+.gs-measures {
+  margin: 0;
+  padding-left: calc(var(--mm) * 5);
+  list-style: disc;
+  font-weight: 700;
+}
+.gs-scope { font-size: calc(var(--pt) * 9); color: #3d4551; }
+.gs-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: calc(var(--mm) * 3.5) calc(var(--mm) * 10);
+  border-top: calc(var(--pt) * 0.75) dotted #5c6470;
+  padding-top: calc(var(--mm) * 5);
+}
+.gs-fields .gs-wide { grid-column: 1 / -1; }
+.gs-fields dt { font-size: calc(var(--pt) * 8.5); color: #5c6470; }
+.gs-fields dd { font-size: calc(var(--pt) * 11); }
+.gs-name { font-family: var(--font-serif); font-weight: 700; color: #112f4e; }
+.gs-mono { font-family: var(--font-mono); font-variant-ligatures: none; }
+.gs-strong { font-weight: 700; }
+.gs-check {
+  display: grid;
+  grid-template-columns: 1fr calc(var(--mm) * 46);
+  gap: calc(var(--mm) * 8);
+  align-items: center;
+  border: calc(var(--pt) * 1.5) solid #112f4e;
+  padding: calc(var(--mm) * 5);
+}
+.gs-check-text { display: flex; flex-direction: column; gap: calc(var(--mm) * 3); }
+.gs-check-caption { font-weight: 700; font-size: calc(var(--pt) * 11); color: #112f4e; }
+.gs-link {
+  font-family: var(--font-mono);
+  font-variant-ligatures: none;
+  font-size: calc(var(--pt) * 8);
+  line-height: 1.5;
+  word-break: break-all;
+  color: #1b1b1b;
+}
+.gs-checked { font-size: calc(var(--pt) * 9); color: #3d4551; }
+.gs-qr-code { width: 100%; height: auto; }
+.gs-foot {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--mm) * 1);
+  font-size: calc(var(--pt) * 7.5);
+  color: #5c6470;
+  border-top: calc(var(--pt) * 0.75) solid #a9aeb1;
+  padding-top: calc(var(--mm) * 2.5);
+}
+.gs-foot .gs-mono { word-break: break-all; }

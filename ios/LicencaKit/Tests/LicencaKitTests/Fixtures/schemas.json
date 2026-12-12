@@ -1,0 +1,1285 @@
+{
+  "licence": [
+    {
+      "name": "nurse",
+      "value": {
+        "@context": "urn:tar:eip155.31337:e7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "@type": "NursingLicence",
+        "licenceNumber": "OIK-100001",
+        "holderName": "Arbër Çollaku",
+        "profession": "nurse",
+        "status": "active",
+        "validFrom": "2025-03-10",
+        "validUntil": "2030-03-09",
+        "event": {
+          "type": "issued",
+          "date": "2025-03-10T09:00:00Z"
+        }
+      },
+      "valid": true
+    },
+    {
+      "name": "doctor specialist",
+      "value": {
+        "@context": "urn:tar:eip155.31337:71c95911e9a5d330f4d621842ec243ee1343292e",
+        "@type": "MedicalLicence",
+        "licenceNumber": "OMK-100003",
+        "holderName": "Besnik Kelmendi",
+        "profession": "specialist_doctor",
+        "status": "active",
+        "validFrom": "2025-03-10",
+        "validUntil": "2030-03-09",
+        "event": {
+          "type": "issued",
+          "date": "2025-03-10T09:00:00Z"
+        },
+        "specialty": "paediatrics"
+      },
+      "valid": true
+    },
+    {
+      "name": "general doctor",
+      "value": {
+        "@context": "urn:tar:eip155.31337:71c95911e9a5d330f4d621842ec243ee1343292e",
+        "@type": "MedicalLicence",
+        "licenceNumber": "OMK-100003",
+        "holderName": "Besnik Kelmendi",
+        "profession": "doctor",
+        "status": "active",
+        "validFrom": "2025-03-10",
+        "validUntil": "2030-03-09",
+        "event": {
+          "type": "issued",
+          "date": "2025-03-10T09:00:00Z"
+        }
+      },
+      "valid": true
+    },
+    {
+      "name": "specialist without specialty",
+      "value": {
+        "@context": "urn:tar:eip155.31337:71c95911e9a5d330f4d621842ec243ee1343292e",
+        "@type": "MedicalLicence",
+        "licenceNumber": "OMK-100003",
+        "holderName": "Besnik Kelmendi",
+        "profession": "specialist_doctor",
+        "status": "active",
+        "validFrom": "2025-03-10",
+        "validUntil": "2030-03-09",
+        "event": {
+          "type": "issued",
+          "date": "2025-03-10T09:00:00Z"
+        }
+      },
+      "valid": false
+    },
+    {
+      "name": "doctor with specialty",
+      "value": {
+        "@context": "urn:tar:eip155.31337:71c95911e9a5d330f4d621842ec243ee1343292e",
+        "@type": "MedicalLicence",
+        "licenceNumber": "OMK-100003",
+        "holderName": "Besnik Kelmendi",
+        "profession": "doctor",
+        "status": "active",
+        "validFrom": "2025-03-10",
+        "validUntil": "2030-03-09",
+        "event": {
+          "type": "issued",
+          "date": "2025-03-10T09:00:00Z"
+        },
+        "specialty": "paediatrics"
+      },
+      "valid": false
+    },
+    {
+      "name": "nurse with specialty",
+      "value": {
+        "@context": "urn:tar:eip155.31337:e7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "@type": "NursingLicence",
+        "licenceNumber": "OIK-100001",
+        "holderName": "Arbër Çollaku",
+        "profession": "nurse",
+        "status": "active",
+        "validFrom": "2025-03-10",
+        "validUntil": "2030-03-09",
+        "event": {
+          "type": "issued",
+          "date": "2025-03-10T09:00:00Z"
+        },
+        "specialty": "paediatrics"
+      },
+      "valid": false
+    },
+    {
+      "name": "unknown specialty",
+      "value": {
+        "@context": "urn:tar:eip155.31337:71c95911e9a5d330f4d621842ec243ee1343292e",
+        "@type": "MedicalLicence",
+        "licenceNumber": "OMK-100003",
+        "holderName": "Besnik Kelmendi",
+        "profession": "specialist_doctor",
+        "status": "active",
+        "validFrom": "2025-03-10",
+        "validUntil": "2030-03-09",
+        "event": {
+          "type": "issued",
+          "date": "2025-03-10T09:00:00Z"
+        },
+        "specialty": "dentistry"
+      },
+      "valid": false
+    },
+    {
+      "name": "specialty null",
+      "value": {
+        "@context": "urn:tar:eip155.31337:71c95911e9a5d330f4d621842ec243ee1343292e",
+        "@type": "MedicalLicence",
+        "licenceNumber": "OMK-100003",
+        "holderName": "Besnik Kelmendi",
+        "profession": "specialist_doctor",
+        "status": "active",
+        "validFrom": "2025-03-10",
+        "validUntil": "2030-03-09",
+        "event": {
+          "type": "issued",
+          "date": "2025-03-10T09:00:00Z"
+        },
+        "specialty": null
+      },
+      "valid": false
+    },
+    {
+      "name": "number prefix of other chamber",
+      "value": {
+        "@context": "urn:tar:eip155.31337:e7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "@type": "NursingLicence",
+        "licenceNumber": "OMK-100001",
+        "holderName": "Arbër Çollaku",
+        "profession": "nurse",
+        "status": "active",
+        "validFrom": "2025-03-10",
+        "validUntil": "2030-03-09",
+        "event": {
+          "type": "issued",
+          "date": "2025-03-10T09:00:00Z"
+        }
+      },
+      "valid": false
+    },
+    {
+      "name": "profession of other chamber",
+      "value": {
+        "@context": "urn:tar:eip155.31337:e7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "@type": "NursingLicence",
+        "licenceNumber": "OIK-100001",
+        "holderName": "Arbër Çollaku",
+        "profession": "doctor",
+        "status": "active",
+        "validFrom": "2025-03-10",
+        "validUntil": "2030-03-09",
+        "event": {
+          "type": "issued",
+          "date": "2025-03-10T09:00:00Z"
+        }
+      },
+      "valid": false
+    },
+    {
+      "name": "unknown type",
+      "value": {
+        "@context": "urn:tar:eip155.31337:e7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "@type": "Diploma",
+        "licenceNumber": "OIK-100001",
+        "holderName": "Arbër Çollaku",
+        "profession": "nurse",
+        "status": "active",
+        "validFrom": "2025-03-10",
+        "validUntil": "2030-03-09",
+        "event": {
+          "type": "issued",
+          "date": "2025-03-10T09:00:00Z"
+        }
+      },
+      "valid": false
+    },
+    {
+      "name": "bad number",
+      "value": {
+        "@context": "urn:tar:eip155.31337:e7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "@type": "NursingLicence",
+        "licenceNumber": "OIK-10001",
+        "holderName": "Arbër Çollaku",
+        "profession": "nurse",
+        "status": "active",
+        "validFrom": "2025-03-10",
+        "validUntil": "2030-03-09",
+        "event": {
+          "type": "issued",
+          "date": "2025-03-10T09:00:00Z"
+        }
+      },
+      "valid": false
+    },
+    {
+      "name": "lower-case number",
+      "value": {
+        "@context": "urn:tar:eip155.31337:e7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "@type": "NursingLicence",
+        "licenceNumber": "oik-100001",
+        "holderName": "Arbër Çollaku",
+        "profession": "nurse",
+        "status": "active",
+        "validFrom": "2025-03-10",
+        "validUntil": "2030-03-09",
+        "event": {
+          "type": "issued",
+          "date": "2025-03-10T09:00:00Z"
+        }
+      },
+      "valid": false
+    },
+    {
+      "name": "number with full-width digits",
+      "value": {
+        "@context": "urn:tar:eip155.31337:e7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "@type": "NursingLicence",
+        "licenceNumber": "OIK-１００００１",
+        "holderName": "Arbër Çollaku",
+        "profession": "nurse",
+        "status": "active",
+        "validFrom": "2025-03-10",
+        "validUntil": "2030-03-09",
+        "event": {
+          "type": "issued",
+          "date": "2025-03-10T09:00:00Z"
+        }
+      },
+      "valid": false
+    },
+    {
+      "name": "30 February",
+      "value": {
+        "@context": "urn:tar:eip155.31337:e7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "@type": "NursingLicence",
+        "licenceNumber": "OIK-100001",
+        "holderName": "Arbër Çollaku",
+        "profession": "nurse",
+        "status": "active",
+        "validFrom": "2026-02-30",
+        "validUntil": "2030-03-09",
+        "event": {
+          "type": "issued",
+          "date": "2025-03-10T09:00:00Z"
+        }
+      },
+      "valid": false
+    },
+    {
+      "name": "29 February leap",
+      "value": {
+        "@context": "urn:tar:eip155.31337:e7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "@type": "NursingLicence",
+        "licenceNumber": "OIK-100001",
+        "holderName": "Arbër Çollaku",
+        "profession": "nurse",
+        "status": "active",
+        "validFrom": "2024-02-29",
+        "validUntil": "2030-03-09",
+        "event": {
+          "type": "issued",
+          "date": "2025-03-10T09:00:00Z"
+        }
+      },
+      "valid": true
+    },
+    {
+      "name": "29 February non-leap",
+      "value": {
+        "@context": "urn:tar:eip155.31337:e7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "@type": "NursingLicence",
+        "licenceNumber": "OIK-100001",
+        "holderName": "Arbër Çollaku",
+        "profession": "nurse",
+        "status": "active",
+        "validFrom": "2025-02-29",
+        "validUntil": "2030-03-09",
+        "event": {
+          "type": "issued",
+          "date": "2025-03-10T09:00:00Z"
+        }
+      },
+      "valid": false
+    },
+    {
+      "name": "1900-02-29",
+      "value": {
+        "@context": "urn:tar:eip155.31337:e7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "@type": "NursingLicence",
+        "licenceNumber": "OIK-100001",
+        "holderName": "Arbër Çollaku",
+        "profession": "nurse",
+        "status": "active",
+        "validFrom": "1900-02-29",
+        "validUntil": "2030-03-09",
+        "event": {
+          "type": "issued",
+          "date": "2025-03-10T09:00:00Z"
+        }
+      },
+      "valid": false
+    },
+    {
+      "name": "2000-02-29",
+      "value": {
+        "@context": "urn:tar:eip155.31337:e7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "@type": "NursingLicence",
+        "licenceNumber": "OIK-100001",
+        "holderName": "Arbër Çollaku",
+        "profession": "nurse",
+        "status": "active",
+        "validFrom": "2000-02-29",
+        "validUntil": "2030-03-09",
+        "event": {
+          "type": "issued",
+          "date": "2025-03-10T09:00:00Z"
+        }
+      },
+      "valid": true
+    },
+    {
+      "name": "month 13",
+      "value": {
+        "@context": "urn:tar:eip155.31337:e7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "@type": "NursingLicence",
+        "licenceNumber": "OIK-100001",
+        "holderName": "Arbër Çollaku",
+        "profession": "nurse",
+        "status": "active",
+        "validFrom": "2025-03-10",
+        "validUntil": "2030-13-01",
+        "event": {
+          "type": "issued",
+          "date": "2025-03-10T09:00:00Z"
+        }
+      },
+      "valid": false
+    },
+    {
+      "name": "day 00",
+      "value": {
+        "@context": "urn:tar:eip155.31337:e7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "@type": "NursingLicence",
+        "licenceNumber": "OIK-100001",
+        "holderName": "Arbër Çollaku",
+        "profession": "nurse",
+        "status": "active",
+        "validFrom": "2025-03-10",
+        "validUntil": "2030-01-00",
+        "event": {
+          "type": "issued",
+          "date": "2025-03-10T09:00:00Z"
+        }
+      },
+      "valid": false
+    },
+    {
+      "name": "date with time",
+      "value": {
+        "@context": "urn:tar:eip155.31337:e7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "@type": "NursingLicence",
+        "licenceNumber": "OIK-100001",
+        "holderName": "Arbër Çollaku",
+        "profession": "nurse",
+        "status": "active",
+        "validFrom": "2025-03-10",
+        "validUntil": "2030-01-01T00:00:00Z",
+        "event": {
+          "type": "issued",
+          "date": "2025-03-10T09:00:00Z"
+        }
+      },
+      "valid": false
+    },
+    {
+      "name": "year 0000",
+      "value": {
+        "@context": "urn:tar:eip155.31337:e7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "@type": "NursingLicence",
+        "licenceNumber": "OIK-100001",
+        "holderName": "Arbër Çollaku",
+        "profession": "nurse",
+        "status": "active",
+        "validFrom": "0000-01-01",
+        "validUntil": "2030-03-09",
+        "event": {
+          "type": "issued",
+          "date": "2025-03-10T09:00:00Z"
+        }
+      },
+      "valid": true
+    },
+    {
+      "name": "name trailing space",
+      "value": {
+        "@context": "urn:tar:eip155.31337:e7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "@type": "NursingLicence",
+        "licenceNumber": "OIK-100001",
+        "holderName": "Arbër Çollaku ",
+        "profession": "nurse",
+        "status": "active",
+        "validFrom": "2025-03-10",
+        "validUntil": "2030-03-09",
+        "event": {
+          "type": "issued",
+          "date": "2025-03-10T09:00:00Z"
+        }
+      },
+      "valid": false
+    },
+    {
+      "name": "name double space",
+      "value": {
+        "@context": "urn:tar:eip155.31337:e7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "@type": "NursingLicence",
+        "licenceNumber": "OIK-100001",
+        "holderName": "Arbër  Çollaku",
+        "profession": "nurse",
+        "status": "active",
+        "validFrom": "2025-03-10",
+        "validUntil": "2030-03-09",
+        "event": {
+          "type": "issued",
+          "date": "2025-03-10T09:00:00Z"
+        }
+      },
+      "valid": false
+    },
+    {
+      "name": "name too short",
+      "value": {
+        "@context": "urn:tar:eip155.31337:e7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "@type": "NursingLicence",
+        "licenceNumber": "OIK-100001",
+        "holderName": "Ab",
+        "profession": "nurse",
+        "status": "active",
+        "validFrom": "2025-03-10",
+        "validUntil": "2030-03-09",
+        "event": {
+          "type": "issued",
+          "date": "2025-03-10T09:00:00Z"
+        }
+      },
+      "valid": false
+    },
+    {
+      "name": "name exactly 3",
+      "value": {
+        "@context": "urn:tar:eip155.31337:e7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "@type": "NursingLicence",
+        "licenceNumber": "OIK-100001",
+        "holderName": "Abe",
+        "profession": "nurse",
+        "status": "active",
+        "validFrom": "2025-03-10",
+        "validUntil": "2030-03-09",
+        "event": {
+          "type": "issued",
+          "date": "2025-03-10T09:00:00Z"
+        }
+      },
+      "valid": true
+    },
+    {
+      "name": "name 80",
+      "value": {
+        "@context": "urn:tar:eip155.31337:e7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "@type": "NursingLicence",
+        "licenceNumber": "OIK-100001",
+        "holderName": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+        "profession": "nurse",
+        "status": "active",
+        "validFrom": "2025-03-10",
+        "validUntil": "2030-03-09",
+        "event": {
+          "type": "issued",
+          "date": "2025-03-10T09:00:00Z"
+        }
+      },
+      "valid": true
+    },
+    {
+      "name": "name 81",
+      "value": {
+        "@context": "urn:tar:eip155.31337:e7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "@type": "NursingLicence",
+        "licenceNumber": "OIK-100001",
+        "holderName": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+        "profession": "nurse",
+        "status": "active",
+        "validFrom": "2025-03-10",
+        "validUntil": "2030-03-09",
+        "event": {
+          "type": "issued",
+          "date": "2025-03-10T09:00:00Z"
+        }
+      },
+      "valid": false
+    },
+    {
+      "name": "name with apostrophes and hyphen",
+      "value": {
+        "@context": "urn:tar:eip155.31337:e7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "@type": "NursingLicence",
+        "licenceNumber": "OIK-100001",
+        "holderName": "D’Angelo O'Neil-Smith Jr.",
+        "profession": "nurse",
+        "status": "active",
+        "validFrom": "2025-03-10",
+        "validUntil": "2030-03-09",
+        "event": {
+          "type": "issued",
+          "date": "2025-03-10T09:00:00Z"
+        }
+      },
+      "valid": true
+    },
+    {
+      "name": "name starting with space",
+      "value": {
+        "@context": "urn:tar:eip155.31337:e7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "@type": "NursingLicence",
+        "licenceNumber": "OIK-100001",
+        "holderName": " Arbër",
+        "profession": "nurse",
+        "status": "active",
+        "validFrom": "2025-03-10",
+        "validUntil": "2030-03-09",
+        "event": {
+          "type": "issued",
+          "date": "2025-03-10T09:00:00Z"
+        }
+      },
+      "valid": false
+    },
+    {
+      "name": "name starting with dot",
+      "value": {
+        "@context": "urn:tar:eip155.31337:e7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "@type": "NursingLicence",
+        "licenceNumber": "OIK-100001",
+        "holderName": ".Arbër",
+        "profession": "nurse",
+        "status": "active",
+        "validFrom": "2025-03-10",
+        "validUntil": "2030-03-09",
+        "event": {
+          "type": "issued",
+          "date": "2025-03-10T09:00:00Z"
+        }
+      },
+      "valid": false
+    },
+    {
+      "name": "name with digit",
+      "value": {
+        "@context": "urn:tar:eip155.31337:e7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "@type": "NursingLicence",
+        "licenceNumber": "OIK-100001",
+        "holderName": "Arbër 2",
+        "profession": "nurse",
+        "status": "active",
+        "validFrom": "2025-03-10",
+        "validUntil": "2030-03-09",
+        "event": {
+          "type": "issued",
+          "date": "2025-03-10T09:00:00Z"
+        }
+      },
+      "valid": false
+    },
+    {
+      "name": "name with combining mark",
+      "value": {
+        "@context": "urn:tar:eip155.31337:e7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "@type": "NursingLicence",
+        "licenceNumber": "OIK-100001",
+        "holderName": "Arbër Hoxha",
+        "profession": "nurse",
+        "status": "active",
+        "validFrom": "2025-03-10",
+        "validUntil": "2030-03-09",
+        "event": {
+          "type": "issued",
+          "date": "2025-03-10T09:00:00Z"
+        }
+      },
+      "valid": true
+    },
+    {
+      "name": "name starting with combining mark",
+      "value": {
+        "@context": "urn:tar:eip155.31337:e7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "@type": "NursingLicence",
+        "licenceNumber": "OIK-100001",
+        "holderName": "̈Arber",
+        "profession": "nurse",
+        "status": "active",
+        "validFrom": "2025-03-10",
+        "validUntil": "2030-03-09",
+        "event": {
+          "type": "issued",
+          "date": "2025-03-10T09:00:00Z"
+        }
+      },
+      "valid": false
+    },
+    {
+      "name": "name with tab",
+      "value": {
+        "@context": "urn:tar:eip155.31337:e7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "@type": "NursingLicence",
+        "licenceNumber": "OIK-100001",
+        "holderName": "Arbër\tHoxha",
+        "profession": "nurse",
+        "status": "active",
+        "validFrom": "2025-03-10",
+        "validUntil": "2030-03-09",
+        "event": {
+          "type": "issued",
+          "date": "2025-03-10T09:00:00Z"
+        }
+      },
+      "valid": false
+    },
+    {
+      "name": "name with nbsp",
+      "value": {
+        "@context": "urn:tar:eip155.31337:e7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "@type": "NursingLicence",
+        "licenceNumber": "OIK-100001",
+        "holderName": "Arbër Hoxha",
+        "profession": "nurse",
+        "status": "active",
+        "validFrom": "2025-03-10",
+        "validUntil": "2030-03-09",
+        "event": {
+          "type": "issued",
+          "date": "2025-03-10T09:00:00Z"
+        }
+      },
+      "valid": false
+    },
+    {
+      "name": "name cyrillic",
+      "value": {
+        "@context": "urn:tar:eip155.31337:e7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "@type": "NursingLicence",
+        "licenceNumber": "OIK-100001",
+        "holderName": "Љиљана Петровић",
+        "profession": "nurse",
+        "status": "active",
+        "validFrom": "2025-03-10",
+        "validUntil": "2030-03-09",
+        "event": {
+          "type": "issued",
+          "date": "2025-03-10T09:00:00Z"
+        }
+      },
+      "valid": true
+    },
+    {
+      "name": "name emoji",
+      "value": {
+        "@context": "urn:tar:eip155.31337:e7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "@type": "NursingLicence",
+        "licenceNumber": "OIK-100001",
+        "holderName": "Arbër 😀",
+        "profession": "nurse",
+        "status": "active",
+        "validFrom": "2025-03-10",
+        "validUntil": "2030-03-09",
+        "event": {
+          "type": "issued",
+          "date": "2025-03-10T09:00:00Z"
+        }
+      },
+      "valid": false
+    },
+    {
+      "name": "name astral letter",
+      "value": {
+        "@context": "urn:tar:eip155.31337:e7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "@type": "NursingLicence",
+        "licenceNumber": "OIK-100001",
+        "holderName": "𝐀rbër",
+        "profession": "nurse",
+        "status": "active",
+        "validFrom": "2025-03-10",
+        "validUntil": "2030-03-09",
+        "event": {
+          "type": "issued",
+          "date": "2025-03-10T09:00:00Z"
+        }
+      },
+      "valid": true
+    },
+    {
+      "name": "status unknown",
+      "value": {
+        "@context": "urn:tar:eip155.31337:e7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "@type": "NursingLicence",
+        "licenceNumber": "OIK-100001",
+        "holderName": "Arbër Çollaku",
+        "profession": "nurse",
+        "status": "expired",
+        "validFrom": "2025-03-10",
+        "validUntil": "2030-03-09",
+        "event": {
+          "type": "issued",
+          "date": "2025-03-10T09:00:00Z"
+        }
+      },
+      "valid": false
+    },
+    {
+      "name": "status revoked",
+      "value": {
+        "@context": "urn:tar:eip155.31337:e7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "@type": "NursingLicence",
+        "licenceNumber": "OIK-100001",
+        "holderName": "Arbër Çollaku",
+        "profession": "nurse",
+        "status": "revoked",
+        "validFrom": "2025-03-10",
+        "validUntil": "2030-03-09",
+        "event": {
+          "type": "revoked",
+          "date": "2026-01-01T00:00:00Z",
+          "reason": "disciplinary_decision"
+        }
+      },
+      "valid": true
+    },
+    {
+      "name": "event bad date",
+      "value": {
+        "@context": "urn:tar:eip155.31337:e7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "@type": "NursingLicence",
+        "licenceNumber": "OIK-100001",
+        "holderName": "Arbër Çollaku",
+        "profession": "nurse",
+        "status": "active",
+        "validFrom": "2025-03-10",
+        "validUntil": "2030-03-09",
+        "event": {
+          "type": "issued",
+          "date": "2025-03-10T09:00:00.000Z"
+        }
+      },
+      "valid": false
+    },
+    {
+      "name": "event extra field",
+      "value": {
+        "@context": "urn:tar:eip155.31337:e7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "@type": "NursingLicence",
+        "licenceNumber": "OIK-100001",
+        "holderName": "Arbër Çollaku",
+        "profession": "nurse",
+        "status": "active",
+        "validFrom": "2025-03-10",
+        "validUntil": "2030-03-09",
+        "event": {
+          "type": "issued",
+          "date": "2025-03-10T09:00:00Z",
+          "note": "x"
+        }
+      },
+      "valid": false
+    },
+    {
+      "name": "event bad reason",
+      "value": {
+        "@context": "urn:tar:eip155.31337:e7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "@type": "NursingLicence",
+        "licenceNumber": "OIK-100001",
+        "holderName": "Arbër Çollaku",
+        "profession": "nurse",
+        "status": "active",
+        "validFrom": "2025-03-10",
+        "validUntil": "2030-03-09",
+        "event": {
+          "type": "suspended",
+          "date": "2025-03-10T09:00:00Z",
+          "reason": "other"
+        }
+      },
+      "valid": false
+    },
+    {
+      "name": "event reason null",
+      "value": {
+        "@context": "urn:tar:eip155.31337:e7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "@type": "NursingLicence",
+        "licenceNumber": "OIK-100001",
+        "holderName": "Arbër Çollaku",
+        "profession": "nurse",
+        "status": "active",
+        "validFrom": "2025-03-10",
+        "validUntil": "2030-03-09",
+        "event": {
+          "type": "issued",
+          "date": "2025-03-10T09:00:00Z",
+          "reason": null
+        }
+      },
+      "valid": false
+    },
+    {
+      "name": "event not an object",
+      "value": {
+        "@context": "urn:tar:eip155.31337:e7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "@type": "NursingLicence",
+        "licenceNumber": "OIK-100001",
+        "holderName": "Arbër Çollaku",
+        "profession": "nurse",
+        "status": "active",
+        "validFrom": "2025-03-10",
+        "validUntil": "2030-03-09",
+        "event": "issued"
+      },
+      "valid": false
+    },
+    {
+      "name": "extra field",
+      "value": {
+        "@context": "urn:tar:eip155.31337:e7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "@type": "NursingLicence",
+        "licenceNumber": "OIK-100001",
+        "holderName": "Arbër Çollaku",
+        "profession": "nurse",
+        "status": "active",
+        "validFrom": "2025-03-10",
+        "validUntil": "2030-03-09",
+        "event": {
+          "type": "issued",
+          "date": "2025-03-10T09:00:00Z"
+        },
+        "personalNumber": "1234567890"
+      },
+      "valid": false
+    },
+    {
+      "name": "missing field",
+      "value": {
+        "@context": "urn:tar:eip155.31337:e7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "@type": "NursingLicence",
+        "licenceNumber": "OIK-100001",
+        "holderName": "Arbër Çollaku",
+        "profession": "nurse",
+        "status": "active",
+        "validFrom": "2025-03-10",
+        "event": {
+          "type": "issued",
+          "date": "2025-03-10T09:00:00Z"
+        }
+      },
+      "valid": false
+    },
+    {
+      "name": "context not a string",
+      "value": {
+        "@context": [
+          "x"
+        ],
+        "@type": "NursingLicence",
+        "licenceNumber": "OIK-100001",
+        "holderName": "Arbër Çollaku",
+        "profession": "nurse",
+        "status": "active",
+        "validFrom": "2025-03-10",
+        "validUntil": "2030-03-09",
+        "event": {
+          "type": "issued",
+          "date": "2025-03-10T09:00:00Z"
+        }
+      },
+      "valid": false
+    },
+    {
+      "name": "context any string",
+      "value": {
+        "@context": "anything",
+        "@type": "NursingLicence",
+        "licenceNumber": "OIK-100001",
+        "holderName": "Arbër Çollaku",
+        "profession": "nurse",
+        "status": "active",
+        "validFrom": "2025-03-10",
+        "validUntil": "2030-03-09",
+        "event": {
+          "type": "issued",
+          "date": "2025-03-10T09:00:00Z"
+        }
+      },
+      "valid": true
+    },
+    {
+      "name": "number is a number",
+      "value": {
+        "@context": "urn:tar:eip155.31337:e7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "@type": "NursingLicence",
+        "licenceNumber": 100001,
+        "holderName": "Arbër Çollaku",
+        "profession": "nurse",
+        "status": "active",
+        "validFrom": "2025-03-10",
+        "validUntil": "2030-03-09",
+        "event": {
+          "type": "issued",
+          "date": "2025-03-10T09:00:00Z"
+        }
+      },
+      "valid": false
+    },
+    {
+      "name": "not an object",
+      "value": [
+        "x"
+      ],
+      "valid": false
+    },
+    {
+      "name": "null",
+      "value": null,
+      "valid": false
+    }
+  ],
+  "withdrawal": [
+    {
+      "name": "notice",
+      "value": {
+        "@context": "urn:tar:eip155.31337:5fbdb2315678afecb367f032d93f642f64180aa3",
+        "@type": "LicenceWithdrawal",
+        "licence": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+        "date": "2026-11-25T10:00:00Z",
+        "category": "court_order"
+      },
+      "valid": true
+    },
+    {
+      "name": "notice 0x licence id",
+      "value": {
+        "@context": "urn:tar:eip155.31337:5fbdb2315678afecb367f032d93f642f64180aa3",
+        "@type": "LicenceWithdrawal",
+        "licence": "urn:tar:eip155.31337:0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+        "date": "2026-11-25T10:00:00Z",
+        "category": "court_order"
+      },
+      "valid": true
+    },
+    {
+      "name": "notice with name",
+      "value": {
+        "@context": "urn:tar:eip155.31337:5fbdb2315678afecb367f032d93f642f64180aa3",
+        "@type": "LicenceWithdrawal",
+        "licence": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+        "date": "2026-11-25T10:00:00Z",
+        "category": "court_order",
+        "holderName": "Arbër"
+      },
+      "valid": false
+    },
+    {
+      "name": "notice bad category",
+      "value": {
+        "@context": "urn:tar:eip155.31337:5fbdb2315678afecb367f032d93f642f64180aa3",
+        "@type": "LicenceWithdrawal",
+        "licence": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+        "date": "2026-11-25T10:00:00Z",
+        "category": "other"
+      },
+      "valid": false
+    },
+    {
+      "name": "notice bad type",
+      "value": {
+        "@context": "urn:tar:eip155.31337:5fbdb2315678afecb367f032d93f642f64180aa3",
+        "@type": "Withdrawal",
+        "licence": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+        "date": "2026-11-25T10:00:00Z",
+        "category": "court_order"
+      },
+      "valid": false
+    },
+    {
+      "name": "notice context not a tar",
+      "value": {
+        "@context": "https://example",
+        "@type": "LicenceWithdrawal",
+        "licence": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+        "date": "2026-11-25T10:00:00Z",
+        "category": "court_order"
+      },
+      "valid": false
+    },
+    {
+      "name": "notice licence not a tar",
+      "value": {
+        "@context": "urn:tar:eip155.31337:5fbdb2315678afecb367f032d93f642f64180aa3",
+        "@type": "LicenceWithdrawal",
+        "licence": "OIK-100001",
+        "date": "2026-11-25T10:00:00Z",
+        "category": "court_order"
+      },
+      "valid": false
+    },
+    {
+      "name": "notice date without Z",
+      "value": {
+        "@context": "urn:tar:eip155.31337:5fbdb2315678afecb367f032d93f642f64180aa3",
+        "@type": "LicenceWithdrawal",
+        "licence": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+        "date": "2026-11-25T10:00:00",
+        "category": "court_order"
+      },
+      "valid": false
+    },
+    {
+      "name": "notice missing category",
+      "value": {
+        "@context": "urn:tar:eip155.31337:5fbdb2315678afecb367f032d93f642f64180aa3",
+        "@type": "LicenceWithdrawal",
+        "licence": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+        "date": "2026-11-25T10:00:00Z"
+      },
+      "valid": false
+    }
+  ],
+  "profiles": [
+    {
+      "name": "nurses profile",
+      "value": {
+        "@id": "https://licenca.example/tar-profile/nursing-licence/v1",
+        "schema:organization": {
+          "@id": "https://licenca.example/issuer/kosovo-chamber-of-nurses",
+          "schema:name": {
+            "sq": "Oda",
+            "en": "Chamber"
+          },
+          "tar:organization_key": {
+            "tar:public_key": "did:pkh:eip155:31337:0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+            "tar:issued": "2026-11-25"
+          }
+        },
+        "schema:title": "extra keys are allowed"
+      },
+      "oik": true,
+      "omk": false
+    },
+    {
+      "name": "doctors uri",
+      "value": {
+        "@id": "https://licenca.example/tar-profile/medical-licence/v1",
+        "schema:organization": {
+          "@id": "https://licenca.example/issuer/kosovo-chamber-of-nurses",
+          "schema:name": {
+            "sq": "Oda",
+            "en": "Chamber"
+          },
+          "tar:organization_key": {
+            "tar:public_key": "did:pkh:eip155:31337:0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+            "tar:issued": "2026-11-25"
+          }
+        },
+        "schema:title": "extra keys are allowed"
+      },
+      "oik": false,
+      "omk": true
+    },
+    {
+      "name": "missing issued",
+      "value": {
+        "@id": "https://licenca.example/tar-profile/nursing-licence/v1",
+        "schema:organization": {
+          "@id": "https://licenca.example/issuer/kosovo-chamber-of-nurses",
+          "schema:name": {
+            "sq": "Oda",
+            "en": "Chamber"
+          },
+          "tar:organization_key": {
+            "tar:public_key": "x"
+          }
+        },
+        "schema:title": "extra keys are allowed"
+      },
+      "oik": false,
+      "omk": false
+    },
+    {
+      "name": "name not object",
+      "value": {
+        "@id": "https://licenca.example/tar-profile/nursing-licence/v1",
+        "schema:organization": {
+          "@id": "https://licenca.example/issuer/kosovo-chamber-of-nurses",
+          "schema:name": "Oda",
+          "tar:organization_key": {
+            "tar:public_key": "did:pkh:eip155:31337:0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+            "tar:issued": "2026-11-25"
+          }
+        },
+        "schema:title": "extra keys are allowed"
+      },
+      "oik": false,
+      "omk": false
+    },
+    {
+      "name": "org id missing",
+      "value": {
+        "@id": "https://licenca.example/tar-profile/nursing-licence/v1",
+        "schema:organization": {
+          "schema:name": {
+            "sq": "a",
+            "en": "b"
+          },
+          "tar:organization_key": {
+            "tar:public_key": "did:pkh:eip155:31337:0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+            "tar:issued": "2026-11-25"
+          }
+        },
+        "schema:title": "extra keys are allowed"
+      },
+      "oik": false,
+      "omk": false
+    }
+  ],
+  "dids": [
+    {
+      "did": "did:pkh:eip155:31337:0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+      "wallet": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+    },
+    {
+      "did": "did:pkh:eip155:31337:0xF39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+      "wallet": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+    },
+    {
+      "did": "did:pkh:eip155:1:0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+      "wallet": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+    },
+    {
+      "did": "did:pkh:eip155::0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+      "wallet": null
+    },
+    {
+      "did": "did:pkh:eip155:31337:f39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+      "wallet": null
+    },
+    {
+      "did": "did:pkh:eip155:31337:0xf39fd6e51aad88f6f4ce6ab8827279cfffb9226",
+      "wallet": null
+    },
+    {
+      "did": "did:pkh:eip155:31337:0Xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+      "wallet": null
+    }
+  ],
+  "credentials": [
+    {
+      "text": "{\"format\":\"licenca.credential/v1\",\"id\":\"urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0\",\"version\":1,\"data\":{\"@context\":\"urn:tar:eip155.31337:e7f1725e7734ce288f8367e1bb143e90bb3f0512\",\"@type\":\"NursingLicence\",\"licenceNumber\":\"OIK-100001\",\"holderName\":\"Arbër Çollaku\",\"profession\":\"nurse\",\"status\":\"active\",\"validFrom\":\"2025-03-10\",\"validUntil\":\"2030-03-09\",\"event\":{\"type\":\"issued\",\"date\":\"2025-03-10T09:00:00Z\"}}}",
+      "parsed": {
+        "format": "licenca.credential/v1",
+        "id": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+        "version": 1,
+        "data": {
+          "@context": "urn:tar:eip155.31337:e7f1725e7734ce288f8367e1bb143e90bb3f0512",
+          "@type": "NursingLicence",
+          "licenceNumber": "OIK-100001",
+          "holderName": "Arbër Çollaku",
+          "profession": "nurse",
+          "status": "active",
+          "validFrom": "2025-03-10",
+          "validUntil": "2030-03-09",
+          "event": {
+            "type": "issued",
+            "date": "2025-03-10T09:00:00Z"
+          }
+        }
+      },
+      "schemaOnly": true
+    },
+    {
+      "text": "{\"format\":\"licenca.credential/v1\",\"id\":\"urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0\",\"version\":2,\"data\":null,\"extra\":1}",
+      "parsed": {
+        "format": "licenca.credential/v1",
+        "id": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+        "version": 2,
+        "data": null
+      },
+      "schemaOnly": true
+    },
+    {
+      "text": "{\"format\":\"licenca.credential/v1\",\"id\":\"urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0\",\"version\":1}",
+      "parsed": null,
+      "schemaOnly": false
+    },
+    {
+      "text": "{\"format\":\"licenca.credential/v2\",\"id\":\"urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0\",\"version\":1,\"data\":{}}",
+      "parsed": null,
+      "schemaOnly": false
+    },
+    {
+      "text": "{\"format\":\"licenca.credential/v1\",\"id\":\"not a tar\",\"version\":1,\"data\":{}}",
+      "parsed": null,
+      "schemaOnly": true
+    },
+    {
+      "text": "{\"format\":\"licenca.credential/v1\",\"id\":\"urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0\",\"version\":0,\"data\":{}}",
+      "parsed": null,
+      "schemaOnly": false
+    },
+    {
+      "text": "{\"format\":\"licenca.credential/v1\",\"id\":\"urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0\",\"version\":1.5,\"data\":{}}",
+      "parsed": null,
+      "schemaOnly": false
+    },
+    {
+      "text": "{\"format\":\"licenca.credential/v1\",\"id\":\"urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0\",\"version\":\"1\",\"data\":{}}",
+      "parsed": null,
+      "schemaOnly": false
+    },
+    {
+      "text": "{\"format\":\"licenca.credential/v1\",\"id\":\"urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0\",\"version\":9007199254740992,\"data\":{}}",
+      "parsed": null,
+      "schemaOnly": false
+    },
+    {
+      "text": "{\"format\":\"licenca.credential/v1\",\"id\":\"urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0\",\"version\":3.0,\"data\":[1]}",
+      "parsed": {
+        "format": "licenca.credential/v1",
+        "id": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+        "version": 3,
+        "data": [
+          1
+        ]
+      },
+      "schemaOnly": true
+    },
+    {
+      "text": "not json",
+      "parsed": null,
+      "schemaOnly": false
+    },
+    {
+      "text": "[]",
+      "parsed": null,
+      "schemaOnly": false
+    },
+    {
+      "text": "null",
+      "parsed": null,
+      "schemaOnly": false
+    }
+  ]
+}

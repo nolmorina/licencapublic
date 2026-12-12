@@ -1,0 +1,168 @@
+/*
+ * The holder letter (A4) as a physical document, in the certificate's manner (documents.css): its
+ * own size container, every measure in "document millimetres" (--mm is 1/210 of the sheet's width,
+ * exactly 1mm at print size), Civic colours, Merriweather for the title and the name only. Paper is
+ * always white, so the colours are fixed rather than themed. Classes are prefixed `hl-`.
+ */
+.hl-sheet {
+  container-type: inline-size;
+  position: relative;
+  width: 100%;
+  aspect-ratio: 210 / 297;
+  overflow: hidden;
+  background: #fff;
+  color: #1b1b1b;
+  print-color-adjust: exact;
+  -webkit-print-color-adjust: exact;
+}
+.hl-sheet::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: calc(100cqw / 210 * 5);
+  background: #112f4e;
+  box-shadow: 0 calc(100cqw / 210 * 1) 0 #0081a1;
+}
+.hl-page {
+  --mm: calc(100cqw / 210);
+  --pt: calc(var(--mm) * 0.35278);
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--mm) * 4.5);
+  padding: calc(var(--mm) * 15) calc(var(--mm) * 18) calc(var(--mm) * 10);
+  font-family: var(--font-sans);
+  font-size: calc(var(--pt) * 9.5);
+  line-height: 1.35;
+}
+.hl-page p, .hl-page h1, .hl-page h2, .hl-page ol, .hl-page dl, .hl-page dd, .hl-page figure { margin: 0; }
+.hl-en {
+  display: block;
+  color: #3d4551;
+  font-style: italic;
+}
+.hl-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: calc(var(--mm) * 6);
+  border-bottom: calc(var(--pt) * 2) solid #112f4e;
+  padding-bottom: calc(var(--mm) * 3);
+}
+.hl-chamber {
+  font-weight: 700;
+  color: #112f4e;
+  font-size: calc(var(--pt) * 11);
+}
+.hl-chamber.hl-en { font-weight: 400; font-size: calc(var(--pt) * 9.5); }
+.hl-confidential {
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-weight: 700;
+  font-size: calc(var(--pt) * 8);
+  color: #8b1a1a;
+  border: calc(var(--pt) * 1) solid #8b1a1a;
+  padding: calc(var(--mm) * 1) calc(var(--mm) * 2);
+  white-space: nowrap;
+}
+.hl-title {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: calc(var(--pt) * 17);
+  line-height: 1.2;
+  color: #112f4e;
+}
+.hl-title .hl-en { font-family: var(--font-sans); font-weight: 400; font-size: calc(var(--pt) * 12); font-style: normal; }
+.hl-body {
+  display: grid;
+  grid-template-columns: 1fr calc(var(--mm) * 62);
+  gap: calc(var(--mm) * 8);
+  align-items: start;
+}
+.hl-text { display: flex; flex-direction: column; gap: calc(var(--mm) * 2.5); }
+.hl-dear { font-weight: 700; }
+.hl-h2 {
+  font-family: var(--font-sans);
+  font-size: calc(var(--pt) * 11);
+  font-weight: 700;
+  color: #112f4e;
+  line-height: 1.3;
+}
+.hl-h2 .hl-en { font-weight: 400; font-size: calc(var(--pt) * 10); }
+.hl-steps { padding-left: calc(var(--mm) * 6); display: flex; flex-direction: column; gap: calc(var(--mm) * 1.8); }
+/* A one-line note: the site's info glyph beside the bold text, no box (a note, not a notice). */
+.hl-once {
+  display: flex;
+  align-items: flex-start;
+  gap: calc(var(--mm) * 2);
+  font-weight: 600;
+  color: #1b1b1b;
+  --glyph-cut: #fff;
+}
+.hl-once .hl-en { font-weight: 400; }
+.hl-once-icon { flex: none; width: calc(var(--mm) * 4); height: calc(var(--mm) * 4); margin-top: calc(var(--mm) * 0.2); color: #1a4480; }
+.hl-qr {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--mm) * 2);
+  border: calc(var(--pt) * 1.5) solid #112f4e;
+  padding: calc(var(--mm) * 3);
+  text-align: center;
+  font-size: calc(var(--pt) * 8.5);
+  font-weight: 700;
+}
+.hl-qr .hl-en { font-weight: 400; }
+.hl-qr-code { width: 100%; height: auto; }
+.hl-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: calc(var(--mm) * 3) calc(var(--mm) * 8);
+  border-top: calc(var(--pt) * 0.75) dotted #5c6470;
+  padding-top: calc(var(--mm) * 4);
+}
+.hl-fields dt { font-size: calc(var(--pt) * 8); color: #5c6470; }
+.hl-fields dd { font-size: calc(var(--pt) * 10.5); }
+.hl-name { font-family: var(--font-serif); font-weight: 700; color: #112f4e; }
+.hl-mono { font-family: var(--font-mono); font-variant-ligatures: none; }
+.hl-strong { font-weight: 700; }
+/*
+ * A notice as the site draws one (`Notice` in src/components/shared/layout.tsx), set for paper: a
+ * frame in the tone, a head strip in the tone with the status glyph and the bold title, the text on
+ * white below. Colours are the tokens' values in globals.css: danger is --danger (#b50909) with white
+ * text on the head (the user asked for red, 2026-11-29: the letter is highly sensitive).
+ */
+.hl-notice {
+  flex: none;
+  /* Set apart from the particulars above it (the user's request, 2026-11-29); the page has room. */
+  margin-top: calc(var(--mm) * 8);
+  border: calc(var(--pt) * 1.5) solid #b50909;
+  border-radius: calc(var(--mm) * 1);
+  overflow: hidden;
+  background: #fff;
+}
+.hl-notice-head {
+  display: flex;
+  align-items: flex-start;
+  gap: calc(var(--mm) * 2.2);
+  padding: calc(var(--mm) * 2) calc(var(--mm) * 3.5);
+  background: #b50909;
+  color: #fff;
+  --glyph-cut: #b50909;
+}
+.hl-notice-head .hl-h2 { color: #fff; }
+.hl-notice-head .hl-h2 .hl-en { color: #fff; }
+.hl-notice-icon { flex: none; width: calc(var(--mm) * 4.5); height: calc(var(--mm) * 4.5); margin-top: calc(var(--mm) * 0.3); }
+.hl-notice-body {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--mm) * 1.8);
+  padding: calc(var(--mm) * 2.5) calc(var(--mm) * 3.5) calc(var(--mm) * 3);
+}
+.hl-foot {
+  margin-top: auto;
+  font-size: calc(var(--pt) * 7.5);
+  color: #5c6470;
+  border-top: calc(var(--pt) * 0.75) solid #a9aeb1;
+  padding-top: calc(var(--mm) * 2.5);
+}

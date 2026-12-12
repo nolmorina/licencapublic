@@ -1,0 +1,258 @@
+{
+  "note": "TEST VECTORS ONLY. This key pair was generated for these tests and protects nothing.",
+  "base": "http://localhost:3000",
+  "licenceId": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+  "now": 1795000000,
+  "holder": {
+    "privateKey": "zQxCbvXpeVS6FWxs0M6fDV-ZVNdyLgECjkdP-GfHIXw",
+    "publicKey": "BHYAxpC4SHmILvX1_WiNCyNzn8cfZ40ghLvGdmNPBGAc_lqCx09Ea_XAWD8Fo80NjdlAvMvjbajHHpOC0JAa2T0"
+  },
+  "stranger": {
+    "publicKey": "BDDVppknpsfGvY-O19tz1xxeRI6olBX8KkrkNpiSFYm88tHtNH76sP9hyQ6spoRQXeMlGTjNOuJw-3OrxQ9hBCE"
+  },
+  "letterLink": "http://localhost:3000/letter/urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0#k=zQxCbvXpeVS6FWxs0M6fDV-ZVNdyLgECjkdP-GfHIXw",
+  "letterLinks": {
+    "valid": [
+      "http://localhost:3000/letter/urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0#k=zQxCbvXpeVS6FWxs0M6fDV-ZVNdyLgECjkdP-GfHIXw",
+      "http://localhost:3000/letter/urn:tar:eip155.31337:0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0#k=zQxCbvXpeVS6FWxs0M6fDV-ZVNdyLgECjkdP-GfHIXw",
+      "https://licenca.example/letter/urn%3Atar%3Aeip155.31337%3A9fe46736679d2d9a65f0992f2272de9f3c7fa6e0#k=zQxCbvXpeVS6FWxs0M6fDV-ZVNdyLgECjkdP-GfHIXw"
+    ],
+    "invalid": [
+      "http://localhost:3000/letter/urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "http://localhost:3000/letter/urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0#k=QxCbvXpeVS6FWxs0M6fDV-ZVNdyLgECjkdP-GfHIXw",
+      "http://localhost:3000/letter/urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0#k=zQxCbvXpeVS6FWxs0M6fDV-ZVNdyLgECjkdP-GfHIXw=",
+      "http://localhost:3000/letter/urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0?k=zQxCbvXpeVS6FWxs0M6fDV-ZVNdyLgECjkdP-GfHIXw",
+      "http://localhost:3000/v/urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0#k=zQxCbvXpeVS6FWxs0M6fDV-ZVNdyLgECjkdP-GfHIXw",
+      "http://localhost:3000/letter/urn:tar:eip155.31337:xyz#k=zQxCbvXpeVS6FWxs0M6fDV-ZVNdyLgECjkdP-GfHIXw",
+      "ftp://localhost/letter/urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0#k=zQxCbvXpeVS6FWxs0M6fDV-ZVNdyLgECjkdP-GfHIXw",
+      "zQxCbvXpeVS6FWxs0M6fDV-ZVNdyLgECjkdP-GfHIXw"
+    ]
+  },
+  "signature": {
+    "message": "licenca-presentation:v1:urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0:1795000000",
+    "signature": "E3tG_eHIV9qRapX9sV1nM-1mzHgED343NQ1pI_wI9jeub79O1zDtlztIWuGIHGzUcnzXC49EB18k2Vm8G4dFpg"
+  },
+  "handover": {
+    "letterPrivateKey": "zQxCbvXpeVS6FWxs0M6fDV-ZVNdyLgECjkdP-GfHIXw",
+    "letterPublicKey": "BHYAxpC4SHmILvX1_WiNCyNzn8cfZ40ghLvGdmNPBGAc_lqCx09Ea_XAWD8Fo80NjdlAvMvjbajHHpOC0JAa2T0",
+    "version": 1,
+    "newPublicKey": "BHllaig5evE9L64FuT5wia8Y79Q7ZpkpOHuDDKNgyQde0tsrnF7oY2IT1YUa6_lzVf9UXAekQcmIWdDpVtYULN8",
+    "message": "licenca-key-handover:v1:urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0:1:BHllaig5evE9L64FuT5wia8Y79Q7ZpkpOHuDDKNgyQde0tsrnF7oY2IT1YUa6_lzVf9UXAekQcmIWdDpVtYULN8",
+    "signature": "9ZiCMNEMq-LUl5qjw3P74M20bhPFi_FxHtFYHiUAPII7ISbYSEq8VdjwE7vzhkRoVQ8cxE50kWE5N_EKHDWEIw",
+    "replayMessage": "licenca-key-handover:v1:urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0:2:BHllaig5evE9L64FuT5wia8Y79Q7ZpkpOHuDDKNgyQde0tsrnF7oY2IT1YUa6_lzVf9UXAekQcmIWdDpVtYULN8"
+  },
+  "letterExpiry": [
+    {
+      "date": "2026-11-18",
+      "now": "2026-11-18T11:00:00.000Z",
+      "expired": false
+    },
+    {
+      "date": "2026-11-18",
+      "now": "2026-12-18T11:00:00.000Z",
+      "expired": false
+    },
+    {
+      "date": "2026-11-18",
+      "now": "2026-12-19T11:00:00.000Z",
+      "expired": true
+    },
+    {
+      "date": "2026-11-18",
+      "now": "2026-11-17T11:00:00.000Z",
+      "expired": true
+    },
+    {
+      "date": "2026-02-27",
+      "now": "2026-03-29T11:00:00.000Z",
+      "expired": false
+    },
+    {
+      "date": "2026-02-27",
+      "now": "2026-03-30T11:00:00.000Z",
+      "expired": true
+    }
+  ],
+  "presentations": [
+    {
+      "name": "made 12 seconds ago",
+      "link": "http://localhost:3000/v/urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0?t=1794999988&s=-FCVGjd-p0TWM836yCjQMYRzYLC2_zVH3vQrJwAcFSkYNWEnEJ7718pc-qrIiGkzFOAMNqUDhrMDFaoT_RwxYg",
+      "key": "registered",
+      "expected": {
+        "status": "verified",
+        "secondsAgo": 12
+      }
+    },
+    {
+      "name": "made just now",
+      "link": "http://localhost:3000/v/urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0?t=1795000000&s=RDCvOtg1NEv4QBRQGnJ6xii0aeJCe8-u3vurylMPBWnjF5OG3FZ8MIB5mSvDa-TJ0JlyoyS7scusgJ4hxOzzxA",
+      "key": "registered",
+      "expected": {
+        "status": "verified",
+        "secondsAgo": 0
+      }
+    },
+    {
+      "name": "phone clock 30 seconds ahead",
+      "link": "http://localhost:3000/v/urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0?t=1795000030&s=vNt7JaVXKHUfvHzmbJrGkp5shB6i-5XAKGSkfEbDC8PwL5CD18iLVtc8npNeEthx-5vclYccJMKc9SxPDeHgtA",
+      "key": "registered",
+      "expected": {
+        "status": "verified",
+        "secondsAgo": 0
+      }
+    },
+    {
+      "name": "exactly 90 seconds old",
+      "link": "http://localhost:3000/v/urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0?t=1794999910&s=ikZlxIkYbSbHCXD0cdf7cK6G6cXO1MAQ2Gs12MYm7e90ppJ9y4LFOmOMmY8uCwhPDPlX-w9u5AcbFjqlM3cvzA",
+      "key": "registered",
+      "expected": {
+        "status": "verified",
+        "secondsAgo": 90
+      }
+    },
+    {
+      "name": "91 seconds old",
+      "link": "http://localhost:3000/v/urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0?t=1794999909&s=WnPHN9KfgycAtYmgtLhJDEBG9-eERR_CKWEuLH3QXVswK6uPfKeR0DefMGAhKTZWWC9IBxAc4fPrSBIYYNeQTA",
+      "key": "registered",
+      "expected": {
+        "status": "stale",
+        "secondsAgo": 91
+      }
+    },
+    {
+      "name": "an hour old",
+      "link": "http://localhost:3000/v/urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0?t=1794996400&s=T5IEuVikjpUntl3_RPQaPlQ-HfSJPhFr9hFHcyZ-NCUe44cRSf21d_vYj6yhb2gjiaRTkphfQ4kq5k8DxYcUHQ",
+      "key": "registered",
+      "expected": {
+        "status": "stale",
+        "secondsAgo": 3600
+      }
+    },
+    {
+      "name": "91 seconds in the future",
+      "link": "http://localhost:3000/v/urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0?t=1795000091&s=VIrgVVWD3xHPKgUlWOFbgEeB-jdBQLDeH5CyMoa8ao4S2WpdO5w3uRbh-ZijnC6vXGHTUAi7d-05EBO8LpH70Q",
+      "key": "registered",
+      "expected": {
+        "status": "future"
+      }
+    },
+    {
+      "name": "time changed after signing",
+      "link": "http://localhost:3000/v/urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0?t=1794999995&s=DygodjYfnfv88Vf4rwwJ3HtwMGPjpcfOwiQq2lUaujRoIDKEA6HS8x0oB2uY-Ua1HdRpwYUJ9sBRN-xadoNAtg",
+      "key": "registered",
+      "expected": {
+        "status": "bad_signature"
+      }
+    },
+    {
+      "name": "signed by another key",
+      "link": "http://localhost:3000/v/urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0?t=1794999995&s=omVDXJGtdL0yLJvANufV1xdgecQFyZ0GOwqTrlg1d-SaXbWNXadZi_jqH5bx6fAQPKicZQn3Cpdc4KevoN5ClQ",
+      "key": "registered",
+      "expected": {
+        "status": "bad_signature"
+      }
+    },
+    {
+      "name": "signed for the 0x spelling of the id",
+      "link": "http://localhost:3000/v/urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0?t=1794999995&s=-EEd9B37as0AfVbNJXRpSx0IXElWd-JdDFrnE2ZJqE1Zdn8f_YfuOHyz22ME7E-Ie_kckVyKBSuYMbWpybWPMg",
+      "key": "registered",
+      "expected": {
+        "status": "bad_signature"
+      }
+    },
+    {
+      "name": "signature one byte short",
+      "link": "http://localhost:3000/v/urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0?t=1794999995&s=IDZtLXZKa2ygoggbdsKVLXOHvYN3z2KRleXPlDmLqvNvNTPvvITPs7vGYexkAgfmKy6A_in9Z_AV6AYQ7nbnl",
+      "key": "registered",
+      "expected": {
+        "status": "bad_signature"
+      }
+    },
+    {
+      "name": "time with a leading zero",
+      "link": "http://localhost:3000/v/urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0?t=01794999995&s=xbSqFyj_nER7Paz0H0CbfLkUKZfHebPl5Dg1sZaHGrq6AAfGxD4BcBaF4t7zrih_yAsGDYH_2hIcE4PThCZa5g",
+      "key": "registered",
+      "expected": {
+        "status": "bad_signature"
+      }
+    },
+    {
+      "name": "time without a signature",
+      "link": "http://localhost:3000/v/urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0?t=1794999995",
+      "key": "registered",
+      "expected": {
+        "status": "bad_signature"
+      }
+    },
+    {
+      "name": "no presentation",
+      "link": "http://localhost:3000/v/urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "key": "registered",
+      "expected": {
+        "status": "absent"
+      }
+    },
+    {
+      "name": "genuine, but the licence has no key",
+      "link": "http://localhost:3000/v/urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0?t=1794999995&s=sAf78qFtLxIE2V4U4Pr7nZKrQylIvgA-ffwoNAG1TW2aJk_FRkJ1ZiNSPTVYkRaeSfma8acXmgJdZ4bHfA_k8w",
+      "key": "none",
+      "expected": {
+        "status": "no_key"
+      }
+    },
+    {
+      "name": "genuine, but the key was cancelled",
+      "link": "http://localhost:3000/v/urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0?t=1794999995&s=wswY2YSMKYa-U5DczWFFAgn4wz1iMnFGTcBDgiV2w3tNm9EPP1grIJJ9ZEuPWaO3PQPE1lEOBQuuu2UIsXdUuQ",
+      "key": "cancelled",
+      "expected": {
+        "status": "key_cancelled"
+      }
+    },
+    {
+      "name": "signed by the letter's key, not yet handed over",
+      "link": "http://localhost:3000/v/urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0?t=1794999995&s=XOIDdf00USvRXK2QRhnCYxFH98YixdL0521OIcC-aaM7MryFwJGzaUjpG7RKJWHt1Y6yipVT0s37n45zOSNJMw",
+      "key": "letter",
+      "expected": {
+        "status": "letter_key"
+      }
+    }
+  ],
+  "base64url": {
+    "valid": [
+      {
+        "hex": "",
+        "text": ""
+      },
+      {
+        "hex": "00",
+        "text": "AA"
+      },
+      {
+        "hex": "0001",
+        "text": "AAE"
+      },
+      {
+        "hex": "000102",
+        "text": "AAEC"
+      },
+      {
+        "hex": "fffefdfc",
+        "text": "__79_A"
+      },
+      {
+        "hex": "04294e7398bde2072c51769bc0e50a2f54799ec3e80d32577ca1c6eb10355a7fa4c9ee13385d82a7ccf1163b6085aacff4193e6388add2f71c41668bb0d5fa1f44",
+        "text": "BClOc5i94gcsUXabwOUKL1R5nsPoDTJXfKHG6xA1Wn-kye4TOF2Cp8zxFjtgharP9Bk-Y4it0vccQWaLsNX6H0Q"
+      }
+    ],
+    "invalid": [
+      "A",
+      "AB=",
+      "AB+/",
+      "AB C",
+      "AB==",
+      "AR",
+      "AAB",
+      "AAAAA"
+    ]
+  }
+}

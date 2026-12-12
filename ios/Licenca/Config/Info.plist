@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSCameraUsageDescription</key>
+	<string>Licenca uses the camera to scan the QR code on a licence certificate or badge. Nothing is recorded or sent.</string>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>fetch</string>
+	</array>
+	<key>BGTaskSchedulerPermittedIdentifiers</key>
+	<array>
+		<string>org.example.licenca.refresh</string>
+	</array>
+	<key>UIAppFonts</key>
+	<array>
+		<string>SourceSans3[wght].ttf</string>
+		<string>Merriweather[opsz,wdth,wght].ttf</string>
+		<string>GeistMono[wght].ttf</string>
+	</array>
+	<key>CFBundleLocalizations</key>
+	<array>
+		<string>en</string>
+		<string>sq</string>
+	</array>
+</dict>
+</plist>

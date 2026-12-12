@@ -1,0 +1,32 @@
+[
+  {
+    "a": "0xABCDEF",
+    "b": "0xabcdef",
+    "same": true
+  },
+  {
+    "a": "0xabc",
+    "b": "0xabd",
+    "same": false
+  },
+  {
+    "a": null,
+    "b": "0xabc",
+    "same": false
+  },
+  {
+    "a": "",
+    "b": "",
+    "same": false
+  },
+  {
+    "a": "0xAbC",
+    "b": "0XaBc",
+    "same": true
+  },
+  {
+    "a": "abc",
+    "b": "0xabc",
+    "same": false
+  }
+]

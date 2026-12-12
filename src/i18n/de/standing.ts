@@ -1,0 +1,176 @@
+/**
+ * German strings of the "standing" namespace. German is NOT a site language: only the good-standing
+ * page (`/c/[id]`) uses this file, for the certificate's own texts (`doc`) when German is chosen as
+ * the certificate's language. `page` is kept in the same shape so the file type-checks against the
+ * English one, and is not shown (the page chrome follows the site language).
+ *
+ * `terms` holds the shared words the English and Albanian texts take from `common`: the chambers'
+ * names, the professions and the specialties.
+ */
+import type { Shape } from "../types";
+import type { standing as en } from "../en/standing";
+import type { IssuerId, Profession, Specialty } from "@/lib/licence/profile";
+
+export const standing: Shape<typeof en> = {
+  page: {
+    metaTitle: "Unbedenklichkeitsbescheinigung",
+    checking: "Die Bescheinigung wird geprüft…",
+    checkingShort: "Wird geprüft…",
+    checkedAt: "Geprüft am {dateTime}",
+    actionsLabel: "Aktionen für diese Bescheinigung",
+    languageLabel: "Sprache der Bescheinigung",
+    openLicence: "Öffentliche Seite der Berufszulassung öffnen",
+    checkLicence: "Eine Berufszulassung prüfen",
+    evidence: {
+      title: "Der Nachweis",
+      titleFailed: "Was gefunden wurde",
+      lead: "Alles Folgende wurde in diesem Browser geprüft und nicht auf das Wort des Registers übernommen.",
+      checkWallet: "Der Vertrag der Bescheinigung wurde von der Wallet der {chamber} angelegt (deren Transaktion Nr. {nonce}).",
+      checkUnchanged: "Die gespeicherte Bescheinigung stimmt mit dem für ihre letzte Version hinterlegten Fingerabdruck überein.",
+      checkOpened: "Der Schlüssel in diesem Link hat die Bescheinigung geöffnet, und die darin genannte Berufszulassung wurde vollständig und tagesaktuell geprüft.",
+      certificateId: "TAR-ID der Bescheinigung",
+      licenceId: "TAR-ID der Berufszulassung",
+      licenceTitle: "Die Berufszulassung",
+      licenceLead: "Die in der Bescheinigung genannte Berufszulassung hat auf ihrer öffentlichen Seite einen eigenen Nachweis und Verlauf.",
+      licenceLink: "Nachweis der Berufszulassung anzeigen",
+    },
+  },
+  doc: {
+    title: "Unbedenklichkeitsbescheinigung (Certificate of Good Standing)",
+    country: "Republik Kosovo",
+    legalBasis: "Gesetz Nr. 04/L-150 über die Kammern der Gesundheitsberufe",
+    statement: "Die {chamber} bestätigt, dass die unten genannte Person am Tag der Ausstellung eine gültige Berufszulassung (Lizenz) zur Ausübung ihres Berufs in der Republik Kosovo besaß.",
+    measuresNone: "Gegen die Person ist keine Maßnahme des Ethikrates der Kammer in Kraft.",
+    measuresIntro: "Gegen die Person sind folgende Maßnahmen des Ethikrates der Kammer in Kraft:",
+    measureItem: "{measure}, beschlossen am {date}",
+    measuresScope: "Diese Bescheinigung nennt nur beschlossene Maßnahmen, die in Kraft sind: Ein Verfahren, in dem noch keine Maßnahme beschlossen wurde, wird nicht genannt. Sie enthält keine Aussage über strafrechtliche Verurteilungen.",
+    measure: {
+      collegial_recommendation: "Kollegiale Empfehlung",
+      apology_to_patient: "Entschuldigung beim Patienten",
+      critique: "Rüge",
+      public_critique: "Öffentliche Rüge",
+      mandatory_training: "Verpflichtende Fortbildung",
+      mandatory_treatment: "Verpflichtende Behandlung",
+      fine: "Geldbuße",
+    },
+    measuresNotice: {
+      titleOne: "1 Maßnahme des Ethikrates in Kraft",
+      title: "{n} Maßnahmen des Ethikrates in Kraft",
+      text: "Die Berufszulassung ist gültig, und die Bescheinigung nennt folgende Maßnahmen, die gegen die Person in Kraft sind:",
+    },
+    statementTitle: "Die Erklärung",
+    statementOnIssue: "Was die Bescheinigung am {date} erklärte",
+    verdict: {
+      current: "Heute weiterhin gültig",
+      current_measuresOne: "Heute gültig · 1 Maßnahme in Kraft",
+      current_measures: "Heute gültig · {n} Maßnahmen in Kraft",
+      current_old: "Gültig, aber älter als drei Monate",
+      not_current: "Nicht mehr gültig",
+      cancelled: "Von der Kammer widerrufen",
+      wrong_key: "Unvollständiger Link",
+      tampered: "Veränderte Bescheinigung",
+      untrusted: "Nicht von einer Kammer ausgestellt",
+      not_found: "Keine solche Bescheinigung",
+      unverifiable: "Konnte nicht geprüft werden",
+    },
+    sentence: {
+      current: "Die nachstehende Erklärung der {chamber} trifft auch heute zu. Die Berufszulassung wurde soeben geprüft und ist gültig.",
+      current_measures: "Die nachstehende Erklärung der {chamber} trifft auch heute zu, einschließlich der darin genannten Maßnahmen ihres Ethikrates. Die Berufszulassung wurde soeben geprüft und ist gültig.",
+      current_old: "Die nachstehende Erklärung der {chamber} trifft auch heute zu, die Bescheinigung wurde jedoch am {date} ausgestellt, also vor mehr als drei Monaten. Viele Behörden nehmen eine Bescheinigung nur innerhalb von drei Monaten nach ihrer Ausstellung an; in diesem Fall bitten Sie die Inhaberin oder den Inhaber um eine neue.",
+      not_current: "Die in dieser Bescheinigung genannte Berufszulassung ist nicht mehr gültig, daher trifft die Erklärung nicht mehr zu.",
+      cancelled: "Die {chamber} hat diese Bescheinigung am {date} widerrufen. Sie bestätigt nichts mehr.",
+      wrong_key: "Diesem Link fehlt der Schlüssel, oder er enthält einen falschen; die Bescheinigung kann daher nicht geöffnet werden. Bitten Sie die Inhaberin oder den Inhaber um den vollständigen Link, oder scannen Sie den Code auf der ausgedruckten Bescheinigung.",
+      tampered: "Der gespeicherte Inhalt stimmt nicht mit dem überein, was die Kammer erfasst hat. Verlassen Sie sich nicht auf diese Bescheinigung.",
+      untrusted: "Dieser Eintrag existiert, wurde aber von keiner der beiden Kammern als Bescheinigung ausgestellt. Verlassen Sie sich nicht darauf.",
+      not_found: "Unter dieser Referenz gibt es keine Bescheinigung. Prüfen Sie, ob der Link vollständig ist.",
+      unverifiable: "Die Prüfung konnte nicht abgeschlossen werden, daher kann keine Antwort gegeben werden. Nichts auf dieser Seite bestätigt die Bescheinigung. Bitte versuchen Sie es erneut.",
+    },
+    notCurrent: {
+      suspended: "Die Kammer hat die Berufszulassung am {date} ruhend gestellt.",
+      revoked: "Die Kammer hat die Berufszulassung am {date} entzogen.",
+      expired: "Die Berufszulassung ist am {date} abgelaufen.",
+      withdrawn: "Die Kammer hat die Berufszulassung am {date} aus der öffentlichen Ansicht zurückgezogen.",
+      not_yet_valid: "Die Berufszulassung tritt erst am {date} in Kraft.",
+      undated: "Die Berufszulassung ist heute nicht gültig.",
+    },
+    reason: {
+      licence: "Die Antwort ergibt sich aus der in der Bescheinigung genannten Berufszulassung, die soeben geprüft wurde.",
+      licence_other_chamber: "Die Bescheinigung nennt eine Berufszulassung der anderen Kammer.",
+      unknown_issuer: "Der Eintrag wurde von keiner der beiden Kammern erfasst.",
+      unknown_context: "Der Eintrag entspricht nicht dem Bescheinigungstyp der Kammer, die ihn erfasst hat.",
+      not_a_certificate: "Der Eintrag ist echt, aber keine Unbedenklichkeitsbescheinigung.",
+      unchecked: "Dieser Browser kann die Bescheinigung nicht öffnen. Öffnen Sie den Link über eine sichere Verbindung (https).",
+      wrong_chain: "Diese Referenz gehört zu einem anderen Netzwerk als dem dieses Registers.",
+      rpc_unreachable: "Das öffentliche Versionsverzeichnis war nicht erreichbar.",
+      registry_unreachable: "Der Server des Registers war nicht erreichbar.",
+      registry_behind: "Der Server des Registers hat die letzte Änderung noch nicht übernommen. Versuchen Sie es in Kürze erneut.",
+      registry_mismatch: "Der gespeicherte Eintrag weicht von der Version ab, die die Kammer erfasst hat.",
+      unexpected: "Bei der Prüfung ist etwas Unerwartetes geschehen.",
+    },
+    field: {
+      holder: "Inhaber/in",
+      profession: "Beruf",
+      licenceNumber: "Nummer der Berufszulassung",
+      licenceValidity: "Berufszulassung gültig",
+      chamber: "Ausstellende Kammer",
+      country: "Staat",
+      legalBasis: "Rechtsgrundlage",
+      recipient: "Gerichtet an",
+      issued: "Ausgestellt am",
+      age: "Alter der Bescheinigung",
+      measures: "Maßnahmen in Kraft",
+      validity: "Gültigkeit",
+    },
+    withSpecialty: "{profession} ({specialty})",
+    licenceRange: "vom {from} bis zum {until}",
+    ageToday: "Heute ausgestellt",
+    ageOne: "Vor 1 Tag ausgestellt",
+    ageMany: "Vor {n} Tagen ausgestellt",
+    validFor: "Gültig drei Monate ab dem Ausstellungsdatum, bis zum {date}",
+    live: {
+      unchanged: "Seit der Ausstellung hat sich nichts geändert.",
+      changed: "Die Berufszulassung wurde seit der Ausstellung verlängert oder berichtigt; sie ist heute gültig.",
+    },
+    recipientOther: "Andere Behörde",
+    recipientUnknown: "Eine Behörde, die nicht mehr auf der Liste der Kammer steht",
+    titleMeasuresOne: "1 Maßnahme in Kraft",
+    titleMeasures: "{n} Maßnahmen in Kraft",
+    sheet: {
+      label: "Unbedenklichkeitsbescheinigung, Druckbogen",
+      reference: "Referenz der Bescheinigung",
+      qrLabel: "QR-Code, der die Prüfung dieser Bescheinigung öffnet",
+      qrCaption: "Prüfen Sie, ob diese Bescheinigung noch gültig ist: Code scannen oder Link öffnen",
+      checkedOn: "Am {date} geprüft und als gültig befunden.",
+      demo: "Demonstrationsdokument, keine amtliche Bescheinigung. Die gezeigten Personen sind fiktiv.",
+    },
+  },
+};
+
+/** The words English and Albanian take from `common`, in German. */
+export const terms = {
+  chamber: {
+    oik: "Kammer der Pflegefachpersonen des Kosovo (OIK)",
+    omk: "Ärztekammer des Kosovo (OMK)",
+  } satisfies Record<IssuerId, string>,
+  profession: {
+    nurse: "Pflegefachperson",
+    midwife: "Hebamme",
+    specialist_nurse: "Fachpflegeperson",
+    doctor: "Ärztin/Arzt",
+    specialist_doctor: "Fachärztin/Facharzt",
+  } satisfies Record<Profession, string>,
+  specialty: {
+    internal_medicine: "Innere Medizin",
+    general_surgery: "Allgemeinchirurgie",
+    paediatrics: "Kinder- und Jugendmedizin",
+    gynaecology_obstetrics: "Frauenheilkunde und Geburtshilfe",
+    anaesthesiology: "Anästhesiologie",
+    cardiology: "Kardiologie",
+    family_medicine: "Allgemeinmedizin",
+    radiology: "Radiologie",
+    psychiatry: "Psychiatrie und Psychotherapie",
+    emergency_medicine: "Notfallmedizin",
+    orthopaedics: "Orthopädie",
+    neurology: "Neurologie",
+  } satisfies Record<Specialty, string>,
+} as const;

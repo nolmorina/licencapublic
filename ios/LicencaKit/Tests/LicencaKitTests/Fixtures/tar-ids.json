@@ -1,0 +1,167 @@
+{
+  "parsed": [
+    {
+      "id": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "isTarId": true,
+      "chainId": 31337,
+      "contract": "0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "spellings": [
+        "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+        "urn:tar:eip155.31337:0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0"
+      ]
+    },
+    {
+      "id": "urn:tar:eip155.31337:0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "isTarId": true,
+      "chainId": 31337,
+      "contract": "0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "spellings": [
+        "urn:tar:eip155.31337:0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+        "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0"
+      ]
+    },
+    {
+      "id": "urn:tar:eip155.31337:9FE46736679D2D9A65F0992F2272DE9F3C7FA6E0",
+      "isTarId": true,
+      "chainId": 31337,
+      "contract": "0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "spellings": [
+        "urn:tar:eip155.31337:9FE46736679D2D9A65F0992F2272DE9F3C7FA6E0",
+        "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+        "urn:tar:eip155.31337:0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0"
+      ]
+    },
+    {
+      "id": "urn:tar:eip155.31337:0X9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "isTarId": false
+    },
+    {
+      "id": "urn:tar:eip155.42793:0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "isTarId": true,
+      "chainId": 42793,
+      "contract": "0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "spellings": [
+        "urn:tar:eip155.42793:0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+        "urn:tar:eip155.42793:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0"
+      ]
+    },
+    {
+      "id": "urn:tar:eip155.031337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "isTarId": true,
+      "chainId": 31337,
+      "contract": "0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "spellings": [
+        "urn:tar:eip155.031337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+        "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+        "urn:tar:eip155.31337:0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0"
+      ]
+    },
+    {
+      "id": "URN:TAR:EIP155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "isTarId": false
+    },
+    {
+      "id": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e",
+      "isTarId": false
+    },
+    {
+      "id": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0a",
+      "isTarId": false
+    },
+    {
+      "id": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6g0",
+      "isTarId": false
+    },
+    {
+      "id": "urn:tar:eip155.:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "isTarId": false
+    },
+    {
+      "id": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0\n",
+      "isTarId": false
+    },
+    {
+      "id": " urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "isTarId": false
+    },
+    {
+      "id": "urn:tar:eip155.1x:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "isTarId": false
+    },
+    {
+      "id": "urn:tar:eip155.31337:0x0x9fe46736679d2d9a65f0992f2272de9f3c7fa6",
+      "isTarId": false
+    },
+    {
+      "id": "urn:tar:eip155.99999999999999999999:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "isTarId": true,
+      "chainId": 100000000000000000000,
+      "contract": "0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "spellings": [
+        "urn:tar:eip155.99999999999999999999:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+        "urn:tar:eip155.100000000000000000000:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+        "urn:tar:eip155.100000000000000000000:0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0"
+      ]
+    },
+    {
+      "id": "",
+      "isTarId": false
+    },
+    {
+      "id": "OIK-100001",
+      "isTarId": false
+    }
+  ],
+  "same": [
+    {
+      "a": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "b": "urn:tar:eip155.31337:0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "same": true
+    },
+    {
+      "a": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "b": "urn:tar:eip155.31337:9FE46736679D2D9A65F0992F2272DE9F3C7FA6E0",
+      "same": true
+    },
+    {
+      "a": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "b": "urn:tar:eip155.42793:0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "same": false
+    },
+    {
+      "a": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "b": "urn:tar:eip155.031337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "same": true
+    },
+    {
+      "a": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "b": "urn:tar:eip155.31337:0X9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "same": false
+    },
+    {
+      "a": "urn:tar:eip155.31337:0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "b": "urn:tar:eip155.31337:9FE46736679D2D9A65F0992F2272DE9F3C7FA6E0",
+      "same": true
+    },
+    {
+      "a": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "b": "urn:tar:eip155.31337:e7f1725e7734ce288f8367e1bb143e90bb3f0512",
+      "same": false
+    },
+    {
+      "a": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "b": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "same": true
+    },
+    {
+      "a": "",
+      "b": "",
+      "same": false
+    },
+    {
+      "a": "urn:tar:eip155.99999999999999999999:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "b": "urn:tar:eip155.99999999999999999998:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "same": true
+    }
+  ]
+}

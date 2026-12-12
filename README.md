@@ -1,0 +1,213 @@
+# Licenca
+
+A hospital receives a genuine licence. A week later, the chamber revokes it.
+What happens when the hospital checks the original file again?
+
+Licenca verifies the file against its original fingerprint and checks the latest
+decision before showing whether the licence is valid today.
+
+## Start the demo
+
+Start Docker Desktop with Linux containers and install Node.js 22.12 or later (including npm).
+Use an internet connection for the first build. On Apple Silicon, enable amd64 emulation for the Registry. In the folder containing this README,
+run one command in one terminal.
+
+```sh
+npm run demo
+```
+
+Wait for the licence table and open **[localhost:23000](http://localhost:23000)**.
+No sign-in or staff setup is needed for any public check below.
+
+The first run downloads container images and builds the app. Docker installs the app
+dependencies. The command creates local settings, waits for healthy services and
+registers 14 fictional licences and nine events through the app, one write at a time.
+The first licence from each chamber also creates its schema and profile.
+
+This is a local proof of concept for BlockJump Challenge 1. Neither chamber operates
+the demo. All names and records are fictional.
+
+## Check a licence
+
+Enter a number or open its link. These are the expected results for December 2026.
+
+| Licence | Holder | Expected result |
+|---|---|---|
+| [OIK-100001](http://localhost:23000/n/OIK-100001) | Blerta Krasniqi | Valid |
+| [OIK-100005](http://localhost:23000/n/OIK-100005) | Shpresa Morina | Suspended |
+| [OIK-100007](http://localhost:23000/n/OIK-100007) | Driton Gërvalla | Revoked |
+| [OMK-100001](http://localhost:23000/n/OMK-100001) | Agron Bytyqi | Valid |
+| [OMK-100005](http://localhost:23000/n/OMK-100005) | Ilir Shala | Revoked |
+
+The dates are fixed. A valid licence can expire in a later demonstration.
+
+### Inspect a revocation
+
+1. Open **OIK-100007**. The current decision is **Licence revoked**.
+2. Scroll to **History of this licence**. Version 1 records issue. Version 2 records revocation.
+3. Open **Show the evidence** to compare the fingerprint computed by the browser
+   with the value stored in the contract.
+
+The first version remains authentic. The latest version determines the status.
+
+### Try an altered file
+
+1. Open **OIK-100001** and choose **Download licence file**.
+2. Keep the original. In a copy of the JSON file, change the holder’s name and save.
+3. Return to the [register](http://localhost:23000) and choose **Check a licence file instead**.
+4. Check the copy. Expect **Altered document**. Check the original. Expect **Valid licence**.
+
+For a quick comparison without editing a file, open **Show the evidence** on the
+result page and find **Try changing the record**. The experiment changes a local copy only.
+
+## Issue and revoke a licence
+
+This optional walkthrough uses two registrar accounts. Public verification remains
+available while you work. Have an authenticator app ready.
+
+### Prepare the office
+
+```sh
+npm run stack:staff-init
+```
+
+This creates missing demo accounts. Keep the terminal private. Initial passwords
+are also saved in `data/initial-staff-accounts.txt`. Never publish this file.
+
+1. Open [the chamber office](http://localhost:23000/issuer) in a normal browser window.
+   Sign in as `omk.registrar1`, choose a new password and enrol the authenticator.
+2. Open the same address in a private window. Repeat for `omk.registrar2`.
+3. Keep a separate signed-out browser window ready for the hospital.
+
+### Register a new doctor
+
+As the first registrar, open [Propose a licence](http://localhost:23000/issuer/new).
+Use a new fictional example, leaving the seeded records intact.
+
+| Field | Value |
+|---|---|
+| Full name | Teuta Gashi |
+| Licence number | OMK-100042 |
+| Profession | Specialist doctor |
+| Specialty | Cardiology |
+| Valid from | 2 November 2026 |
+| Valid until | 1 November 2031 |
+
+If that number is already in use, choose the next unused number.
+Use the same number for the rest of the walkthrough.
+
+1. Choose **Send for approval**. The proposal is pending and the public record does not yet exist.
+2. As the second registrar, open [Approvals](http://localhost:23000/issuer/approvals).
+   Choose **Approve…**, enter the current authenticator code and select **Approve and issue**.
+3. Wait for **Confirmed on-chain**. The licence has its first version.
+4. In the public window, check the number. Download the licence file and keep it unchanged.
+
+### Check the same file after revocation
+
+1. The first registrar opens the new licence and selects **Propose revocation**.
+   Choose **Disciplinary decision** and confirm.
+2. The second registrar reviews the proposal and selects **Approve and record**.
+   If the previous approval used the current code, wait for the next one.
+3. After **Approved and recorded**, return to the public register.
+4. Choose **Check a licence file instead** and open the unchanged file from the previous step.
+
+**Expected result** — **Licence revoked** and a notice that the file is an older version.
+An inability to reach the chain should produce an inconclusive check.
+
+## How the Registry is used
+
+The Kosovo Chamber of Nurses (OIK) and the Kosovo Chamber of Doctors (OMK)
+each have a separate Compellio Registry and wallet. Both use one local chain.
+
+| Operation | Registry action |
+|---|---|
+| Issue | Create a Tokenised Asset Record through `POST /TAR`. |
+| Change status | Send the complete next version through `PUT /TAR/{id}`. |
+| Look up a number | Find records under the issuer profile using `POST /TAR/find`. |
+| Read | Fetch the current record or a specified historical version. |
+
+The API prefix is `/api/v1`. The server serializes writes per Registry.
+The Registry stores the payload and deploys a contract for each record.
+The contract holds a SHA-256 fingerprint for each version.
+
+The application sends canonical JSON so the browser can reproduce the fingerprint.
+It reads the latest version count from the contract and checks the issuer’s deployment
+address, ownership and profile. Registry version 1 maps to contract entry 0.
+
+The image is pinned to **v0.0.5**. During the original comparison, v0.0.7 returned
+HTTP 500 for updates. Revocation depends on a working update.
+
+### What the result establishes
+
+A match establishes integrity relative to the configured chamber and chain.
+The local app provides the wallet list and relays chain reads. A deployment with
+independent verification would require separately published wallet addresses and
+a trusted chain connection.
+
+Check the name against identification. The optional iPhone presentation proves
+possession of a registered key. Good-standing certificates separately disclose
+active measures to people who hold the private link.
+
+## Stop or resume
+
+| Task | Command |
+|---|---|
+| Stop the stack and retain data | `npm run stack:down` |
+| Resume an existing installation | `npm run stack:up` |
+| Follow application logs | `npm run stack:logs` |
+| Check existing demo records and add missing ones | `npm run stack:seed` |
+
+Rerunning the seed checks the examples against their original expected states.
+It reports unexpected changes and leaves them in place.
+
+## Troubleshooting
+
+- **Docker cannot connect.** Start Docker Desktop and wait for its engine to be ready.
+- **A port is busy.** Check the local ports below. Avoid stopping an unrelated service.
+- **A service fails to start.** Check [health](http://localhost:23000/api/health)
+  and the application logs. Both Registries and the chain must be reachable.
+- **Linux reports a write error.** Make sure your user owns the local `data` directory.
+  Set `APP_UID` and `APP_GID` in `.env` to your numeric user and group IDs, then restart.
+- **A code was already used.** Wait for the next authenticator code before approving.
+
+The Docker project is `licenca-judges`. It uses four dedicated Docker volumes
+and this folder’s own `data` directory. All published ports bind to loopback.
+
+| Local service | Host port |
+|---|---:|
+| Website | 23000 |
+| Nurses’ Registry | 28080 |
+| Doctors’ Registry | 28081 |
+| Chain relay | 28545 |
+| [Explorer](http://localhost:25100) | 25100 |
+| PostgreSQL | 25432 |
+
+Keep the local development wallets on the local chain. Exclude `.env` and `data/`
+from any shared copy.
+
+## Optional checks
+
+Once the demo has finished, you can run the following commands in a second terminal.
+These checks use the local stack and a separate test database for staff tests.
+
+```sh
+npm ci
+npm run typecheck
+npm run lint
+npm test -- tests/unit tests/integration/verify-live.test.ts
+```
+
+The live verification suite reads the seeded records, checks their history against
+the chain and tests altered files. The full integration suite also creates records,
+so run it only on a disposable installation.
+
+The Registry client and write queue live in [src/lib/registry](src/lib/registry).
+The [verifier](src/lib/licence/verify.ts) computes the verdict.
+The [server service](src/lib/server/service.ts) handles issuance and status changes.
+
+## Optional iPhone app
+
+The web demo works independently. To try the iOS app in Simulator, open
+`ios/Licenca/Licenca.xcodeproj` in Xcode. In the Debug scheme, add
+`-LicencaLocalBaseURL http://localhost:23000` to the launch arguments.
+The [Swift package](ios/LicencaKit/README.md) contains the native verification code.

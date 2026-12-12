@@ -1,0 +1,325 @@
+name: licenca-judges
+
+# The Registry image's own command (dotnet Compellio.DCAP.Web.dll), behind one check: it refuses to
+# start on any chain other than the local one (31337) while it would sign with one of the two
+# publicly known local-chain keys that are this file's defaults. That is what happens when CHAIN_ID
+# points to a testnet but REGISTRY_PRIVATE_KEY(_DOCTORS) is empty in .env: the container exits and
+# its log says why, instead of signing with a key anyone can use.
+x-registry-entrypoint: &registry-entrypoint
+  - /bin/sh
+  - -c
+  - |
+    case "$${DCAP__BlockchainId}:$${DCAP__PrivateKey}" in
+      31337:*) ;;
+      *:0xac0974bec39a17e36ba4a6b4d238ff944bacb478cbed5efcae784d7bf4f2ff80|*:0x59c6995e998f97a5a0044966f0945389dc9e86dae88c7a8412f4603b6b78690d)
+        echo "Refusing to start: chain $${DCAP__BlockchainId} with a public local-chain key. Set REGISTRY_PRIVATE_KEY / REGISTRY_PRIVATE_KEY_DOCTORS in .env." >&2
+        exit 1 ;;
+    esac
+    exec dotnet Compellio.DCAP.Web.dll
+
+# Log rotation for every service: Docker's default json-file driver keeps logs without limit, which
+# on a Linux host that runs for weeks fills the disk. Three files of 10 MB per container.
+x-logging: &logging
+  driver: json-file
+  options:
+    max-size: "10m"
+    max-file: "3"
+
+# Every image below is pinned by tag AND digest (checked 2026-11-27 against the images running here):
+# a cold start pulls exactly the images that were tested, even if a tag moves upstream. The digests
+# of multi-architecture images are the index (manifest list) covering linux/amd64 and linux/arm64,
+# confirmed with `docker buildx imagetools inspect`; the Registry image is amd64 only, so its digest
+# is that single manifest.
+#
+# On a testnet (CHAIN_ID other than 31337, REGISTRY_CHAIN_RPC_URL pointing to the testnet) the local
+# chain (ethereum), chain-guard and the explorer still start, and nothing uses them: the Registries
+# and the app talk to the testnet's URL. They are harmless and can be left running.
+
+services:
+  registry-api:
+    # Pinned on 2026-11-24. Upstream uses :latest (v0.0.7), where every PUT (update) returns
+    # HTTP 500. v0.0.5 supports create, read, update and versions. The digest is
+    # v0.0.5's single linux/amd64 manifest (the image has no arm64 build; Apple Silicon emulates it).
+    image: ghcr.io/compellio/dcap-web:v0.0.5@sha256:ac10416c3e1326a3f9eb8655bb392c38dd9c5a68dd83da212f9ca204dc1428a2
+    depends_on: [ ethereum ]
+    restart: unless-stopped
+    logging: *logging
+    entrypoint: *registry-entrypoint
+    ports:
+      # Upstream file (compellio/DCAP.Web @ bd26551) maps "6060:8080". This copy uses 28080 so the
+      # API is at localhost:28080 without occupying the original port.
+      # Bound to this machine only: the Registry has no authentication and signs with the issuer's
+      # wallet, so nothing but the application server may reach it. A phone on the same network
+      # needs only the application's port.
+      - "127.0.0.1:28080:8080"
+    environment:
+      # Chain settings come from the environment (the project's .env, passed with --env-file),
+      # so the same file runs on the local chain and on a testnet. The defaults are the local
+      # chain. Never put a real private key in this file.
+      #
+      # WARNING: the default key below is the publicly known first account of the local test
+      # chain. Any funds sent to it on a live network WILL BE LOST. For a testnet, set
+      # REGISTRY_PRIVATE_KEY in .env to the key of a wallet created only for this challenge.
+      DCAP__PrivateKey: ${REGISTRY_PRIVATE_KEY:-0xac0974bec39a17e36ba4a6b4d238ff944bacb478cbed5efcae784d7bf4f2ff80}
+      DCAP__BlockchainUrl: ${REGISTRY_CHAIN_RPC_URL:-http://ethereum:8545/}
+      DCAP__BlockchainId: ${CHAIN_ID:-31337}
+      DCAP__UriPrefix: https://registry.example.com/
+      # Production, NOT Development. In Development this image answers every cross-origin request
+      # with permissive CORS (it echoes any Origin, with credentials), so any web page open in the
+      # operator's browser could POST/PUT to 127.0.0.1:28080 and the Registry would sign the forged
+      # record with the chamber's wallet: it would then verify as the chamber's own. Checked on
+      # v0.0.5 (2026-11-25): in Production a preflight gets 405 with no Access-Control-* headers,
+      # Swagger is gone (404) and errors carry no stack trace (a 500 has an empty body). Server-to-
+      # server calls (the app, host scripts, curl) send no Origin and work unchanged. To browse
+      # Swagger temporarily, set Development here, `up -d` this service, and set it back after.
+      ASPNETCORE_ENVIRONMENT: Production
+      # ASP.NET host filtering: requests whose Host header is not one of these get 400. Blocks DNS
+      # rebinding (a page on another name that resolves to 127.0.0.1). The app uses localhost (host)
+      # or the service name (in this network); the healthcheck uses 127.0.0.1.
+      AllowedHosts: "localhost;127.0.0.1;registry-api"
+    volumes:
+      - registry-data:/data
+    healthcheck:
+      # The image (Alpine) has busybox wget. Swagger does not exist in Production, so the check asks
+      # for a well-formed TAR id that cannot exist: the API answers 404 once it is serving. wget
+      # exits non-zero on a 404, so the status line (-S) is checked instead. Slow first start
+      # under amd64 emulation.
+      test: ["CMD-SHELL", "wget -S -q -O /dev/null http://127.0.0.1:8080/api/v1/TAR/urn:tar:eip155.0:0000000000000000000000000000000000000000 2>&1 | grep -q ' 404 '"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 60s
+
+  registry-api-doctors:
+    # The second issuer: the Kosovo Chamber of Doctors, a separate legal body with its own Registry
+    # (own store) and its own wallet, on the same chain. Same pinned image as above, for the same
+    # reason: do NOT change the pin without asking. API at localhost:28081.
+    image: ghcr.io/compellio/dcap-web:v0.0.5@sha256:ac10416c3e1326a3f9eb8655bb392c38dd9c5a68dd83da212f9ca204dc1428a2
+    depends_on: [ ethereum ]
+    restart: unless-stopped
+    logging: *logging
+    entrypoint: *registry-entrypoint
+    ports:
+      # Bound to this machine only, like the nurses' Registry: no authentication, signs with the
+      # doctors' wallet. Only the application server may reach it.
+      - "127.0.0.1:28081:8080"
+    environment:
+      # WARNING: the default key below is the publicly known SECOND account of the local test
+      # chain (anvil/hardhat test mnemonic, account #1). Anyone can use it. Any funds sent to it on
+      # a live network WILL BE LOST. For a testnet, set REGISTRY_PRIVATE_KEY_DOCTORS in .env to the
+      # key of a second wallet created only for this challenge. Never put a real key in this file.
+      DCAP__PrivateKey: ${REGISTRY_PRIVATE_KEY_DOCTORS:-0x59c6995e998f97a5a0044966f0945389dc9e86dae88c7a8412f4603b6b78690d}
+      DCAP__BlockchainUrl: ${REGISTRY_CHAIN_RPC_URL:-http://ethereum:8545/}
+      DCAP__BlockchainId: ${CHAIN_ID:-31337}
+      DCAP__UriPrefix: https://registry.example.com/
+      # Production and host filtering for the same reasons as the nurses' Registry (no browser CORS).
+      ASPNETCORE_ENVIRONMENT: Production
+      AllowedHosts: "localhost;127.0.0.1;registry-api-doctors"
+    volumes:
+      - registry-data-doctors:/data
+    healthcheck:
+      test: ["CMD-SHELL", "wget -S -q -O /dev/null http://127.0.0.1:8080/api/v1/TAR/urn:tar:eip155.0:0000000000000000000000000000000000000000 2>&1 | grep -q ' 404 '"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 60s
+
+  ethereum:
+    # Local Ethereum blockchain for testing. On a testnet it still starts and is unused (see the top).
+    # anvil 1.5.1 (foundry commit b0a9dd9), the build of the "stable" tag that was tested here. The
+    # "v1.5.1" tag is a separate build of the same commit with another digest
+    # (sha256:3a70bfa9bd2c…), so the tested tag is kept and the digest decides what is pulled.
+    image: ghcr.io/foundry-rs/foundry:stable@sha256:043752653d5be351c71709091b3db97c4421c907eb40ea294195e7f532aadf46
+    restart: unless-stopped
+    logging: *logging
+    # anvil-start.sh guards the state file: anvil rewrites it in place, and a Docker stop in the
+    # middle left it empty on 2026-11-28 (the chain was lost). The script adds --state and
+    # --state-interval, keeps a copy of the last complete file and restores it when needed.
+    entrypoint: [ "/bin/sh", "/anvil-start.sh" ]
+    # --allow-origin: anvil's default is "*", which lets any web page in the operator's browser call
+    # the node, whose accounts (the chambers' test wallets among them) are unlocked: it could send
+    # transactions from them, or rewrite a contract's code with anvil_setCode. Only the local
+    # explorer's page (http://localhost:25100) is allowed; the app reads the chain from its server
+    # (and the browser through the app's /api/rpc relay), which needs no CORS.
+    command: [ "--host", "0.0.0.0", "--allow-origin", "http://localhost:25100" ]
+    stop_grace_period: 30s
+    user: root
+    # No published port: anvil's WebSocket endpoint ignores CORS and accepts any Origin, so the
+    # host reaches the chain only through chain-guard below (same address, 127.0.0.1:28545).
+    # Services in this network (the Registries, the app container) use http://ethereum:8545.
+    volumes:
+      - anvil-state:/state
+      - ./anvil-start.sh:/anvil-start.sh:ro
+    healthcheck:
+      test: ["CMD", "cast", "block-number", "--rpc-url", "http://127.0.0.1:8545"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+      start_period: 10s
+
+  chain-guard:
+    # The host's door to the local chain, on 127.0.0.1:28545 (where anvil itself used to be
+    # published). A dependency-free Node relay (registry/chain-guard.mjs) that refuses WebSocket
+    # upgrades, any Origin but the local explorer's, and any Host but localhost/127.0.0.1, so a web
+    # page in the operator's browser cannot drive anvil's unlocked accounts or anvil_* methods.
+    # Programs (npm run dev, scripts, tests, cast) send no Origin and are unaffected. By design, any
+    # LOCAL process (it sends no Origin) and the explorer's origin can call EVERY anvil method through
+    # it, state-changing ones included (eth_sendTransaction from the unlocked accounts, anvil_*): this
+    # is a local test chain, and the guard only keeps web pages out. On a testnet it is unused.
+    # Same Node image and digest as the app's Dockerfile.
+    image: node:24.22.3-bookworm-slim@sha256:873f586f3794f52281bd039bf02c048a0be08fde619338f9941bad1eb6b34530
+    logging: *logging
+    depends_on:
+      ethereum:
+        condition: service_healthy
+    command: ["node", "/guard/chain-guard.mjs"]
+    environment:
+      GUARD_UPSTREAM: http://ethereum:8545
+      GUARD_ALLOWED_ORIGINS: http://localhost:25100
+    volumes:
+      - ./chain-guard.mjs:/guard/chain-guard.mjs:ro
+    user: "1000:1000"
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:28545:8545"
+    healthcheck:
+      test:
+        - CMD
+        - node
+        - -e
+        - "fetch('http://127.0.0.1:8545',{method:'POST',headers:{'Content-Type':'application/json'},body:'{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"eth_chainId\",\"params\":[]}'}).then(r=>r.json()).then(j=>process.exit(j.result?0:1),()=>process.exit(1))"
+      interval: 10s
+      timeout: 5s
+      retries: 3
+      start_period: 5s
+
+  explorer:
+    # Local Ethereum explorer for testing. On a testnet it still starts and is unused (set
+    # EXPLORER_URL in .env to the testnet's explorer). Otterscan v2.11.0.
+    image: otterscan/otterscan:v2.11.0@sha256:7636f835fcdfc550c205a78876013d6e54c95846f3566e59cc71bc6136c80cc9
+    restart: unless-stopped
+    logging: *logging
+    # The explorer runs in the browser and calls the chain at 127.0.0.1:28545, i.e. through
+    # chain-guard, which lets this one origin (http://localhost:25100) through.
+    depends_on: [ chain-guard ]
+    ports:
+      - "127.0.0.1:25100:80"
+    environment:
+      ERIGON_URL: "http://127.0.0.1:28545"
+
+  postgres:
+    # The app's own database: staff accounts, sessions, the audit log, pending two-person actions.
+    # Staff data only: licence holders have no accounts. NO licence data lives here: licences stay
+    # in the Registries and on the chain, and verification never reads this database. Bound to this machine only.
+    image: postgres:17.5-alpine@sha256:6567bca8d7bc8c82c5922425a0baee57be8402df92bae5eacad5f01ae9544daa
+    restart: unless-stopped
+    logging: *logging
+    environment:
+      POSTGRES_USER: licenca
+      POSTGRES_DB: licenca
+      # A default for the local stack only, like the local chain's public keys: set APP_DB_PASSWORD
+      # in .env for anything that is not a demonstration on one machine. It applies when the
+      # volume is first created.
+      POSTGRES_PASSWORD: ${APP_DB_PASSWORD:-licenca-local}
+    ports:
+      - "127.0.0.1:${APP_DB_PORT:-25432}:5432"
+    volumes:
+      - app-db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U licenca -d licenca"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+      start_period: 10s
+
+  app:
+    # The Licenca app (Next.js, standalone server), built from the Dockerfile at the repository root.
+    # Only with the "app" profile: `npm run stack:up`, or without Node
+    #   docker compose --env-file .env -f registry/docker-compose.yml --profile app up -d --build
+    # Without the profile (`npm run registry:up`) it does not start, so `npm run dev` on the host
+    # owns port 23000 as before. Never run both: whichever starts second cannot bind port 23000.
+    profiles: ["app"]
+    build:
+      context: ..
+      dockerfile: Dockerfile
+    image: licenca-judges-app:local
+    restart: unless-stopped
+    logging: *logging
+    depends_on:
+      ethereum:
+        condition: service_healthy
+      registry-api:
+        condition: service_healthy
+      registry-api-doctors:
+        condition: service_healthy
+      postgres:
+        condition: service_healthy
+    ports:
+      # Bound to this machine only, like every other port here. For a phone on the same network,
+      # change it to "23000:3000", and set PUBLIC_BASE_URL in .env.
+      # The Registries and the chain stay on 127.0.0.1.
+      - "127.0.0.1:23000:3000"
+    environment:
+      APP_URL: http://localhost:3000
+      PUBLIC_DEMO_URL: http://localhost:23000
+      # Only the app's own settings are passed (no env_file): the Registries' private keys in .env
+      # never reach this container. Values come from .env through --env-file; empty means the
+      # app's default (src/lib/config.ts).
+      CHAIN_ID: ${CHAIN_ID:-31337}
+      CHAIN_NAME: ${CHAIN_NAME:-}
+      # In this network the app reaches the chain and the Registries by service name, not
+      # localhost. REGISTRY_CHAIN_RPC_URL is "the chain as a container sees it" (the local node,
+      # or the testnet's URL), so it is right here too. CHAIN_RPC_URL and REGISTRY_URL* in .env
+      # keep their localhost values for the host-side scripts, tests and `npm run dev`.
+      CHAIN_RPC_URL: ${REGISTRY_CHAIN_RPC_URL:-http://ethereum:8545/}
+      REGISTRY_URL: http://registry-api:8080
+      REGISTRY_URL_DOCTORS: http://registry-api-doctors:8080
+      # Read by browsers, so these stay as the browser sees them (localhost:25100 for the explorer).
+      PUBLIC_CHAIN_RPC_URL: ${PUBLIC_CHAIN_RPC_URL:-}
+      EXPLORER_URL: ${EXPLORER_URL:-}
+      PUBLIC_BASE_URL: ${PUBLIC_BASE_URL:-}
+      ISSUER_WALLET_ADDRESS: ${ISSUER_WALLET_ADDRESS:-}
+      ISSUER_WALLET_ADDRESS_DOCTORS: ${ISSUER_WALLET_ADDRESS_DOCTORS:-}
+      # APP_SECRET encrypts the staff's two-factor secrets; empty on the local chain means the key
+      # file data/app-secret.key (in the bind mount below). SERVICE_TOKEN lets the seed
+      # (`npm run stack:seed`, run inside this container, so its Host is loopback) issue without a
+      # sign-in. `npm run setup` fills both in .env.
+      APP_SECRET: ${APP_SECRET:-}
+      SERVICE_TOKEN: ${SERVICE_TOKEN:-}
+      # The app's database, by service name inside this network (.env keeps localhost for the host).
+      DATABASE_URL: postgres://licenca:${APP_DB_PASSWORD:-licenca-local}@postgres:5432/licenca
+    volumes:
+      # The project's data/ folder (state.json: the root schema and profile ids per chain), shared
+      # with the host so `npm run lifecycle`, `npm run erase` and `npm run dev` see the same ids.
+      # A bind mount, not a named volume, for that reason. The container runs as uid 1000; on
+      # Linux, if your user is not 1000, set APP_UID/APP_GID in .env (README).
+      - ../data:/app/data
+    user: "${APP_UID:-1000}:${APP_GID:-1000}"
+    healthcheck:
+      # No curl in the slim image: node's fetch. Healthy once the app answers and reaches both
+      # Registries and the chain, and neither chamber's profile is owned by a wallet other than the
+      # configured one (a Registry signing with another key than ISSUER_WALLET_ADDRESS* says).
+      test:
+        - CMD
+        - node
+        - -e
+        - "fetch('http://127.0.0.1:3000/api/health').then(r=>r.json()).then(h=>process.exit(h.chain&&h.chainMatches&&Object.values(h.registries).every(Boolean)&&Object.values(h.wallets||{}).every(w=>w!==false)?0:1),()=>process.exit(1))"
+      interval: 10s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+
+volumes:
+  # One Registry store per chain: records registered on one chain mean nothing on another, so
+  # switching CHAIN_ID starts from an empty store and switching back finds the old one.
+  registry-data:
+    name: licenca-judges-registry-data-${CHAIN_ID:-31337}
+  # The doctors' Registry has its own store, also one per chain.
+  registry-data-doctors:
+    name: licenca-judges-registry-data-doctors-${CHAIN_ID:-31337}
+  anvil-state:
+    name: licenca-judges-anvil-state
+  # The app's database: staff accounts, sessions, pending two-person actions and the audit log
+  # (holder keys are TARs in the Registries, not here). Not tied to a chain.
+  app-db:
+    name: licenca-judges-app-db

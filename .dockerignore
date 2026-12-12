@@ -1,0 +1,37 @@
+# Keep the build context small and free of secrets and local state.
+
+# Secrets and local state: never in an image
+.env
+.env.*
+!.env.example
+data
+
+# Installed and built locally; the image installs and builds its own
+node_modules
+.next
+dist
+*.tsbuildinfo
+next-env.d.ts
+
+# Not needed to build or run the app
+.git
+.gitignore
+.claude
+.vscode
+.idea
+docs
+tests
+# The iPhone app and its Swift package (hundreds of MB of .build output); the web image never uses it
+ios
+skills-lock.json
+test-results
+screenshots
+coverage
+registry
+*.pdf
+*.txt
+*.md
+Dockerfile
+.dockerignore
+npm-debug.log*
+.DS_Store

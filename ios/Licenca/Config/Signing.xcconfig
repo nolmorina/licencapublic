@@ -1,0 +1,6 @@
+// Base configuration of the Licenca app target (Debug and Release).
+//
+// The Apple development team is personal and is never committed. To sign for a physical iPhone,
+// copy Signing.local.xcconfig.example to Signing.local.xcconfig (git-ignored) in this folder and
+// set your team id there. Without that file the project still builds for the Simulator.
+#include? "Signing.local.xcconfig"

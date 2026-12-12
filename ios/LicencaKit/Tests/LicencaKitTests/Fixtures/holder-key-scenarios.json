@@ -1,0 +1,814 @@
+{
+  "chainId": 31337,
+  "scenarios": [
+    {
+      "name": "genuine",
+      "licenceId": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "issuer": {
+        "id": "oik",
+        "wallet": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+        "rootId": "urn:tar:eip155.31337:5fbdb2315678afecb367f032d93f642f64180aa3"
+      },
+      "transactions": {
+        "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266": 40,
+        "0x70997970c51812dc3a010c7d01b50e0d17dc79c8": 40,
+        "0x90f79bf6eb2c4f870365e785982e1f101e93b906": 40
+      },
+      "contracts": {
+        "0xa513e6e4b8f2a923d98304ec87f64353c4d5c853": {
+          "owner": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "checksums": [
+            "0xafc83d44ff37b23127478d7fb8fc92dde1973ca51cf39dde3046a9c5730b49f2"
+          ]
+        }
+      },
+      "source": {
+        "id": "urn:tar:eip155.31337:a513e6e4b8f2a923d98304ec87f64353c4d5c853",
+        "version": 1,
+        "data": {
+          "@context": "urn:tar:eip155.31337:5fbdb2315678afecb367f032d93f642f64180aa3",
+          "@type": "LicenceHolderKey",
+          "licence": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+          "algorithm": "ES256",
+          "publicKey": "BHYAxpC4SHmILvX1_WiNCyNzn8cfZ40ghLvGdmNPBGAc_lqCx09Ea_XAWD8Fo80NjdlAvMvjbajHHpOC0JAa2T0",
+          "stage": "letter",
+          "date": "2026-11-18"
+        },
+        "checksum": "0XAFC83D44FF37B23127478D7FB8FC92DDE1973CA51CF39DDE3046A9C5730B49F2"
+      },
+      "expected": {
+        "status": "registered",
+        "recordId": "urn:tar:eip155.31337:a513e6e4b8f2a923d98304ec87f64353c4d5c853",
+        "contract": "0xa513e6e4b8f2a923d98304ec87f64353c4d5c853",
+        "publicKey": "BHYAxpC4SHmILvX1_WiNCyNzn8cfZ40ghLvGdmNPBGAc_lqCx09Ea_XAWD8Fo80NjdlAvMvjbajHHpOC0JAa2T0",
+        "stage": "letter",
+        "date": "2026-11-18",
+        "deployedAtNonce": 7,
+        "version": 1,
+        "computed": "0xafc83d44ff37b23127478d7fb8fc92dde1973ca51cf39dde3046a9c5730b49f2"
+      }
+    },
+    {
+      "name": "genuine, the id spelt with 0x",
+      "licenceId": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "issuer": {
+        "id": "oik",
+        "wallet": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+        "rootId": "urn:tar:eip155.31337:5fbdb2315678afecb367f032d93f642f64180aa3"
+      },
+      "transactions": {
+        "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266": 40,
+        "0x70997970c51812dc3a010c7d01b50e0d17dc79c8": 40,
+        "0x90f79bf6eb2c4f870365e785982e1f101e93b906": 40
+      },
+      "contracts": {
+        "0xa513e6e4b8f2a923d98304ec87f64353c4d5c853": {
+          "owner": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "checksums": [
+            "0xafc83d44ff37b23127478d7fb8fc92dde1973ca51cf39dde3046a9c5730b49f2"
+          ]
+        }
+      },
+      "source": {
+        "id": "urn:tar:eip155.31337:0xa513e6e4b8f2a923d98304ec87f64353c4d5c853",
+        "version": 1,
+        "data": {
+          "@context": "urn:tar:eip155.31337:5fbdb2315678afecb367f032d93f642f64180aa3",
+          "@type": "LicenceHolderKey",
+          "licence": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+          "algorithm": "ES256",
+          "publicKey": "BHYAxpC4SHmILvX1_WiNCyNzn8cfZ40ghLvGdmNPBGAc_lqCx09Ea_XAWD8Fo80NjdlAvMvjbajHHpOC0JAa2T0",
+          "stage": "letter",
+          "date": "2026-11-18"
+        },
+        "checksum": "0XAFC83D44FF37B23127478D7FB8FC92DDE1973CA51CF39DDE3046A9C5730B49F2"
+      },
+      "expected": {
+        "status": "registered",
+        "recordId": "urn:tar:eip155.31337:0xa513e6e4b8f2a923d98304ec87f64353c4d5c853",
+        "contract": "0xa513e6e4b8f2a923d98304ec87f64353c4d5c853",
+        "publicKey": "BHYAxpC4SHmILvX1_WiNCyNzn8cfZ40ghLvGdmNPBGAc_lqCx09Ea_XAWD8Fo80NjdlAvMvjbajHHpOC0JAa2T0",
+        "stage": "letter",
+        "date": "2026-11-18",
+        "deployedAtNonce": 7,
+        "version": 1,
+        "computed": "0xafc83d44ff37b23127478d7fb8fc92dde1973ca51cf39dde3046a9c5730b49f2"
+      }
+    },
+    {
+      "name": "a cancelled stage with a key",
+      "licenceId": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "issuer": {
+        "id": "oik",
+        "wallet": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+        "rootId": "urn:tar:eip155.31337:5fbdb2315678afecb367f032d93f642f64180aa3"
+      },
+      "transactions": {
+        "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266": 40,
+        "0x70997970c51812dc3a010c7d01b50e0d17dc79c8": 40,
+        "0x90f79bf6eb2c4f870365e785982e1f101e93b906": 40
+      },
+      "contracts": {
+        "0xa513e6e4b8f2a923d98304ec87f64353c4d5c853": {
+          "owner": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "checksums": [
+            "0x3e7008d3be9855a62bef4959481ad5126d068327be1ee7e16d010f8412cd1b47"
+          ]
+        }
+      },
+      "source": {
+        "id": "urn:tar:eip155.31337:a513e6e4b8f2a923d98304ec87f64353c4d5c853",
+        "version": 1,
+        "data": {
+          "@context": "urn:tar:eip155.31337:5fbdb2315678afecb367f032d93f642f64180aa3",
+          "@type": "LicenceHolderKey",
+          "licence": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+          "algorithm": "ES256",
+          "publicKey": "BHYAxpC4SHmILvX1_WiNCyNzn8cfZ40ghLvGdmNPBGAc_lqCx09Ea_XAWD8Fo80NjdlAvMvjbajHHpOC0JAa2T0",
+          "stage": "cancelled",
+          "date": "2026-11-18"
+        },
+        "checksum": "0X3E7008D3BE9855A62BEF4959481AD5126D068327BE1EE7E16D010F8412CD1B47"
+      },
+      "expected": {
+        "status": "none"
+      }
+    },
+    {
+      "name": "handed over: version 2 is the phone's",
+      "licenceId": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "issuer": {
+        "id": "oik",
+        "wallet": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+        "rootId": "urn:tar:eip155.31337:5fbdb2315678afecb367f032d93f642f64180aa3"
+      },
+      "transactions": {
+        "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266": 40,
+        "0x70997970c51812dc3a010c7d01b50e0d17dc79c8": 40,
+        "0x90f79bf6eb2c4f870365e785982e1f101e93b906": 40
+      },
+      "contracts": {
+        "0xa513e6e4b8f2a923d98304ec87f64353c4d5c853": {
+          "owner": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "checksums": [
+            "0xafc83d44ff37b23127478d7fb8fc92dde1973ca51cf39dde3046a9c5730b49f2",
+            "0x5b7e44526a110ecc8d5821dfdfb812bdaa50965f71f09e20c4b60cf9c0808af1"
+          ]
+        }
+      },
+      "source": {
+        "id": "urn:tar:eip155.31337:a513e6e4b8f2a923d98304ec87f64353c4d5c853",
+        "version": 2,
+        "data": {
+          "@context": "urn:tar:eip155.31337:5fbdb2315678afecb367f032d93f642f64180aa3",
+          "@type": "LicenceHolderKey",
+          "licence": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+          "algorithm": "ES256",
+          "publicKey": "BGSkt1yTfeytkBsTHJdAV_Tge608JStK9qVbPOm9fIcDhUakt5jGQH4mKjR0A10a2nLF7i5EkMkN4_zgOk34yFI",
+          "stage": "phone",
+          "date": "2026-11-20"
+        },
+        "checksum": "0X5B7E44526A110ECC8D5821DFDFB812BDAA50965F71F09E20C4B60CF9C0808AF1"
+      },
+      "expected": {
+        "status": "registered",
+        "recordId": "urn:tar:eip155.31337:a513e6e4b8f2a923d98304ec87f64353c4d5c853",
+        "contract": "0xa513e6e4b8f2a923d98304ec87f64353c4d5c853",
+        "publicKey": "BGSkt1yTfeytkBsTHJdAV_Tge608JStK9qVbPOm9fIcDhUakt5jGQH4mKjR0A10a2nLF7i5EkMkN4_zgOk34yFI",
+        "stage": "phone",
+        "date": "2026-11-20",
+        "deployedAtNonce": 7,
+        "version": 2,
+        "computed": "0x5b7e44526a110ecc8d5821dfdfb812bdaa50965f71f09e20c4b60cf9c0808af1"
+      }
+    },
+    {
+      "name": "older version presented as current",
+      "licenceId": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "issuer": {
+        "id": "oik",
+        "wallet": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+        "rootId": "urn:tar:eip155.31337:5fbdb2315678afecb367f032d93f642f64180aa3"
+      },
+      "transactions": {
+        "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266": 40,
+        "0x70997970c51812dc3a010c7d01b50e0d17dc79c8": 40,
+        "0x90f79bf6eb2c4f870365e785982e1f101e93b906": 40
+      },
+      "contracts": {
+        "0xa513e6e4b8f2a923d98304ec87f64353c4d5c853": {
+          "owner": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "checksums": [
+            "0xafc83d44ff37b23127478d7fb8fc92dde1973ca51cf39dde3046a9c5730b49f2",
+            "0x5b7e44526a110ecc8d5821dfdfb812bdaa50965f71f09e20c4b60cf9c0808af1"
+          ]
+        }
+      },
+      "source": {
+        "id": "urn:tar:eip155.31337:a513e6e4b8f2a923d98304ec87f64353c4d5c853",
+        "version": 1,
+        "data": {
+          "@context": "urn:tar:eip155.31337:5fbdb2315678afecb367f032d93f642f64180aa3",
+          "@type": "LicenceHolderKey",
+          "licence": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+          "algorithm": "ES256",
+          "publicKey": "BHYAxpC4SHmILvX1_WiNCyNzn8cfZ40ghLvGdmNPBGAc_lqCx09Ea_XAWD8Fo80NjdlAvMvjbajHHpOC0JAa2T0",
+          "stage": "letter",
+          "date": "2026-11-18"
+        },
+        "checksum": "0XAFC83D44FF37B23127478D7FB8FC92DDE1973CA51CF39DDE3046A9C5730B49F2"
+      },
+      "expected": {
+        "status": "none"
+      }
+    },
+    {
+      "name": "cancelled key",
+      "licenceId": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "issuer": {
+        "id": "oik",
+        "wallet": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+        "rootId": "urn:tar:eip155.31337:5fbdb2315678afecb367f032d93f642f64180aa3"
+      },
+      "transactions": {
+        "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266": 40,
+        "0x70997970c51812dc3a010c7d01b50e0d17dc79c8": 40,
+        "0x90f79bf6eb2c4f870365e785982e1f101e93b906": 40
+      },
+      "contracts": {
+        "0xa513e6e4b8f2a923d98304ec87f64353c4d5c853": {
+          "owner": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "checksums": [
+            "0xafc83d44ff37b23127478d7fb8fc92dde1973ca51cf39dde3046a9c5730b49f2",
+            "0xe025c3aafb7d22506c6e06abb61fc0b85055413ab454a3c695c155c23fbfe179"
+          ]
+        }
+      },
+      "source": {
+        "id": "urn:tar:eip155.31337:a513e6e4b8f2a923d98304ec87f64353c4d5c853",
+        "version": 2,
+        "data": {
+          "@context": "urn:tar:eip155.31337:5fbdb2315678afecb367f032d93f642f64180aa3",
+          "@type": "LicenceHolderKey",
+          "licence": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+          "algorithm": "ES256",
+          "publicKey": null,
+          "stage": "cancelled",
+          "date": "2026-11-21"
+        },
+        "checksum": "0XE025C3AAFB7D22506C6E06ABB61FC0B85055413AB454A3C695C155C23FBFE179"
+      },
+      "expected": {
+        "status": "cancelled",
+        "recordId": "urn:tar:eip155.31337:a513e6e4b8f2a923d98304ec87f64353c4d5c853",
+        "contract": "0xa513e6e4b8f2a923d98304ec87f64353c4d5c853",
+        "publicKey": null,
+        "stage": "cancelled",
+        "date": "2026-11-21",
+        "deployedAtNonce": 7,
+        "version": 2,
+        "computed": "0xe025c3aafb7d22506c6e06abb61fc0b85055413ab454a3c695c155c23fbfe179"
+      }
+    },
+    {
+      "name": "deployed by another wallet",
+      "licenceId": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "issuer": {
+        "id": "oik",
+        "wallet": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+        "rootId": "urn:tar:eip155.31337:5fbdb2315678afecb367f032d93f642f64180aa3"
+      },
+      "transactions": {
+        "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266": 40,
+        "0x70997970c51812dc3a010c7d01b50e0d17dc79c8": 40,
+        "0x90f79bf6eb2c4f870365e785982e1f101e93b906": 40
+      },
+      "contracts": {
+        "0xa513e6e4b8f2a923d98304ec87f64353c4d5c853": {
+          "owner": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "checksums": [
+            "0xafc83d44ff37b23127478d7fb8fc92dde1973ca51cf39dde3046a9c5730b49f2"
+          ]
+        },
+        "0x261d8c5e9742e6f7f1076fa1f560894524e19cad": {
+          "owner": "0x90f79bf6eb2c4f870365e785982e1f101e93b906",
+          "checksums": [
+            "0xafc83d44ff37b23127478d7fb8fc92dde1973ca51cf39dde3046a9c5730b49f2"
+          ]
+        }
+      },
+      "source": {
+        "id": "urn:tar:eip155.31337:261d8c5e9742e6f7f1076fa1f560894524e19cad",
+        "version": 1,
+        "data": {
+          "@context": "urn:tar:eip155.31337:5fbdb2315678afecb367f032d93f642f64180aa3",
+          "@type": "LicenceHolderKey",
+          "licence": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+          "algorithm": "ES256",
+          "publicKey": "BHYAxpC4SHmILvX1_WiNCyNzn8cfZ40ghLvGdmNPBGAc_lqCx09Ea_XAWD8Fo80NjdlAvMvjbajHHpOC0JAa2T0",
+          "stage": "letter",
+          "date": "2026-11-18"
+        },
+        "checksum": "0XAFC83D44FF37B23127478D7FB8FC92DDE1973CA51CF39DDE3046A9C5730B49F2"
+      },
+      "expected": {
+        "status": "none"
+      }
+    },
+    {
+      "name": "owner() names the chamber, but its wallet did not deploy it",
+      "licenceId": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "issuer": {
+        "id": "oik",
+        "wallet": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+        "rootId": "urn:tar:eip155.31337:5fbdb2315678afecb367f032d93f642f64180aa3"
+      },
+      "transactions": {
+        "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266": 40,
+        "0x70997970c51812dc3a010c7d01b50e0d17dc79c8": 40,
+        "0x90f79bf6eb2c4f870365e785982e1f101e93b906": 40
+      },
+      "contracts": {
+        "0xa513e6e4b8f2a923d98304ec87f64353c4d5c853": {
+          "owner": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "checksums": [
+            "0xafc83d44ff37b23127478d7fb8fc92dde1973ca51cf39dde3046a9c5730b49f2"
+          ]
+        },
+        "0x5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a": {
+          "owner": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "checksums": [
+            "0xafc83d44ff37b23127478d7fb8fc92dde1973ca51cf39dde3046a9c5730b49f2"
+          ]
+        }
+      },
+      "source": {
+        "id": "urn:tar:eip155.31337:5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a",
+        "version": 1,
+        "data": {
+          "@context": "urn:tar:eip155.31337:5fbdb2315678afecb367f032d93f642f64180aa3",
+          "@type": "LicenceHolderKey",
+          "licence": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+          "algorithm": "ES256",
+          "publicKey": "BHYAxpC4SHmILvX1_WiNCyNzn8cfZ40ghLvGdmNPBGAc_lqCx09Ea_XAWD8Fo80NjdlAvMvjbajHHpOC0JAa2T0",
+          "stage": "letter",
+          "date": "2026-11-18"
+        },
+        "checksum": "0XAFC83D44FF37B23127478D7FB8FC92DDE1973CA51CF39DDE3046A9C5730B49F2"
+      },
+      "expected": {
+        "status": "none"
+      }
+    },
+    {
+      "name": "deployed by the chamber, but owner() names another",
+      "licenceId": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "issuer": {
+        "id": "oik",
+        "wallet": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+        "rootId": "urn:tar:eip155.31337:5fbdb2315678afecb367f032d93f642f64180aa3"
+      },
+      "transactions": {
+        "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266": 40,
+        "0x70997970c51812dc3a010c7d01b50e0d17dc79c8": 40,
+        "0x90f79bf6eb2c4f870365e785982e1f101e93b906": 40
+      },
+      "contracts": {
+        "0xa513e6e4b8f2a923d98304ec87f64353c4d5c853": {
+          "owner": "0x90f79bf6eb2c4f870365e785982e1f101e93b906",
+          "checksums": [
+            "0xafc83d44ff37b23127478d7fb8fc92dde1973ca51cf39dde3046a9c5730b49f2"
+          ]
+        }
+      },
+      "source": {
+        "id": "urn:tar:eip155.31337:a513e6e4b8f2a923d98304ec87f64353c4d5c853",
+        "version": 1,
+        "data": {
+          "@context": "urn:tar:eip155.31337:5fbdb2315678afecb367f032d93f642f64180aa3",
+          "@type": "LicenceHolderKey",
+          "licence": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+          "algorithm": "ES256",
+          "publicKey": "BHYAxpC4SHmILvX1_WiNCyNzn8cfZ40ghLvGdmNPBGAc_lqCx09Ea_XAWD8Fo80NjdlAvMvjbajHHpOC0JAa2T0",
+          "stage": "letter",
+          "date": "2026-11-18"
+        },
+        "checksum": "0XAFC83D44FF37B23127478D7FB8FC92DDE1973CA51CF39DDE3046A9C5730B49F2"
+      },
+      "expected": {
+        "status": "none"
+      }
+    },
+    {
+      "name": "deployed by the other chamber's wallet",
+      "licenceId": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "issuer": {
+        "id": "oik",
+        "wallet": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+        "rootId": "urn:tar:eip155.31337:5fbdb2315678afecb367f032d93f642f64180aa3"
+      },
+      "transactions": {
+        "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266": 40,
+        "0x70997970c51812dc3a010c7d01b50e0d17dc79c8": 40,
+        "0x90f79bf6eb2c4f870365e785982e1f101e93b906": 40
+      },
+      "contracts": {
+        "0xa513e6e4b8f2a923d98304ec87f64353c4d5c853": {
+          "owner": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "checksums": [
+            "0xafc83d44ff37b23127478d7fb8fc92dde1973ca51cf39dde3046a9c5730b49f2"
+          ]
+        },
+        "0x1275d096b9dbf2347bd2a131fb6bdab0b4882487": {
+          "owner": "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+          "checksums": [
+            "0xafc83d44ff37b23127478d7fb8fc92dde1973ca51cf39dde3046a9c5730b49f2"
+          ]
+        }
+      },
+      "source": {
+        "id": "urn:tar:eip155.31337:1275d096b9dbf2347bd2a131fb6bdab0b4882487",
+        "version": 1,
+        "data": {
+          "@context": "urn:tar:eip155.31337:5fbdb2315678afecb367f032d93f642f64180aa3",
+          "@type": "LicenceHolderKey",
+          "licence": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+          "algorithm": "ES256",
+          "publicKey": "BHYAxpC4SHmILvX1_WiNCyNzn8cfZ40ghLvGdmNPBGAc_lqCx09Ea_XAWD8Fo80NjdlAvMvjbajHHpOC0JAa2T0",
+          "stage": "letter",
+          "date": "2026-11-18"
+        },
+        "checksum": "0XAFC83D44FF37B23127478D7FB8FC92DDE1973CA51CF39DDE3046A9C5730B49F2"
+      },
+      "expected": {
+        "status": "none"
+      }
+    },
+    {
+      "name": "names another licence",
+      "licenceId": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "issuer": {
+        "id": "oik",
+        "wallet": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+        "rootId": "urn:tar:eip155.31337:5fbdb2315678afecb367f032d93f642f64180aa3"
+      },
+      "transactions": {
+        "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266": 40,
+        "0x70997970c51812dc3a010c7d01b50e0d17dc79c8": 40,
+        "0x90f79bf6eb2c4f870365e785982e1f101e93b906": 40
+      },
+      "contracts": {
+        "0xa513e6e4b8f2a923d98304ec87f64353c4d5c853": {
+          "owner": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "checksums": [
+            "0x639499d7e4ee158f36f9975dac8703b8033150d3ec62d97f19787f3bf33e2b0a"
+          ]
+        }
+      },
+      "source": {
+        "id": "urn:tar:eip155.31337:a513e6e4b8f2a923d98304ec87f64353c4d5c853",
+        "version": 1,
+        "data": {
+          "@context": "urn:tar:eip155.31337:5fbdb2315678afecb367f032d93f642f64180aa3",
+          "@type": "LicenceHolderKey",
+          "licence": "urn:tar:eip155.31337:5fc8d32690cc91d4c39d9d3abcbd16989f875707",
+          "algorithm": "ES256",
+          "publicKey": "BHYAxpC4SHmILvX1_WiNCyNzn8cfZ40ghLvGdmNPBGAc_lqCx09Ea_XAWD8Fo80NjdlAvMvjbajHHpOC0JAa2T0",
+          "stage": "letter",
+          "date": "2026-11-18"
+        },
+        "checksum": "0X639499D7E4EE158F36F9975DAC8703B8033150D3EC62D97F19787F3BF33E2B0A"
+      },
+      "expected": {
+        "status": "none"
+      }
+    },
+    {
+      "name": "tampered content",
+      "licenceId": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "issuer": {
+        "id": "oik",
+        "wallet": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+        "rootId": "urn:tar:eip155.31337:5fbdb2315678afecb367f032d93f642f64180aa3"
+      },
+      "transactions": {
+        "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266": 40,
+        "0x70997970c51812dc3a010c7d01b50e0d17dc79c8": 40,
+        "0x90f79bf6eb2c4f870365e785982e1f101e93b906": 40
+      },
+      "contracts": {
+        "0xa513e6e4b8f2a923d98304ec87f64353c4d5c853": {
+          "owner": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "checksums": [
+            "0xafc83d44ff37b23127478d7fb8fc92dde1973ca51cf39dde3046a9c5730b49f2"
+          ]
+        }
+      },
+      "source": {
+        "id": "urn:tar:eip155.31337:a513e6e4b8f2a923d98304ec87f64353c4d5c853",
+        "version": 1,
+        "data": {
+          "@context": "urn:tar:eip155.31337:5fbdb2315678afecb367f032d93f642f64180aa3",
+          "@type": "LicenceHolderKey",
+          "licence": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+          "algorithm": "ES256",
+          "publicKey": "BGSkt1yTfeytkBsTHJdAV_Tge608JStK9qVbPOm9fIcDhUakt5jGQH4mKjR0A10a2nLF7i5EkMkN4_zgOk34yFI",
+          "stage": "letter",
+          "date": "2026-11-18"
+        },
+        "checksum": "0XC22D8D370ED0EE18455619ED11C52A99B7F99E9EC08BE5F1A2D6C41C39117D93"
+      },
+      "expected": {
+        "status": "none"
+      }
+    },
+    {
+      "name": "a field too many",
+      "licenceId": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "issuer": {
+        "id": "oik",
+        "wallet": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+        "rootId": "urn:tar:eip155.31337:5fbdb2315678afecb367f032d93f642f64180aa3"
+      },
+      "transactions": {
+        "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266": 40,
+        "0x70997970c51812dc3a010c7d01b50e0d17dc79c8": 40,
+        "0x90f79bf6eb2c4f870365e785982e1f101e93b906": 40
+      },
+      "contracts": {
+        "0xa513e6e4b8f2a923d98304ec87f64353c4d5c853": {
+          "owner": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "checksums": [
+            "0xfcddd29fa8fd5513ce10afd99ada80d171a485a3c87f8ca33b66a14a1170468d"
+          ]
+        }
+      },
+      "source": {
+        "id": "urn:tar:eip155.31337:a513e6e4b8f2a923d98304ec87f64353c4d5c853",
+        "version": 1,
+        "data": {
+          "@context": "urn:tar:eip155.31337:5fbdb2315678afecb367f032d93f642f64180aa3",
+          "@type": "LicenceHolderKey",
+          "licence": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+          "algorithm": "ES256",
+          "publicKey": "BHYAxpC4SHmILvX1_WiNCyNzn8cfZ40ghLvGdmNPBGAc_lqCx09Ea_XAWD8Fo80NjdlAvMvjbajHHpOC0JAa2T0",
+          "stage": "letter",
+          "date": "2026-11-18",
+          "holderName": "Arta Krasniqi"
+        },
+        "checksum": "0XFCDDD29FA8FD5513CE10AFD99ADA80D171A485A3C87F8CA33B66A14A1170468D"
+      },
+      "expected": {
+        "status": "none"
+      }
+    },
+    {
+      "name": "@context is not the chamber's root schema",
+      "licenceId": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "issuer": {
+        "id": "oik",
+        "wallet": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+        "rootId": "urn:tar:eip155.31337:5fbdb2315678afecb367f032d93f642f64180aa3"
+      },
+      "transactions": {
+        "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266": 40,
+        "0x70997970c51812dc3a010c7d01b50e0d17dc79c8": 40,
+        "0x90f79bf6eb2c4f870365e785982e1f101e93b906": 40
+      },
+      "contracts": {
+        "0xa513e6e4b8f2a923d98304ec87f64353c4d5c853": {
+          "owner": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "checksums": [
+            "0xa25a1d7f71e6e138f562e0954be94aa05042c8a4766df657ca1a0af122ef37e9"
+          ]
+        }
+      },
+      "source": {
+        "id": "urn:tar:eip155.31337:a513e6e4b8f2a923d98304ec87f64353c4d5c853",
+        "version": 1,
+        "data": {
+          "@context": "urn:tar:eip155.31337:e7f1725e7734ce288f8367e1bb143e90bb3f0512",
+          "@type": "LicenceHolderKey",
+          "licence": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+          "algorithm": "ES256",
+          "publicKey": "BHYAxpC4SHmILvX1_WiNCyNzn8cfZ40ghLvGdmNPBGAc_lqCx09Ea_XAWD8Fo80NjdlAvMvjbajHHpOC0JAa2T0",
+          "stage": "letter",
+          "date": "2026-11-18"
+        },
+        "checksum": "0XA25A1D7F71E6E138F562E0954BE94AA05042C8A4766DF657CA1A0AF122EF37E9"
+      },
+      "expected": {
+        "status": "none"
+      }
+    },
+    {
+      "name": "not a point-shaped key",
+      "licenceId": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "issuer": {
+        "id": "oik",
+        "wallet": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+        "rootId": "urn:tar:eip155.31337:5fbdb2315678afecb367f032d93f642f64180aa3"
+      },
+      "transactions": {
+        "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266": 40,
+        "0x70997970c51812dc3a010c7d01b50e0d17dc79c8": 40,
+        "0x90f79bf6eb2c4f870365e785982e1f101e93b906": 40
+      },
+      "contracts": {
+        "0xa513e6e4b8f2a923d98304ec87f64353c4d5c853": {
+          "owner": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "checksums": [
+            "0x93b3c6663fb65d709713957bc357a7b546407d4333ca2dbf05f435b49a4dc5ec"
+          ]
+        }
+      },
+      "source": {
+        "id": "urn:tar:eip155.31337:a513e6e4b8f2a923d98304ec87f64353c4d5c853",
+        "version": 1,
+        "data": {
+          "@context": "urn:tar:eip155.31337:5fbdb2315678afecb367f032d93f642f64180aa3",
+          "@type": "LicenceHolderKey",
+          "licence": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+          "algorithm": "ES256",
+          "publicKey": "CHYAxpC4SHmILvX1_WiNCyNzn8cfZ40ghLvGdmNPBGAc_lqCx09Ea_XAWD8Fo80NjdlAvMvjbajHHpOC0JAa2T0",
+          "stage": "letter",
+          "date": "2026-11-18"
+        },
+        "checksum": "0X93B3C6663FB65D709713957BC357A7B546407D4333CA2DBF05F435B49A4DC5EC"
+      },
+      "expected": {
+        "status": "none"
+      }
+    },
+    {
+      "name": "the record is the licence itself",
+      "licenceId": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "issuer": {
+        "id": "oik",
+        "wallet": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+        "rootId": "urn:tar:eip155.31337:5fbdb2315678afecb367f032d93f642f64180aa3"
+      },
+      "transactions": {
+        "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266": 40,
+        "0x70997970c51812dc3a010c7d01b50e0d17dc79c8": 40,
+        "0x90f79bf6eb2c4f870365e785982e1f101e93b906": 40
+      },
+      "contracts": {
+        "0xa513e6e4b8f2a923d98304ec87f64353c4d5c853": {
+          "owner": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "checksums": [
+            "0xafc83d44ff37b23127478d7fb8fc92dde1973ca51cf39dde3046a9c5730b49f2"
+          ]
+        }
+      },
+      "source": {
+        "id": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+        "version": 1,
+        "data": {
+          "@context": "urn:tar:eip155.31337:5fbdb2315678afecb367f032d93f642f64180aa3",
+          "@type": "LicenceHolderKey",
+          "licence": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+          "algorithm": "ES256",
+          "publicKey": "BHYAxpC4SHmILvX1_WiNCyNzn8cfZ40ghLvGdmNPBGAc_lqCx09Ea_XAWD8Fo80NjdlAvMvjbajHHpOC0JAa2T0",
+          "stage": "letter",
+          "date": "2026-11-18"
+        },
+        "checksum": "0XAFC83D44FF37B23127478D7FB8FC92DDE1973CA51CF39DDE3046A9C5730B49F2"
+      },
+      "expected": {
+        "status": "none"
+      }
+    },
+    {
+      "name": "no contract at the record's address",
+      "licenceId": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "issuer": {
+        "id": "oik",
+        "wallet": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+        "rootId": "urn:tar:eip155.31337:5fbdb2315678afecb367f032d93f642f64180aa3"
+      },
+      "transactions": {
+        "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266": 40,
+        "0x70997970c51812dc3a010c7d01b50e0d17dc79c8": 40,
+        "0x90f79bf6eb2c4f870365e785982e1f101e93b906": 40
+      },
+      "contracts": {
+        "0xa513e6e4b8f2a923d98304ec87f64353c4d5c853": {
+          "owner": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "checksums": [
+            "0xafc83d44ff37b23127478d7fb8fc92dde1973ca51cf39dde3046a9c5730b49f2"
+          ]
+        }
+      },
+      "source": {
+        "id": "urn:tar:eip155.31337:8a791620dd6260079bf849dc5567adc3f2fdc318",
+        "version": 1,
+        "data": {
+          "@context": "urn:tar:eip155.31337:5fbdb2315678afecb367f032d93f642f64180aa3",
+          "@type": "LicenceHolderKey",
+          "licence": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+          "algorithm": "ES256",
+          "publicKey": "BHYAxpC4SHmILvX1_WiNCyNzn8cfZ40ghLvGdmNPBGAc_lqCx09Ea_XAWD8Fo80NjdlAvMvjbajHHpOC0JAa2T0",
+          "stage": "letter",
+          "date": "2026-11-18"
+        },
+        "checksum": "0XAFC83D44FF37B23127478D7FB8FC92DDE1973CA51CF39DDE3046A9C5730B49F2"
+      },
+      "expected": {
+        "status": "none"
+      }
+    },
+    {
+      "name": "no record",
+      "licenceId": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "issuer": {
+        "id": "oik",
+        "wallet": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+        "rootId": "urn:tar:eip155.31337:5fbdb2315678afecb367f032d93f642f64180aa3"
+      },
+      "transactions": {
+        "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266": 40,
+        "0x70997970c51812dc3a010c7d01b50e0d17dc79c8": 40,
+        "0x90f79bf6eb2c4f870365e785982e1f101e93b906": 40
+      },
+      "contracts": {
+        "0xa513e6e4b8f2a923d98304ec87f64353c4d5c853": {
+          "owner": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "checksums": [
+            "0xafc83d44ff37b23127478d7fb8fc92dde1973ca51cf39dde3046a9c5730b49f2"
+          ]
+        }
+      },
+      "source": null,
+      "expected": {
+        "status": "none"
+      }
+    },
+    {
+      "name": "Registry down",
+      "licenceId": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "issuer": {
+        "id": "oik",
+        "wallet": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+        "rootId": "urn:tar:eip155.31337:5fbdb2315678afecb367f032d93f642f64180aa3"
+      },
+      "transactions": {
+        "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266": 40,
+        "0x70997970c51812dc3a010c7d01b50e0d17dc79c8": 40,
+        "0x90f79bf6eb2c4f870365e785982e1f101e93b906": 40
+      },
+      "contracts": {
+        "0xa513e6e4b8f2a923d98304ec87f64353c4d5c853": {
+          "owner": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "checksums": [
+            "0xafc83d44ff37b23127478d7fb8fc92dde1973ca51cf39dde3046a9c5730b49f2"
+          ]
+        }
+      },
+      "source": "down",
+      "expected": {
+        "status": "unavailable"
+      }
+    },
+    {
+      "name": "chain down",
+      "licenceId": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      "issuer": {
+        "id": "oik",
+        "wallet": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+        "rootId": "urn:tar:eip155.31337:5fbdb2315678afecb367f032d93f642f64180aa3"
+      },
+      "transactions": {
+        "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266": 40,
+        "0x70997970c51812dc3a010c7d01b50e0d17dc79c8": 40,
+        "0x90f79bf6eb2c4f870365e785982e1f101e93b906": 40
+      },
+      "contracts": {
+        "0xa513e6e4b8f2a923d98304ec87f64353c4d5c853": {
+          "owner": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "checksums": [
+            "0xafc83d44ff37b23127478d7fb8fc92dde1973ca51cf39dde3046a9c5730b49f2"
+          ]
+        }
+      },
+      "source": {
+        "id": "urn:tar:eip155.31337:a513e6e4b8f2a923d98304ec87f64353c4d5c853",
+        "version": 1,
+        "data": {
+          "@context": "urn:tar:eip155.31337:5fbdb2315678afecb367f032d93f642f64180aa3",
+          "@type": "LicenceHolderKey",
+          "licence": "urn:tar:eip155.31337:9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+          "algorithm": "ES256",
+          "publicKey": "BHYAxpC4SHmILvX1_WiNCyNzn8cfZ40ghLvGdmNPBGAc_lqCx09Ea_XAWD8Fo80NjdlAvMvjbajHHpOC0JAa2T0",
+          "stage": "letter",
+          "date": "2026-11-18"
+        },
+        "checksum": "0XAFC83D44FF37B23127478D7FB8FC92DDE1973CA51CF39DDE3046A9C5730B49F2"
+      },
+      "chainDown": true,
+      "expected": {
+        "status": "unavailable"
+      }
+    }
+  ]
+}
